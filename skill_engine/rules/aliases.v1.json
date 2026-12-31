@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "patterns": {
+    "left-cover": [
+      [
+        "封[面皮][^,;。!?\\n]{0,16}(?<!向)(?<!往)(?<!至)(?<!到)(?<!从)(?<!读)(?<!靠齐)左(?!对齐|上角|下角|缩进)(?:边|侧|页|面)?|(?<!往)(?<!向)(?<!到)左(?:侧|边|页|面)?[^,;。!?\\n]{0,24}封[面皮]"
+      ],
+      [
+        "\\bcover\\b[^,;.!\\n?]{0,38}(?<!to )(?<!to-)\\b(?:left(?![ -](?:aligned|justify|to))|verso)\\b|(?<!to-)(?<!to )\\bleft(?:[ -](?:side|hand|page))? (?:front )?cover\\b"
+      ],
+      [
+        "\\bleft(?:-hand)? (?:panel|side|slot|page|spread|position)\\b[^.,;!?\\n]{0,56}\\bcover\\b"
+      ]
+    ],
+    "bidi": [
+      [
+        "双向文字|双向排版|右向左|从右往左|从右读到左|希伯来|阿拉伯|波斯文|维吾尔|\\b(?:bidi|hebrew|farsi|persian|arabic|rtl)\\b|right.to.left"
+      ],
+      [
+        "从?右(?:向|往|到|至)左|阿语|阿文|维语|波斯语|波斯文|混排|双向书写|bidi(?:rectional)?|mixed (?:directions?|scripts?)"
+      ]
+    ],
+    "art-name": [
+      [
+        "(?:作品|项目|展览|页面|标题|产品|活动|原型)(?:的)?(?:名|标题).{0,15}(?:命名|保存|文件名|命名|为名|输出|文件)|(?:文件名|取名|命名|保存|按|用|以).{0,14}(?:作品|项目|展览|页面|标题|产品|活动|原型)(?:的)?(?:名|标题)|\\b(?:named? (?:it |the file |the html )?(?:after|for|using)|title.{0,35}(?:file ?name|html file)|file ?name.{0,30}(?:artwork|title|work|project|slug)|name.{0,15}html file.{0,20}after|slug|kebab.case)\\b"
+      ],
+      [
+        "(?:作品|展品|项目|应用|原型|活动|产品|方案|页面)[^。;!?\\n]{0,12}(?<!怎么)(?<!如何)(?<!怎样)(?:为名|同名|命名|取名|做文件名)|(?<![a-z0-9./-])(?!index\\.html\\b)[a-z0-9][a-z0-9_-]*\\.html\\b|(?:name|title|slug)(?!d? (?:as )?index\\.html).{0,35}(?:filename|\\.html|html file)|(?:html file|file|filename)[^.,;!?]{0,40}(?:title|name(?!d? (?:as )?index\\.html)|slug)|(?:name|title) (?:of|for) (?:the|our|this) (?:work|project|art|prototype)"
+      ],
+      [
+        "(?:lowercase|lower case).{0,30}(?:dashes|hyphens|hyphenated)|hyphenated (?:file ?name|html|title)|连字符.{0,14}(?:文件名|命名|标题)"
+      ]
+    ],
+    "entry": [
+      [
+        "入口(?:文件|页)|默认(?:首页|入口|文件)|首页文件|index *\\. *html|(?:entry|start|default|landing) (?:point|page|file)|project root"
+      ],
+      [
+        "根目录.{0,6}(?:首页|默认页|入口)|主页文件|默认打开|主入口|(?:root|default|main|entry) (?:document|html file|index|page)|root directory"
+      ]
+    ],
+    "service-dev": [
+      [
+        "(?:开发|构建|实现|写|搭建|编写|创建|搭|封装|设计).{0,28}mcp|mcp.{0,20}(?:开发|实现|编写|封装)|mcp.{0,12}(?:sdk|fastmcp)|(?:build|implement|create|write|develop|design|wrap|expose|scaffold).{0,48}\\bmcp\\b|\\bmcp\\b.{0,55}(?:expose|sdk|implement|create)"
+      ],
+      [
+        "(?:开发|写|实现|封装|构建|创建|搭).{0,20}模型上下文协议|(?:build|expose|develop|implement|create|code|write).{0,48}model context protocol"
+      ],
+      [
+        "(?:做成|包成|改造成|接成|封装成).{0,28}mcp\\s*服务|mcp\\s*服务.{0,18}(?:提供|暴露|公开).{0,14}工具"
+      ]
+    ],
+    "fresh": [
+      [
+        "(?:下|新|另|后续).{0,6}(?:会话|窗口|对话)|接着开发|继续接手|接手开发|交接笔记|交接说明|交接材料|新同事|进度文档|(?:new|another|next|clean|future|fresh) (?:chat|session|conversation|developer)|resume .{0,18}(?:work|coding|development)|handoff (?:file|notes?|doc)"
+      ],
+      [
+        "交接文[档件]|写.{0,10}交接|下一[轮次]|下个窗口|接任|接班|下次继续|上下文交接|handover|hand[ -]?off .{0,12}(?:note|doc|file|memo|session)|(?:next|new|fresh|later|another|following) (?:coding |developer |agent |working |codex )?(?:session|chat|window|conversation|engineer|developer|agent|teammate)|pick up (?:where|the work)"
+      ],
+      [
+        "下(?:一[个位名]?|任).{0,9}(?:开发|同事|工程师|维护|接手|接班|对话|会话)|下一[位名]维护者|接手的?(?:同事|开发|工程师)|handover (?:notes?|file|doc)|new (?:engineer|teammate|maintainer)"
+      ],
+      [
+        "\\b(?:project (?:transfer|continuity) (?:notes?|doc(?:ument)?|memo|brief)|(?:next|new|fresh|future) (?:claude(?: code)?|codex|ai|agent) (?:chat|session|conversation))\\b|接班(?:人|者)|(?:项目|会话|开发)交接时"
+      ],
+      [
+        "(?:new|next|fresh|another|future|clean) (?:work|coding|development|programming|assistant|chat) (?:session|conversation)"
+      ]
+    ],
+    "interactive": [
+      [
+        "触控|滚动|滑动|滑屏|方向键|上下键|按键|scroll(?:ing)?|(?:mouse|trackpad) wheel|touch(?:screen)?|gesture|arrow keys?|interactive navigation"
+      ],
+      [
+        "按键|拖动|手指|滑[动页]|左右划|触屏|点击翻页|swip|transition between (?:slides|pages)|key(?:press|board|down)|(?:left|right|arrow|cursor) key|paging controls?"
+      ]
+    ],
+    "preview": [
+      [
+        "静态.{0,10}(?:展示|预览|展示|例子|样例|预览图|版本)|(?:示例|样例|预览).{0,8}静态|static (?:sample|example|demo|snapshot|mockup)|non.interactive preview"
+      ],
+      [
+        "静[态止].{0,13}(?:页|稿|样|图|版|预览|视觉)|静态[版稿]?$|预览稿|样张|不[可带要]?交互|static.{0,22}(?:previews?|samples?|proof|mock|slide|demo|layout|version|html|example)|non[ -]?interactive|still (?:slides?|mock|preview)|visual proof"
+      ],
+      [
+        "static (?:contact sheet|storyboard|thumbnail|proof|montage|gallery)|静态(?:缩略|总览|审阅|校样)"
+      ]
+    ],
+    "qwen": [
+      [
+        "qwen[- ]?work|通义千问"
+      ]
+    ],
+    "open-design": [
+      [
+        "open-design"
+      ]
+    ],
+    "ds": [
+      [
+        "deep[- ]seek|深度求索|\\bdsh\\b"
+      ]
+    ],
+    "recipient": [
+      [
+        "(?:设计|稿件|成品|成果|定稿|产物|签收).{0,18}(?:交接|交付|发|给|推送|移交|转交).{0,14}(?:应用|工具|程序|系统)|(?:artifact|deliverable|finished work|final design).{0,42}(?:to|into) (?:the |an? |another )?(?:app|application|tool)\\b"
+      ],
+      [
+        "(?:成品|终稿|验收|设计稿|定稿).{0,40}(?:客户端|产物清单|目标应用)|\\b(?:transfer|send|export|push|deliver)\\b.{0,95}\\b(?:desktop app|production tool|recipient|destination|target app|manifest)\\b"
+      ]
+    ]
+  }
+}

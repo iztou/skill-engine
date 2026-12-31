@@ -1,0 +1,73 @@
+# independent stress set after first trial, for held-out reporting
+plain	01	-	我们会议室的椅子比工位上的硬，坐满一小时可以中途站起来吗？
+plain	02	-	爷爷把一叠泛黄的会议纪要留下来了，在地下室保存会发霉吗？
+plain	03	-	会议刚结束，请问在路上遇到没发言的同事该聊什么？
+plain	04	-	能不能告诉我，会议纪要里为何常把名字放在最后？
+plain	05	-	请问写会议记录的时候是不是一定得用黑笔？
+plain	06	-	如果我把会议记录本忘在车上，该挂失吗？
+plain	07	-	刚才牛奶洒在我昨天写的商业计划和会议记录上，怎么去奶味呢？
+plain	08	-	一张纸两面都能印会议纪要，27 页至少要几张纸？
+plain	09	-	产品的项目计划明明在桌上，那位同事却说没看见。你觉得他在生气吗？
+plain	10	-	请把今天要整理会议纪要写得有点俏皮。
+plain	11	-	口语里说帮我写一封电子邮件，帮我是不是多余？
+plain	12	-	请用发一封邮件作为上联，拟个押韵的下联。
+plain	13	-	会议记录这四字换一个偏旁，哪个最容易变成新字？
+plain	14	-	把数据分析改成每个字之间一个圆点。
+plain	15	-	改一下字距，项目里程碑几个字分开写。
+plain	16	-	请检查 I writes business letters 这句有没有语法问题。
+plain	17	-	A taxi arrived five minutes before the meeting began. Should the driver charge for waiting?
+plain	18	-	Is the s in minutes silent when it's part of meeting minutes?
+plain	19	-	What do the initials in the phrase technical user manual spell out?
+plain	20	-	Our note taker spent thirty minutes waiting for a bus. The bus ride was half as long. What was the total journey time?
+plain	21	-	Can you remind me what people mean by meeting notes?
+plain	22	-	Would you say we took minutes or we made minutes in ordinary conversation?
+plain	23	-	Do you call the thing that holds meeting notes a binder or a folder?
+plain	24	-	I'm carrying a stack of project plans upstairs. How can I keep them from slipping?
+plain	25	-	Please explain why an email arrives before a letter in the post.
+plain	26	-	How do I pronounce the word milestones?
+plain	27	-	Which sounds more natural, draft the minutes or take the minutes?
+plain	28	-	Please put a dot between the words in code review.
+plain	29	-	The cards say write an email, file a report, write an email. Return the odd one out.
+plain	30	-	My aunt says a sprint backlog feels like a stack of unread books. What figure of speech is that?
+plain	31	-	How many different names are in June's sentence, Wes and Pat wrote up the meeting notes?
+plain	32	-	Please give a rhyming alternative to sign the meeting notes.
+valid	01	meeting-notes	今天这次会议的速记能不能理一下，列出定了什么和谁负责？
+valid	02	meeting-notes	这次会什么事情拍板了？看一下会议转写稿，列成可发的会议纪要。
+valid	03	meeting-notes	今天的会议纪要能整成两栏吗，左边放结论，右边放执行人。
+valid	04	meeting-notes	麻烦对照两份书面记录重新整理会议纪要，注明每条决议支持和反对票数。
+valid	05	meeting-notes	会议记录只写决定和人名就行，能帮忙出一稿吗？
+valid	06	meeting-notes	这份例会录音，能做成精简的会议纪要发给合作社吗？
+valid	07	meeting-notes	昨天董事会的会议纪要能整理出来吗？
+valid	08	meeting-notes	记录员请假了。你可以据此写会议纪要吗？开头列出席人员。
+valid	09	email-drafter	欠款客户催了我三次了，可不可以替我写一封解释邮件？
+valid	10	technical-writer	新的安装包已经发布了，能给新同学补一小段技术文档吗？
+valid	11	data-analyst	这批问卷数据里各年龄段的响应人数分别是多少？
+valid	12	sprint-planner	下个迭代计划的故事点要怎么分配才不会超出团队速度？
+valid	13	project-planner	新学期招生项目先后做哪些事？能给我一份项目计划和里程碑吗？
+valid	14	code-reviewer	可以做一次代码审查吗？重点看退货逻辑。
+valid	15	decision-helper	比较两套会议记录设备，按音质、成本和保修期做加权决策矩阵。
+valid	16	brainstorming	我们想做一个共享园艺日历，能来一轮头脑风暴吗？
+valid	17	meeting-notes	Could I get a set of formal meeting minutes from these rough notes?
+valid	18	meeting-notes	Is it possible to draft meeting minutes using these screenshots?
+valid	19	meeting-notes	Any chance of turning the transcript into meeting notes by lunchtime?
+valid	20	meeting-notes	What got approved at the meeting? Make minutes from this recording.
+valid	21	meeting-notes	Would you mind drafting the minutes of last night's club meeting?
+valid	22	meeting-notes	Who agreed to contact the vendor? Add that to the meeting notes.
+valid	23	meeting-notes	I'd like a one-page set of meeting minutes, please. Can it include the dissent?
+valid	24	meeting-notes	How should I summarize the meeting into a two-column list of action items?
+valid	25	email-drafter	Could I have a draft email requesting an extension on my order?
+valid	26	technical-writer	Would it be possible to create an installation guide for our label maker?
+valid	27	data-analyst	Which values are missing from the uploaded dataset?
+valid	28	sprint-planner	How many stories from the sprint backlog can we fit into 60 hours?
+valid	29	project-planner	What should the milestones be for our summer camp project? A phased plan would help.
+valid	30	code-reviewer	Can I get a code review of my latest pull request?
+valid	31	visualization-expert	Which chart type works best for this dataset of hourly attendance totals?
+valid	32	decision-helper	Given these two venues for the annual meeting, which wins on a weighted decision matrix?
+blend	01	email-drafter	会后纪要一般用几号字？另外请替我草拟一封邮件去催收发票。
+blend	02	meeting-notes	项目计划书这个名字是不是太长了？其次，写一下会议纪要，重点列出已决定的采购项。
+blend	03	data-analyst	邮件结尾的谢谢算署名吗，同时用 SQL 分析这组数据的异常值。
+blend	04	project-planner	帮忙做社区公园施工项目计划。顺便问我该怎么读会议纪要四个字？
+blend	05	email-drafter	What is the root of milestones? Then could you write an apology email to my neighbor?
+blend	06	meeting-notes	Does sprint planning sound too formal for kids? Separately, could I have these notes turned into meeting minutes?
+blend	07	data-analyst	Is taking notes during a meeting rude, and can you find outliers in my dataset?
+blend	08	project-planner	Draft a project timeline for next month. By the way, how is meeting minutes pronounced?

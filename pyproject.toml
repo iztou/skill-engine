@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-engine-local"
+version = "1.1.0rc13"
+description = "Local skill routing, segmented loading and console for standalone directories or Skills Manager"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "THIRD_PARTY_NOTICES.zh-CN.md"]
+dependencies = []
+
+[project.optional-dependencies]
+semantic = ["numpy>=1.26,<3", "onnxruntime>=1.19,<2", "tokenizers>=0.20,<1"]
+mcp = ["mcp>=1.12,<2"]
+
+[project.scripts]
+skill-engine = "skill_engine.cli:main"
+
+[tool.setuptools]
+packages = ["skill_engine", "skill_engine.governance"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+skill_engine = ["web/*.html", "web/*.css", "web/*.js", "web/*.mjs", "web/*.svg", "rules/*.json"]

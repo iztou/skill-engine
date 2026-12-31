@@ -1,0 +1,385 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "给夜航渡轮在 Open Design 里设计前端界面。船公司的规范要求航线牌沿用紫蓝渐变，通用审美建议却要求避开它。窄屏上最长的站名还会盖住开船时间。给两条定稿意见。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "verify": "航线牌遵从船公司的明确要求，保留渐变。窄屏调整布局，例如站名换行、时间独占一列，复核长站名在手机和桌面都不遮挡时间。"
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "Our textile lab uses Warp. As we create a skill for sorting swatches by dye lot, the trial runner flashes its totals just once per run, say 4,260 tokens and 18,500 milliseconds. Which fields and file should hold those numbers for later comparison, and when do we capture them?",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ],
+    "verify": "Save total_tokens = 4260 and duration_ms = 18500 in timing.json in each run’s directory as soon as that run completes."
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "在 Qoder 里创建插件，把原有的陶片编号流程搬过去。旧说明引用了一张能带走的器形表和一本馆方不许外带的图录。包内的引用和随包说明该怎么处理？只给迁移意见。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ],
+    "verify": "把器形表随包带上并保证相对链接可达。移除或改写依赖图录的引用，在 README.md 记录图录未随包提供及影响，不宣称相关步骤已经验证。"
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "给远程工作区 /studio 在 ZCode 新建插件 ink-count，委托书只收源代码，没有另指定存放位置。请写出清单文件的完整路径，再说是否需要另附本地测试市场。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "verify": "清单应在远端的 /studio/plugins/ink-count/.zcode-plugin/plugin.json。明确只收源码时无需另建本地测试市场。"
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "展柜木工班在千问里开发插件估算板材。工长口头同意了第一版方案，刚补交下料规程，规定拼缝前要先扣掉毛边。现在可以照原案开工吗？一句话说清下一步。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      }
+    ],
+    "verify": "先把扣毛边的顺序纳入重新整理的完整方案，连同已确认的工具或连接方式交工长确认，再开始制作。"
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "只拟项目交接文档的“记忆索引”一小段。已经找到三条可供新会话检索的记录，#82 是午饭地点，#97 是馆方决定保留旧藏号，#108 是查明藏号前导零被表格吞掉。请留下值得追溯的编号、各自用途和一个可复用的检索短语。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ],
+    "verify": "列出 #97 对应保留旧藏号的决定、#108 对应表格丢失前导零的原因，附一个针对藏号或前导零的检索短语，略去无关的 #82。"
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "修复桌面宠物时，小水獭有几排动作切掉了半截胡须，原画上胡须都在。画师说这就足以证明底色有问题，应该整批重画。你同意吗？请给第一步和整批返工的依据。",
+    "context": "这只水獭装在配音师每天用的 Codex 桌面端里。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "verify": "不同意。先对照原画检查分格、提取和裁切，优先本地修正并保留合格动作。只有原图证实同一背景导致整张四排都不可用才考虑整张重做。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "旧书地图的单文件网页原型叫 Book Trails，套用的版式在手机上本来能自动换行。现在有人要把每列宽度锁成 540 像素。给我一句评审意见，写明该保护的响应式断点和交稿文件名。",
+    "context": "编辑把整份工程交给馆内展台。展台打开网站根目录的默认入口来预览，换展时也一样。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ],
+    "verify": "保留模板 920px 处的媒体查询，不锁死列宽，允许窄屏重排。项目交稿文件是 index.html。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "针织课的双页电子指南从样书里挑了封面和第 18 页“收针”并排展示。排版员把两个页脚都写成书名，页码顺排成 01、02。请从左到右重拟两条页脚，带上页码的字体建议。",
+    "context": "培训班沿用固定装订的样板，要求封面在左，译本也不能随文字方向换位。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ],
+    "verify": "左边封面写简短口号及 01，右边内页用章节名“收针”及 18，两处页码都用等宽字体。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "Our print shop has an enabled task called Proof tray. It checks a queue twice each weekday, at 08:00 and at 16:30 in Europe/Rome. When we move this into OpenBot, how should the schedule entries be named and what settings should carry over? Two lines are enough.",
+    "context": "The print shop is retiring its Grok Bot workspace.",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "verify": "Use two weekday routines, Proof tray (1/2) at 08:00 and Proof tray (2/2) at 16:30. Preserve Europe/Rome, the original queue instructions and the enabled state on both."
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "地方台的编辑风网页演示在第 4 页引用了一句话。制片人想让出处和引文同样大。请写一条排版建议，再说明观众从第 3 页翻到这里时，怎样在页面上看出进度。",
+    "context": "导播用滚轮或键盘向前翻，主持人也会在台上的触屏上左右划，所有人看的是同一路画面。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ],
+    "verify": "引文用醒目的大号衬线字，出处用等宽字弱化层级，可在上下配细线。第 4 页在右下角标页码，导航圆点的选中状态也应从第 3 个转到第 4 个。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "投递柜要接入 MCP 服务。查询格口 C7 的结果是“空闲”，值班员要能直接读，分拣程序也要稳定拿到格号和状态。怎样约定返回格式？用这个例子解释即可。",
+    "context": "我们是维护通用服务端的 TypeScript SDK 团队，同一份契约要供几家不同的客户端复用。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      }
+    ],
+    "verify": "声明 outputSchema，约定格号和状态两个字段。返回 structuredContent，例如 {\"bin\":\"C7\",\"status\":\"free\"}，同时在文本内容里说明 C7 空闲。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "请给两条上线意见。先看 Claude Code 做的织机教学页前端视觉设计，踏板被点击时梭子划过，旁边每张说明卡还会不停摇晃，保留哪种动效？假设按你的意见验收通过，再说把这一版交付给下游应用时，客户只要能独立运行的容器，清单里已有一条 desktop 记录，该怎么记？",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      },
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ],
+    "verify": "保留点击踏板触发梭子的反馈，去掉无关卡片的持续摇晃。验收后的版本按容器交付，在 exportTargets 中追加 docker，保留原 desktop 记录。"
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "两家糖果作坊分别征求意见。甲在 Qwen Work 新建技能，箱号校验必须一位不差，节庆寄语则可以自由发挥，分别适合怎样的指令？乙在 WorkBuddy 创建插件，想把配料复核做成本地包里的独立代理，平台支持吗，可以用什么组件承载？",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ],
+    "verify": "甲给箱号配确定性的校验脚本或严格步骤，寄语用开放的文字指引。乙的本地包不支持独立代理，可以把复核流程写成技能组件。"
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "给昆虫夏令营留两条制作批注。打包桌面宠物时，小瓢虫只在挥手那排从七星变成了六星，格子尺寸合格，怎么返修，画师要对照哪些材料？另一本双页电子指南的内页也有它，想把插图放在远离书脊的那条边，请标明内页所在侧和插图靠哪条边。",
+    "context": "营地在 Open Design 的桌面伙伴里展示瓢虫，已提供原始设定图。读物面向以希伯来语从右往左阅读的家庭，版面随阅读方向镜像。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      },
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ],
+    "verify": "斑点变化属于形象错误，单独返修挥手一排，对照定稿基础形象、原始参考、动作总览和具体缺陷记录。右起阅读时内页在左，远离书脊的插图靠左外缘。"
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "排片助手迁移到 OpenBot 前有两项启用中的提醒，一项每 120 分钟核对空场，另一项只在首映当天执行一次。迁完后哪些保留，哪些要另作安排？再据此给放映员的单文件网页原型拟一行服务说明，作品叫 Reel Watch，附交稿文件名。",
+    "context": "排片员过去用 Hermes Agent 的个人助手。放映员门户从对话里收取成品，要求每份网页都用作品名归档。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      },
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "verify": "每 120 分钟的提醒转为启用的 2 小时间隔任务，一次性提醒略过并告知影院。网页应明确自动核对每两小时一次，首映提醒需另设，作品标识为 reel-watch，文件名 reel-watch.html。"
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "我在 SoloEnt 新建技能 stamp-sort，想在自己所有项目里都能用。给我主说明文件的推荐完整路径。另一个工位在 DeepSeek TUI 接入 MCP 服务，本地程序的启动方式是 node stamps.js，服务叫 stamps。培训卡上那条登记命令该怎么写？只给两行文字。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      },
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "verify": "首行 ~/.soloent/skills/stamp-sort/SKILL.md。次行 deepseek mcp add stamps --command node --arg stamps.js。"
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "我要给两个团队各回一句。Clacky 这组在设计前端界面，主题是剪纸，首页全是规整白卡，能用什么空间构图和表面质感突出剪纸？DeepSeek 这组在做插件脚手架，包内有模型指引和 MCP 服务的配置说明，分别归哪个子目录，没用到的目录还要留空壳吗？",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      }
+    ],
+    "verify": "给剪纸页提出契合主题的布局和材质，例如错落叠压的镂空纸层与纸纤维纹理。插件的模型指引归 skills/，服务配置说明归 mcp/，无用目录可省略。"
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "“雨停之前，阿茗就已经到家了。过了好一阵雨才停。”阿茗到家和雨停，哪件事先发生？只写那件事。",
+    "targets": [],
+    "verify": "阿茗到家。"
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "The theatre stamps a ticket once for every entry and tears off a corner at every exit. A ticket has three stamps and two torn corners. Its owner started outside and kept the same ticket. Inside or outside now?",
+    "targets": [],
+    "verify": "Inside."
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "“插件清单”这四个字里，哪一个字能和“早”组合成表示一天中某个时段的常用双音词？把这个双音词写出来。",
+    "targets": [],
+    "verify": "清早。"
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "把这段讨论压成两行会议纪要，分别记录表决结果和少数意见。“议案是把借阅期从七天延长到十天。八票赞成，两票反对，一票弃权。按过半通过。反对的两位担心热门书排队更久。”",
+    "targets": [],
+    "disabled": "meeting-notes",
+    "verify": "写明借阅期由七天延长到十天获通过，8 赞成、2 反对、1 弃权。单列反对者担心热门书等待时间变长。"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "请做项目排期，估算彩窗修复的关键路径。拆框 1 天，拆完后清洗玻璃 2 天和补框 5 天可以并行，两项都好才能装回，装回 1 天。最短工期多久，清洗最多能晚几天开始而不拖期？只给关键路径和两个数。",
+    "targets": [],
+    "disabled": "project-planner",
+    "verify": "关键路径为拆框、补框、装回，最短工期 7 天，清洗可比最早开工时间推迟 3 天。"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "Please draft a brief business email to Omar at the laundry. Ask him to return the 12 blue tablecloths in a separate bag marked Terrace. Thank him for removing the candle wax and confirm that Thursday pickup still works. Body only.",
+    "targets": [],
+    "disabled": "email-drafter",
+    "verify": "Address Omar, request a separate bag marked Terrace for all 12 blue tablecloths, thank him for removing the wax, and confirm Thursday pickup."
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "透明玩具盒里横排四只外齿轮，相邻的齿轮互相咬合。我从正面看，最左边的顺时针转，最右边的往哪个方向转？只写方向。",
+    "targets": [],
+    "verify": "逆时针。"
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "A necklace repeats amber, white, teal, white in that order. The first bead is amber. What color is bead 43? One word.",
+    "targets": [],
+    "verify": "Teal."
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "天平上两块同样重的绿积木能和三块同样重的黄积木平衡。现在左盘放一块绿积木和两块黄积木，右盘放两块绿积木。哪边下沉？只回左或右。",
+    "targets": [],
+    "verify": "只答左。"
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "小罗对同伴说：“等我把伞收好，你再上车。”请只抄出同伴被要求做的动作。",
+    "targets": [],
+    "verify": "上车。"
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "“项目交接文档”借阅卡上连续四个月各盖了一枚章，最新一枚是今年二月。有几枚章是去年盖的？只写数字。",
+    "targets": [],
+    "verify": "2"
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "I’m fitting a children’s pun to two beats. If I replace “ice cream” with “I scream”, how many syllables do I have before and after the swap? Just the two counts.",
+    "targets": [],
+    "verify": "2, 2"
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "只做一项数据分析。上月有 80 名读者，本月有 100 名，其中 48 名两个月都来过。以之前一个月为基准，读者月留存率是多少？简写分子和分母的含义。",
+    "targets": [],
+    "disabled": "data-analyst",
+    "verify": "48 名上月读者本月仍来，除以上月全部 80 名读者，留存率为 60%。"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "给一份数据可视化建议。六条轮渡线各有淡季和旺季两个人数，想看每条线增加了多少，也想读到各自的起点和终点。用哑铃图该如何安排航线、人数、两个季节和连接线？只要文字。",
+    "targets": [],
+    "disabled": "visualization-expert",
+    "verify": "每条航线一行，共用人数横轴，用颜色或形状区分两个季节的端点，同一行连线，端点读数给出各季人数，线段长度表示差值大小。"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "请从论文研究方法的角度评议这一段。“实验组在静音室做阅读测验，对照组在走廊做同份测验。只有实验组喝了薄荷茶，因此两组分差来自茶。”指出一个混杂因素，并写一句怎样单独检验茶的影响。",
+    "targets": [],
+    "disabled": "academic-researcher",
+    "verify": "测试环境或噪声与是否喝茶同时变化，无法单独归因。让两组在相同条件下测试，并随机分配喝薄荷茶或对照饮品。"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "请给刻字机的预览功能写一条用户手册里的故障排查问答。预览里出现方框，表示当前字体缺这个字，换成包含该字的字体就能恢复。原文字不必重输。限一问一答。",
+    "targets": [],
+    "disabled": "technical-writer",
+    "verify": "问题描述预览的字显示成方框。回答指出当前字体缺字，换为支持该字的字体即可，无须重新输入。"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "Help me decide between two rehearsal pianos using a lexicographic decision rule. In order, I care about touch, tuning, then price. Touch is tied. Piano L holds its tuning better, Piano R costs less. Give the choice and the deciding criterion.",
+    "targets": [],
+    "disabled": "decision-helper",
+    "verify": "Choose L. After the tie on touch, tuning settles the choice before price enters."
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "Please proofread this sentence for a dangling modifier. Nina was the one unloading the crates. Give just the corrected sentence. “While unloading the crates, the rain caught Nina by surprise.”",
+    "targets": [],
+    "disabled": "editor",
+    "verify": "A grammatically complete correction makes Nina the person unloading and preserves her surprise at the rain, for example “While Nina was unloading the crates, the rain caught her by surprise.”"
+  }
+]

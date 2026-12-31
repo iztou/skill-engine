@@ -1,0 +1,383 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "在 SoloEnt 里给排版仓库新建技能，专门查找图注漏号。拟用目录名 caption-audit，头部的 name 写了 CaptionAudit。请给出修订后的默认路径和头部示例，再说说同事该去面板哪里找它。",
+    "verify": "默认路径为工作区 .soloent/skills/caption-audit/SKILL.md，name 要与目录完全一致。description 用第三人称说明用途和使用场景。面板在 Project Skills 下，必要时刷新。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "Hermes Agent 的 night_shift 要迁到 OpenBot，值班角色说明有 2300 字。麻烦给一份字段映射小样，尤其是标识、超长正文的存放位置和新助手第一次接活前会看到的提醒。",
+    "verify": "key 是 night-shift，完整正文放 agents/night-shift/files/SOUL.md，files 指向 agents/night-shift/files。description 最多 2000 字符，用摘要并以 Read imported/SOUL.md before your first task. 结尾。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "编辑风 HTML 幻灯片在展厅里出了个小毛病，用滚轮翻到第三张后，触摸滑一下又跳回第二张。请写一组翻页验收步骤，兼顾键盘、底部圆点和打印，顺便定一下转场参数。",
+    "verify": "键盘、滚轮或触控板、触摸滑动与圆点共享活动页状态，活动标记与圆点同步，向前滑应从第三张到第四张。打印或脚本未启动时显示全部。淡入约 400ms cubic-bezier(0.16, 1, 0.3, 1)，不用平移、模糊或自动翻页。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "在 WorkBuddy 开发插件给样书库查库存。草图上根目录有 .mcp.json，展示名直接写在插件清单顶层，服务叫 shelf 但连接器表是空的。请逐条批注，标清应该用的路径和字段。",
+    "verify": "连接器运行配置在根目录 mcp.json，无前导点。清单为 .codebuddy-plugin/plugin.json，展示名放 extensions[\"ai.workbuddy\"].display.displayName 的 zh/en，connectors[] 要有同名 shelf。两份 JSON 都带 $schema。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "修复桌面宠物时，Codex 这只小水獭的 090° 盲评看不出朝哪边，另一格 112.5° 只有盲评分歧，带标注按实际大小看仍朝右下，前后也连贯。这两格各该怎么判？补画后怎么复核？",
+    "verify": "090° 是屏幕正右的主方向，盲评无法确认即失败，要修复该方向并重新配准、按实际大小复看。112.5° 为中间方向，标注复核轴向和连续性成立时可记警告。记录横纵轴证据并核对相邻帧及完整环路。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "一套从 Figma 来的图标只验收了其中一部分，准备把通过的成品交给下游应用，先回原设计文件，再由 Cursor 继续。已有一次桌面交付记录，清单里的去向和来源字段该怎么记？",
+    "verify": "partial 可交付已接受部分。原文件回写用 figma，Cursor 用 code-agent。ArtifactManifest.exportTargets[] 逐次追加并保留 desktop 历史，sourcePluginSnapshotId 不变。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "新建技能做书目去重，成品要用中文回复。请列出技术名、卡片上显示的名字、参数提示和正文各用什么语言，再给一个能让卡片预填示例的目录草图。",
+    "verify": "技术标识和目录用 ASCII 小写连字符；name_en/name_zh、description_en/description_zh、argument-hint-en/argument-hint-zh 各自双语，默认描述和提示为英文。国际英文版 SKILL.md 正文用英文并约定运行结果为中文，旁放 .skill-metadata.yaml，examples 下有双语 title、description、prompt。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      }
+    ],
+    "context": "我们编辑部统一用 Qwen Work 的 Global English 客户端，编目员日常用中文沟通，海外同事也要看懂功能卡片。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "想给校对组新建插件，把书稿里的半角标点列出来。能画一下默认的源码和本机试用市场目录树，再写出同事在桌面端从添加市场到安装的点击顺序吗？",
+    "verify": "默认 plugins/<slug>/.zcode-plugin/plugin.json，目录名和清单名一致，旁边是 plugins/marketplace.json。Plugin Marketplace → Add → Add Plugin Marketplace，填市场根目录，再由 Personal → 实际市场名 → 插件 → Install。已有目录不代表已完成安装。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "context": "校对组这批电脑装的是 ZCode 桌面版。试用包先留在各自工作区，大家平时只用图形界面。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "帮我审一下双页电子指南的版式。首页和内页应该怎样并排，内页的摘句靠哪一侧、用哪种字重？如果后面出英文版，这几处要怎么变？",
+    "verify": "封面靠行首、内页靠行尾。首版从右向左，封面右、内页左，摘句靠左，用常规或细字重，不用斜体。英文版封面左、内页右，摘句靠右用大号强调色斜体，带署名。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ],
+    "context": "首发是波斯语的手作小册子，正文和页面顺序都沿用当地从右到左的阅读习惯。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "准备接入 MCP 服务，桌面端既要查本机字体清单，又要读远端排期。请写一张接入备忘录，分开说明两边选什么传输、远端默认的 Accept 值，以及登记后怎样依次检查配置和工具列表。",
+    "verify": "本机用 stdio，远端 HTTP/SSE。默认 Accept 为 application/json, text/event-stream。登记后依次 deepseek mcp validate 和 deepseek mcp tools。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "context": "工作室把日常排版都放在 DeepSeek TUI 里做，入职手册里的客户端命令也得适配这个终端。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "「Paper Ferry」这份单文件网页原型要放一张已经选好的海报。请给交付样例的开头和结尾，说明图片该怎么装进去，还需不需要另存一份首页副本。",
+    "verify": "标识为 paper-ferry，封装用 <artifact identifier=\"paper-ferry\" type=\"text/html\" title=\"Paper Ferry\"> 和 </artifact>，里面是完整 HTML 文档。海报以 data URI 内嵌，不另写根目录 HTML，前面一句介绍，结束标签后不附内容。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "context": "我们在做作品集，每份作品都要用作品名命名，英文单词转小写并用连字符隔开。展示系统把对话里输出的作品当作唯一正本。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "替独立陶坊的预约页做一轮前端视觉设计评审。现在三个并列釉色编了 01、02、03，标题只把「泥」染红，按钮叫「提交」。请给出首屏构想、用色方案和这三处的修改意见，先供主理人挑方向。",
+    "verify": "首屏取材于真实制陶工艺、材质或试釉，集中一个视觉焦点。提供 4 到 6 个有名称的十六进制颜色，避免给无次序的釉色编号、随意强调单字，按钮改为准确表示结果的动词短语，如确认预约。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      }
+    ],
+    "context": "这次由 Claude Code 协助做整套品牌视觉，主理人最在意一眼能认出自己的窑口，前两稿都被说像通用预约模板。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "给两位搭档各写一份技术便笺。第一位在 Warp 里要为旧的书评整理流程新建技能并做首轮对照，想知道全新实现怎么选基线、每道题的两份输出各放哪儿。第二位在把 Grok Bot 搬到 OpenBot，想知道只有一个成员入选的群聊还留不留、组长没入选怎么办。",
+    "verify": "新建时基线为完全不用该技能，同轮并行，分别落在同级 <skill-name>-workspace/iteration-1/eval-<ID>/with_skill/outputs/ 和 without_skill/outputs/。群聊仍作为 channel 保留，members 只列入选成员的 key，未入选的 lead 不可保留，可设 null。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      },
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "下周手工市集有两项筹备工作。给印务组列出封面在左的双页电子指南打样尺寸、两页倾角和右页摘句样式。给开发组另写一条 Qoder 新建插件的压缩包验收标准，要说明根层清单位置、命名关系和应剔除的杂项。",
+    "verify": "每页 600×860，反向倾斜约 ±0.6°，右页摘句靠右、大号斜体、强调色并署名。ZIP 根直接含 .qoder-plugin/plugin.json，源目录与 name 对应同一 kebab-case 标识，不嵌套外层文件夹，去掉本机配置、凭证、缓存、.DS_Store 和 __MACOSX。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "请把两张评审卡分开写。一张给用 TypeScript SDK 开发 MCP 服务的同学，解释全新项目和已经依赖 @modelcontextprotocol/sdk 的老项目如何选包、能否混用导入。另一张给 Open Design 的美术，打包桌面宠物时要核对整张图集和单格尺寸、空格透明度以及随包文件。",
+    "verify": "新项目用 v2 @modelcontextprotocol/server，已有 v1 @modelcontextprotocol/sdk 可继续沿用或整体迁移，不能混用两套导入。Open Design 图集为透明 PNG 或 WebP，1536×1872，每格 192×208，用到的格非空，未用格全透明，定制包同放 pet.json 和 spritesheet.webp。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      },
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "我有两件事要发给不同小组。给 Clacky 的前端视觉设计提案写一段动效建议，说明纯 HTML 和 React 版各怎么做、如何安排第一屏的出场次序。另给下一个会话拟一份项目交接文档提纲，记录目录搜索还会漏掉带空格的书名，src/find.ts 里加缓存没用，因为传入前书名已经被截断。",
+    "verify": "纯 HTML 优先 CSS，React 可用 Motion 时选它，首屏可用 animation-delay 做一组错峰出现。交接须含目标、当前症状、相关路径、失败方案与原因、当前假设、可执行的有序下一步及约束。保留 src/find.ts 和缓存无效的具体依据，下一步可追查调用方如何切分书名。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      },
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "需要两份短说明。第一份讲用 index.html 做项目入口的单文件网页原型，定价页默认排哪几段，预览从哪里取，交付消息该附什么。第二份讲给 DeepSeek TUI 新建插件，想把只供本项目用的 Page Count 放哪儿，说明文件头怎么写，放进去就会生效吗？",
+    "verify": "定价页为居中主视觉、比较表、行动按钮区，预览读项目 index.html，只发简短文件摘要，不重复输出源码或 artifact。项目包放 <workspace>/plugins/page-count/，PLUGIN.md 头含 name、description、status: draft。须由技能、钩子等明确引用，目录本身不会自动激活。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "请分别回答编辑部的两个问题。给千问工作台创建插件时，插件清单里名称和简介的中英文键分别怎么拼，默认值用什么语言？给年度选题会做编辑风网页演示的静态预览时，每一页占多大、怎么排列，图表里强调色能用几次、给哪根柱？",
+    "verify": "新包清单 .qwenwork-plugin/plugin.json，displayName、description 默认英文，显式用 displayNameEn、displayNameCn、descriptionEn、descriptionZh。静态页每张 100vw × 100vh，全部可见且纵向堆叠；整套单一强调色最多三处，横条图仅最新一根使用强调色。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      },
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "「寄出的明信片会在雨停后抵达」这句话，把确切承诺改成一种可能，保留雨停和明信片两个意象，写得像朋友之间说话。",
+    "verify": "如“雨停以后，你也许就能收到我寄的明信片了。”表达可能而非必然，保留两项意象。",
+    "targets": []
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "木匣里只有红蓝两色棋子。取走 4 颗红的以后，两色一样多，再取走 3 颗蓝的，红的就有蓝的两倍。原来各有多少？请用一句话说明。",
+    "verify": "原有红 10、蓝 6。先取后各 6，再取蓝剩 3，红 6 正好是两倍。",
+    "targets": []
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "排练顺序只有笛、鼓、琴、箫四项。鼓紧跟在笛后，琴排在笛前，箫要压轴。请按上场先后写成一行。",
+    "verify": "唯一顺序为琴、笛、鼓、箫。",
+    "targets": []
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "我们用 Open Design 给仓库值班台做前端视觉设计，现有设计系统规定主按钮用橙色。设计师偏好蓝色，样稿还给暂缺的到货量填了 88。请写几条评审意见，覆盖颜色取舍、缺数时的显示和按钮状态。",
+    "verify": "沿用现有设计系统和品牌主色，缺失数据明示待定、不可用或示例，不把 88 当成实测值。覆盖 hover、focus、active、disabled 和可见的键盘焦点。",
+    "targets": [],
+    "disabled": "frontend-design"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "准备把 Grok Bot 的展览助理迁移到 OpenBot。开幕提醒只在去年的开幕日响过一次，另有一项工作是收到新消息才整理留言。能帮我对照说明这两项各进哪个字段或文件，怎么避免明年又提醒吗？",
+    "verify": "过去的一次性任务仍保留为 kind=once、指定年月日和时刻、active=false，不写成每年重复的 cron。消息触发的任务不进 routines，放 agents/<key>/files/EVENT-TASKS.md，列名称、触发方式、完整提示并设置 files。",
+    "targets": [],
+    "disabled": "openbot-export"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "在 Qwen Work 新建技能，用于从剧本里提取场次和按人物汇总台词。卡片点「使用」时希望能预填具体问法。请给出示例文件的准确名称、层级和两种能力该怎样分条。",
+    "verify": "与 SKILL.md 同级放 .skill-metadata.yaml，examples 数组按主要能力各写一条，含 kebab-case id 和 title、description、prompt 的 zh/en，需用户填写的剧本路径等用双花括号占位。",
+    "targets": [],
+    "disabled": "create-skill"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "把「今天不开放阅览室，明天照常开门。还书箱全天都能用」压缩成一条门贴，三条信息都要保留，最多二十四个汉字。",
+    "verify": "例如“阅览室今闭明开，还书箱全天可用”，今天关闭、明天恢复、还书箱全天可用均明确且不超字数。",
+    "targets": []
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "把这串房间号按首次出现顺序去重，保留原来的前导零和字母大小写，结果用顿号连接。A07、A7、B02、A07、a07、B02、C9。",
+    "verify": "A07、A7、B02、a07、C9",
+    "targets": []
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "三卷布分别长 2 米、185 厘米、1 米 9。按从短到长排好，顺便说最长的比最短的多几厘米。",
+    "verify": "185 厘米、1 米 9、2 米，最长比最短多 15 厘米。",
+    "targets": []
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "帮我把「小舟告诉阿叶，她把伞忘在店里了」改成两句话，各保留一种可能的意思，让人一看就知道是谁忘了伞。",
+    "verify": "两种改写各自明确忘伞的是小舟和阿叶，均保留小舟告知阿叶及伞落在店里这两项事实。",
+    "targets": []
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "有四封信依次标着春、夏、秋、冬。先把最前面两封整体移到末尾，顺序不变，再把现在最后一封插到第二位。最后从前到后怎么排？",
+    "verify": "第一次移动后为秋冬春夏，最后为秋夏冬春。",
+    "targets": []
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "将“Please leave the last chair by the window for the cellist.”译成自然的中文，贴在排练厅里，语气客气一点。",
+    "verify": "如“请把窗边最后一把椅子留给大提琴手，谢谢。”保留窗边、最后一把椅子和大提琴手。",
+    "targets": []
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "给 WorkBuddy 的校样插件写一份版本调整说明。当前是 2.4.7，单修一个错字、增加一个连接器、替换已有连接器的授权方式，这三种情况各自从当前版本出发该升到几？插件清单里哪些身份字段要保持稳定？",
+    "verify": "三种分别为 2.4.8、2.5.0、3.0.0，授权方式变更需提醒重新授权。保持 name、目录名及已有 connectors[].id，不改已有技能目录名。",
+    "targets": [],
+    "disabled": "plugin-creator"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "打算为小型档案室用 FastMCP 开发 MCP 服务，只有馆藏搜索和条目详情两类工具。请给出输入校验方案、四个工具行为注解的准确拼法，以及服务写好后用来评估问答质量的题量和判分要求。",
+    "verify": "Python 用 Pydantic 约束输入，注解为 readOnlyHint、destructiveHint、idempotentHint、openWorldHint。拟 10 道独立、只读、复杂、真实、答案稳定唯一且能字符串比对的题，逐题核验。",
+    "targets": [],
+    "disabled": "mcp-builder"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "请给阿拉伯语双页电子指南写一段排版批注。设计稿目前把封面摆在左侧，摘句固定靠右并套用了英文斜体。改版时两页位置和摘句要怎么处理？",
+    "verify": "从右到左时封面靠右、内页靠左，摘句在行尾即左侧，采用常规或较轻字重并署名，去掉斜体。",
+    "targets": [],
+    "disabled": "digital-eguide"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "准备打包桌面宠物，Open Design 里画的松鼠只在右肩背包。美术想把向右跑的一行直接翻成向左跑，还在脚下保留一团扬尘。请判断两处能否过验收，并列出需要重新检查的画面。",
+    "verify": "先看镜像是否保持身份和语义，单侧背包换肩时不能直接镜像，应单独生成向左跑的行。扬尘等分离效果不合格。逐行复核两向动作、背包位置及透明边缘，检查接触表中的重复、裁剪和背景。",
+    "targets": [],
+    "disabled": "hatch-pet"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "给摄影节的单文件 HTML 原型写交付约定。作品英文名为 Quiet Pier，策展方要求按作品命名，用 kebab-case。请给出最终容器的起止标签、说明文字的位置，以及根目录还要不要留一份 HTML 草稿。",
+    "verify": "开头为 <artifact identifier=\"quiet-pier\" type=\"text/html\" title=\"Quiet Pier\">，结束为 </artifact>。前面一句介绍，之后不再加内容，不额外留根目录 HTML 草稿。",
+    "targets": [],
+    "disabled": "web-prototype"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "编辑风 HTML 幻灯片要靠键盘和触摸在展位上轮流讲解。帮我拟一份交互测试清单，写明当前页应该怎样标记、圆点怎样跟着更新、脚本还没启动时观众能看到什么。",
+    "verify": "活动页用 .active 或 .is-active；键盘、滚轮或触控板、触摸滑动和圆点统一驱动当前页，导航与活动标记同步。无脚本或尚未启动时全部页面可见。",
+    "targets": [],
+    "disabled": "html-ppt-taste-editorial"
+  }
+]

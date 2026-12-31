@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>技能治理 · 109 项备份验收</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#192f30;--muted:#596e6b;--line:#dbe4df;--accent:#006b57;--tint:#e5f4ec;--warm:#8b4414;--alert:#fff1df}
+body{background:#f5f7f4;color:var(--ink);margin:0;font:14px/1.6 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main,header{max-width:1190px;margin:auto;padding:0 28px}header{display:flex;align-items:center;gap:12px;padding-top:30px;padding-bottom:24px;border-bottom:1px solid var(--line);font-weight:700}
+header small{margin-left:auto}header svg{width:27px;fill:var(--accent)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,4vw,44px);letter-spacing:-.035em;line-height:1.25}
+h2{font-size:20px;margin-bottom:4px}h3{font-size:16px}small,p,.muted{color:var(--muted)}small{font-size:12px}
+.intro{padding:33px 0 24px}.intro p{margin-top:12px;font-size:16px}a{color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+article,.panel,details.methods{background:white;border:1px solid var(--line);border-radius:14px;padding:21px}
+article strong{font-size:34px;font-weight:660;display:block;letter-spacing:-1px}article span{font-size:17px;margin-left:4px;color:var(--muted);font-weight:500}
+article:first-child{background:#095b4e;color:white;border-color:#095b4e}article:first-child p,article:first-child span{color:#d6ede5}
+.panel,details.methods{margin-top:20px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}.layout>div{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+.layout p{margin-top:7px}.tag{font-size:12px;border-radius:6px;padding:3px 7px;background:var(--tint);color:var(--accent);font-weight:550;display:inline-block;white-space:nowrap}
+.tag.warn{background:var(--alert);color:var(--warm)}.tag.dim{color:#52635e;background:#eef2f0}.tag.blue{background:#ebf1fc;color:#305889}
+button,input,select{font:inherit;color:inherit;border:1px solid #cbd9d3;border-radius:8px;background:white;padding:8px 12px;max-width:100%}
+button,summary,select{cursor:pointer}button:hover{border-color:var(--accent);color:var(--accent)}:focus-visible{outline:3px solid #65b8aa;outline-offset:2px}
+button.active{background:var(--accent);border-color:var(--accent);color:white}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:2px 0 16px}
+.panel>.bar:has(h2){justify-content:space-between}.bar h2{margin:0}.tabs{display:flex;gap:6px;flex-wrap:wrap}
+input{flex:1;min-width:160px}#total{margin-left:auto}.tbl{width:100%;border-collapse:collapse;text-align:left;font-size:13px}th{font-weight:550;color:var(--muted);background:#f4f7f5}
+td,th{border-bottom:1px solid #e5ece8;padding:11px 10px;vertical-align:top;overflow-wrap:anywhere}
+tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#fafcf9}
+.name{font-family:ui-monospace,monospace;font-size:13px;font-weight:630;overflow-wrap:anywhere;letter-spacing:-.025em}
+button.name{text-align:left;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#badbd4}
+#library td:first-child{width:28%}td small{display:block;margin-top:3px}summary{font-weight:650}details.methods p{margin-top:12px}
+dialog{border:1px solid var(--line);border-radius:18px;padding:24px;max-height:88vh;width:min(670px,94vw);color:inherit;box-shadow:0 22px 50px #19322a22;overflow-wrap:anywhere}
+dialog::backdrop{background:#0b282757}dialog h2{margin:0 0 6px;padding-right:45px;line-height:1.3}dialog h3{margin-top:18px}
+dialog button{float:right;padding:5px 9px}dl{display:grid;grid-template-columns:110px 1fr;gap:8px 14px}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:18px;padding:26px 0 44px;color:var(--muted);font-size:13px}.footline{margin:10px 0 0}
+@media(min-width:661px){#pairs td:nth-child(3){min-width:94px;white-space:nowrap}#pairs td:first-child{width:38%}}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr;gap:0}.bar{align-items:flex-start}.panel,.methods{padding:16px}header,main{padding-inline:16px}}
+@media(max-width:660px){.intro{padding:22px 0}.intro p{font-size:14px}header{padding-top:18px;padding-bottom:15px}article{padding:13px}.cards{gap:8px}article strong{font-size:27px}article p{font-size:12px}
+.tbl thead{display:none}.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%!important}.tbl tr{padding:12px 0;border-top:1px solid var(--line)}.tbl td{padding:3px 0;border:none;display:grid;grid-template-columns:82px minmax(0,1fr);align-items:start;justify-items:start}.tbl td:first-child{display:block;font-weight:650}.tbl td:not(:first-child):before{content:attr(data-label);color:var(--muted);grid-row:1/3}.tbl td small{grid-column:2}button,select{font-size:13px;padding:7px 8px}
+#total{flex-basis:100%}dialog{padding:17px}dl{grid-template-columns:85px 1fr}.name{font-size:12px}footer{flex-direction:column}}
+@media print{header,main{padding:0}.panel,article{break-inside:avoid}#all{break-inside:auto}tr{break-inside:avoid}.bar input,.bar select,.tabs,dialog{display:none}}
+</style>
+<header><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 0 33 9 17 18 1 9Z M1 15 17 24 33 15V20L17 29 1 20Z M1 23 17 32 33 23V26L17 35 1 26Z"/></svg>Skill Engine <small>技能治理　/　只读验收</small></header>
+<main>
+<div class="intro"><h1 id="title"></h1><p id="lead"></p></div>
+<div class="cards" id="cards"></div>
+<section class="panel"><div class="bar"><h2>精简前要核对什么</h2><button id="archive-assets">查看带附件的归档候选 ↓</button></div>
+<p id="boundary"></p><div class="layout"><div><h3>主技能能接手哪些任务</h3><p id="handoff"></p></div>
+<div><h3>归档会失去哪些约定</h3><p id="loss"></p></div></div></section>
+<section class="panel"><div class="bar"><h2>两轮组合建议</h2><div class="tabs"><button id="early">最初的 109 项</button><button id="later">后来的 59 项 Git 技能</button></div></div>
+<p id="pairText"></p><div id="pairs"></div><p class="footline" id="extra"></p></section>
+<section class="panel"><div class="bar"><h2>与当时的选择对照</h2><button id="diff">仅看分歧项 ↓</button></div>
+<p id="history"></p><div class="layout" id="disagreements"></div></section>
+<section class="panel" id="all"><div class="bar"><h2>逐项核对</h2><small>点名称查看部署、来源版本和依赖证据</small></div>
+<div class="bar"><input type="search" placeholder="查找技能或仓库" id="find" aria-label="查找技能或仓库"><select aria-label="筛选结果" id="filter"></select><button id="reset">全部显示</button><small id="total" aria-live="polite"></small></div>
+<div id="library"></div></section>
+<details class="methods"><summary>验收口径、输入与复现</summary><div id="method"></div></details>
+<footer><span>本地离线报告 · 未执行任何部署、恢复、删除或合并</span><span>Skill Engine · 分析模块 1.4</span></footer>
+</main>
+<dialog id="detail"><button id="close">关闭</button><div id="body"></div></dialog>
+<script type="application/json" id="data">__REVIEW_DATA__</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s),data=JSON.parse($('data').textContent),{rows,metrics:m,scan,current}=data;
+const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e};
+const tag=(s,kind)=>el('span',s,'tag '+(kind||''));
+const action={keep:'保留',review:'待核对',on_demand:'按需',combine:'共用入口',restore:'恢复来源',archive:'归档候选',replace:'主技能承接',remove:'移除候选'};
+const human={restore:'恢复上游',move:'恢复原作者',remove:'已移除',registration:'清理旧登记',merge:'撤下旧入口',retain:'保留原项'};
+const upstream={matched:'现址有效',removed:'上游移除',unknown:'待核实',merged:'上游合并',moved:'迁移换源',conflict:'同名冲突',unreachable:'不可访问',missing:'路径缺失'};
+const rel={complement:'互补',conflict:'条件冲突',overlap:'部分重叠',duplicate:'完全重复',covers:'单向覆盖',unreported:'未检出'};
+const confidence={confirmed:'有绑定或安装证据',high:'当前完整目录一致',candidate:'候选，需核对',unverified:'没有已验证的独立更新目标'};
+const count=n=>n.toLocaleString('zh-CN');
+function table(labels,body){
+ const t=el('table',undefined,'tbl'),head=t.createTHead().insertRow(),b=t.createTBody();
+ labels.forEach(x=>head.append(el('th',x)));
+ for(const row of body){const tr=b.insertRow();row.forEach((v,i)=>{
+   const td=tr.insertCell();td.dataset.label=labels[i];
+   for(const part of Array.isArray(v)?v:[v])td.append(part instanceof Node?part:String(part));
+ })}
+ return t;
+}
+// Check the recorded evidence without using operator decisions or later installations.
+const replacements=rows.filter(r=>r.action==='replace'),archives=rows.filter(r=>r.action==='archive');
+const removals=rows.filter(r=>r.action==='remove'),candidates=[...replacements,...archives,...removals];
+const withAssets=r=>r.action==='archive'&&r.files>1;
+function checkEvidence(r){
+ if(!candidates.includes(r))return '';
+ if(!r.fingerprint||r.instructed||r.scripts||r.rules||r.local_external)return '请先核对目录完整性、用户指令、脚本、规则或外部依赖。';
+ if(r.action==='remove')return '直接移除前须另查完整副本、实际部署和调用别名。';
+ if(!r.repo||!r.commit)return '缺少上游仓库或变更提交证据。';
+ if(r.action==='archive'){
+  if(r.protected||r.used_by.length||r.status!=='removed'||r.prior_tree!==true)return '请复查调用方、上游撤下记录与本地差异。';
+  return '';
+ }
+ if(r.status!=='merged'||!r.ref||!r.rev||!(r.historical||r.description_only))return '缺少主技能的承接资料或历史版本证据。';
+ const same=x=>x.repo===r.repo&&x.rev===r.rev;
+ const parents=rows.filter(x=>same(x)&&x.status==='matched'&&!candidates.includes(x)&&
+   x.path!==undefined&&r.ref.startsWith(x.path?x.path+'/':''));
+ if(parents.length!==1)return '无法唯一确定保留的主技能。';
+ const main=parents[0],prefix=main.path?main.path+'/':'';
+ const members=replacements.filter(x=>same(x)&&x.commit===r.commit&&x.status==='merged'&&x.ref&&x.ref.startsWith(prefix));
+ const names=new Set([main.name,...members.map(x=>x.name)]);
+ if(r.used_by.some(n=>!names.has(n)))return '还有本次迁移范围之外的调用方。';
+ if((r.protected||r.used_by.length)&&(!r.used_by.length||!r.group_only||r.ready))return '仍有受保护的入口，必须保留至整组迁移完成。';
+ return '';
+}
+const issues=new Map(candidates.map(r=>[r,checkEvidence(r)]).filter(([,problem])=>problem));
+$('title').textContent=count(scan.total)+' 项技能精简复核';
+$('lead').textContent='建议 '+replacements.length+' 项由主技能承接，'+archives.length+' 项进入归档复核，'+removals.length+' 项直接移除。';
+const prior=Object.values(data.git_priorities);
+const same=prior.reduce((s,v)=>s+v.same,0),priorCount=prior.reduce((s,v)=>s+v.total,0);
+for(const [title,value,n,annotation] of [
+ ['整组承接',replacements.filter(r=>r.group_only&&!issues.has(r)).length,replacements.length,'有承接资料，须保留组内调用关系'],
+ ['归档项中带附件',archives.filter(withAssets).length,archives.length,'优先检查额外的规则和资料'],
+ ['需补查变更或依赖',issues.size,candidates.length,'限已知文件与调用记录'],
+ ['直接移除建议',removals.length,scan.total,'本次分析没有执行变更']]){
+ const card=el('article'),v=el('strong',value);v.append(el('span',' / '+n));card.append(el('div',title),v,el('p',annotation));$('cards').append(card)
+}
+$('boundary').textContent='先核查上游变更和调用关系，再判断原有用途是否保留。即使没有发现依赖问题，也需要检查正文中的独有要求。';
+const readyCount=replacements.filter(r=>r.ready&&!issues.has(r)).length;
+$('handoff').textContent=(readyCount?'备份中有 '+readyCount+' 项满足替换条件。':'备份中没有可直接替换的入口。')+'先核对主技能版本、每个入口的部署和资料内容。找到对应文件只能证明有承接路径。';
+$('loss').textContent=archives.filter(r=>!issues.has(r)).length+' 项有上游撤下记录、与撤下前目录一致且未发现强依赖。请核对任务步骤、输出格式和附件。上游撤下无法证明本地价值消失。';
+$('history').textContent='当时撤下 '+m.retired+' 项，与候选清单重合 '+m.common+' 项。历史选择只作参考。保留入口和按需加载可以同时成立，标签差异不能直接计作错误。';
+function openName(r){const b=el('button',r.name,'name');b.onclick=()=>detail(r);return b}
+function explain(r){
+ if(issues.has(r))return issues.get(r);
+ if(r.manual==='registration')return '快照无法还原链接当时的指向，保留旧包有依据。现机另查到应用自带版本，手工只清理了旧登记。';
+ if(r.status==='merged')return '同一提交撤下独立指南并新增主技能资料。'+(r.group_only?'调用方在同一组内，须整组核对。':'')+'先检查新版主技能、资料差异和各 Agent 的入口。';
+ if(r.action==='archive')return '已确认上游撤下，目录与撤下前版本一致。'+(withAssets(r)?'另有 '+(r.files-1)+' 个附件，先检查其中的规则和模板。':'仍需核对正文中的流程、估算规则或输出约定。')+'暂不确认可直接撤下。';
+ if(r.status==='removed')return '虽已撤下，仍需保留独有规则、资源或依赖关系。';
+ if(r.status==='moved')return '第三方停止镜像。由同步文件与历史映射追踪到原作者，并核对主文件声明。';
+ if(r.status==='matched')return r.tree_equal?'声明名与当前目录内容匹配。':'声明名匹配。当前目录与上游有差异，需要先核实来源和本地修改。';
+ if(r.status==='conflict')return '存在多个同名入口，证据不足以唯一定位。保留候选，不自动选用。';
+ return r.instructed?'用户在 AGENTS.md 中明确引用，需要保留入口。':'缺少唯一可靠的公开上游。';
+}
+for(const r of rows.filter(x=>!x.same_retirement)){
+ const section=el('div');section.append(openName(r),el('h3','手工'+human[r.manual]+' · 程序'+action[r.action]),el('p',explain(r)));$('disagreements').append(section)
+}
+function pairs(early){
+ $('early').className=early?'active':'';$('later').className=early?'':'active';
+ const p=early?data.initial_pairs:data.later_pairs;
+ $('pairText').textContent='人工 '+p.pairs.length+' 组。找到关联 '+p.related+' 组，列入联合评审 '+p.together+' 组，建议共用入口 '+p.combine+' 组。';
+ $('pairs').replaceChildren(table(['人工对应组','程序关系','建议','判断范围'],p.pairs.map(r=>[
+  el('span',r.names.join(' + '),'name'),tag(rel[r.kind],r.kind==='conflict'||r.kind==='unreported'?'warn':'dim'),
+  r.combination?'共用入口':r.together?'联合评审':'未建议组合',r.evidence[0]||(r.kind==='unreported'?'未达关联筛选条件':'只发现内容交集，保留各自用途')
+ ])));
+ $('extra').textContent=early?'最初清单按备份中的版本评估。后期清单按更新后的版本评估。':'另有 '+p.extra_review.length+' 组联合评审 · '+p.extra_review.map(v=>v.join(' + ')).join('、')+'。双向依赖需要保留两个入口。';
+}
+$('early').onclick=()=>pairs(true);$('later').onclick=()=>pairs(false);pairs(false);
+const filters=[
+ ['全部技能',()=>true],['精简方向不同',x=>!x.same_retirement],['主技能承接',x=>x.action==='replace'],['归档候选',x=>x.action==='archive'],
+ ['恢复来源',x=>x.action==='restore'],['恢复目标提交已变化',x=>x.manual!=='retain'&&x.bound_rev&&x.bound_rev!==x.rev],
+ ['待核实的来源',x=>['unknown','conflict','unreachable','missing'].includes(x.status)],
+ ['新版新增包外引用',x=>x.host_count>0],['静态展示入口',x=>x.current_optional],['后期 Git 清单',x=>x.current_label],
+ ['保留与按需不同',x=>(x.current_label==='保留'&&x.current_action!=='keep')||(x.current_label==='按需'&&x.current_action!=='on_demand')],
+ ['归档候选带附件',withAssets],['需补查变更或依赖',x=>issues.has(x)]
+];
+filters.forEach(([name,fn],i)=>$('filter').add(new Option(name+' · '+rows.filter(fn).length,i)));
+function draw(){
+ const q=$('find').value.trim().toLowerCase(),subset=rows.filter(filters[Number($('filter').value)][1]).filter(x=>[x.name,x.candidate,x.repo].join(' ').toLowerCase().includes(q));
+ $('total').textContent='显示 '+subset.length+' / '+rows.length+' 项';
+ $('library').replaceChildren(subset.length?table(['技能与来源','上游核验','手工处理','程序建议','后期手工 / 程序'],subset.map(r=>[
+   [openName(r),el('small',r.repo||r.candidate||'未确定仓库')],tag(upstream[r.status],['unknown','conflict'].includes(r.status)?'warn':'dim'),
+   human[r.manual],[tag(action[r.action],issues.has(r)||withAssets(r)?'warn':''),...(issues.has(r)?[el('small','需补查')]:withAssets(r)?[el('small','需核对附件')]:[])],
+   r.current_label?r.current_label+' / '+action[r.current_action]:'—'
+ ])):el('p','未找到匹配技能。'));
+}
+function detail(r){
+ const body=$('body'),list=el('dl');
+ body.replaceChildren(el('h2',r.name),tag(action[r.action],issues.has(r)||withAssets(r)?'warn':''),el('h3','判断依据'),el('p',explain(r)),list);
+ const field=(k,v)=>{if(v!==undefined&&v!==null&&v!=='')list.append(el('dt',k),el('dd',v))};
+ field('初始手工建议',r.early);field('实际处理',human[r.manual]);field('来源处置',action[r.action]);field('本地价值判断',action[r.retention]);
+ if(r.current_label)field('后期建议',r.current_label+'（手工） / '+action[r.current_action]+'（程序）');
+ field('备份部署',r.agents+' 个标识，'+r.paths+' 条路径');field('文件与依赖',r.files+' 个文件，'+r.dependencies+' 条静态引用');
+ for(const app of data.applications_now.filter(a=>a.name===r.name))field('实时补查',app.provider+' · '+app.name+' '+app.version+'，不计入备份结果');
+ if(r.used_by.length)field('被调用',r.used_by.join('、'));
+ if(r.instructed)field('用户指令','AGENTS.md 指定入口');
+ if(r.host_count)field('上游新版','新增 '+r.host_count+' 项包外引用，需核对宿主环境');
+ if(r.current_optional)field('展示入口','仅提示可简化。移除会影响独立命令。');
+ field('原来源线索',r.evidence_kind+' · '+[r.candidate,r.old_path].filter(Boolean).join('/'));
+ field('上游核验',upstream[r.status]);field('目标可信度',confidence[r.confidence]);
+ if(r.repo)field('核验地址',r.repo+' / '+(r.path||'仓库根目录'));
+ if(r.extra_paths.length)field('其他同名路径',r.extra_paths.join('、'));
+ field('承接资料',r.ref);field('撤下提交',r.commit);
+ if(r.prior_equal!==undefined&&r.prior_equal!==null)field('历史主文件',r.prior_equal?'与撤下前一版一致':r.historical?'与更早的历史版本一致':r.description_only?'仅触发描述不同':'未证实一致');
+ if(r.prior_tree!==null)field('撤下前整目录',r.prior_tree?'一致':r.prior_changes+' 个文件有差异，需按文件核实');
+ if(r.tree_equal!==null)field('目录核验',r.tree_equal?'一致':'缺少 '+r.absent_files+' 个，新增 '+r.added_files+' 个，内容变化 '+r.changed_files+' 个，权限变化 '+r.permission_changes+' 个');
+ if(r.bound_rev)field('手工登记提交',r.bound_rev);field('核验提交',r.rev);field('备份文件指纹',r.fingerprint);
+ $('detail').showModal();$('detail').scrollTop=0
+}
+$('close').onclick=()=>$('detail').close();
+$('find').oninput=$('filter').onchange=draw;
+$('reset').onclick=()=>{$('find').value='';$('filter').value='0';draw()};
+function focusFilter(index){$('find').value='';$('filter').value=String(index);draw();$('all').scrollIntoView()}
+$('diff').onclick=()=>focusFilter(1);
+$('archive-assets').onclick=()=>focusFilter(filters.findIndex(([,fn])=>fn===withAssets));draw();
+const steps=['原始备份','首次恢复','合并旧入口后','清理与换源后','当前库'];
+$('method').append(table(['手工阶段','技能','Git 绑定','部署记录','去重路径'],data.phases.map((x,i)=>[steps[i],x.skills,x.git,x.deployments,x.paths])));
+for(const message of [
+ '仅使用备份数据库和技能目录。安装锁、插件清单、用户指令和公开 Git 历史是补充证据。人工报告和阶段数据库只用于事后比对。',
+ '分析了 '+count(scan.pairs)+' 对原始技能和 '+count(current.pairs)+' 对当前技能。相似度和共同词对用于发现线索，无法证明模型已掌握该能力。',
+ '结构核查使用备份中的目录指纹、上游变更、承接资料、已知保护条件和调用方。组内引用仅在同一仓库、版本、合并提交及主目录下核对。直接移除建议一律另行复核。此处不评判任务执行效果。',
+ '历史对照中，是否精简相同 '+m.agreement+' / '+scan.total+' 项，恢复仓库与路径相同 '+m.matched+' / '+m.recovered+' 项，保留与按需标签相同 '+same+' / '+priorCount+' 项。标签不用于上面的结构核查。',
+ '首次端到端试跑遇到网络失败、同名目录和组内引用。经修正再验收，属于同一案例的回归结果，未衡量对新技能库的准确率。',
+ data.replay?'与固定提交回放相比，'+data.replay.different_decisions.length+' 项判断不同，'+data.replay.different_revisions.length+' 项核查提交不同。备份不含当时真实的链接指向。':'备份不含当时真实的链接指向。'
+])$('method').append(el('p',message));
+</script>
+</html>

@@ -1,0 +1,1807 @@
+{
+  "schema": 1,
+  "patterns": {
+    "rust-port": [
+      [
+        "\\b(?:an? |the )rust port of\\b"
+      ],
+      [
+        "(?:翻成|译成|换成|改用|重构成|搬到|迁往|转写为|改写为)\\s*rust"
+      ],
+      [
+        "\\b(?:turn|convert|port|translate|rewrite|adapt|reimplement|move|migrate|rebuild|replace)\\b",
+        "\\b(?:into|to|using|in|as|with) (?:a |an |safe |idiomatic |modern ){0,3}rust\\b"
+      ]
+    ],
+    "rust-best-practices": [
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "(?:习惯|错误类型|泛型|迭代器|结构体|trait|result|生命周期|智能指针|borrow|idiom|ownership|lifetime|clippy|async|enum|unwrap|newtype)"
+      ],
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "所有权|借用|错误处理|分配|惯用|地道|并发|异步|安全抽象|模式匹配|trait|enum|clone|lifetimes?|iterators?|result|error handling|smart pointers?|borrow|idiomatic|unsafe"
+      ],
+      [
+        "\\b(?:write|implement|build|create|develop|design|add)\\b|写|实现|设计|编写|做",
+        "(?<![a-z])rust(?![a-z])",
+        "\\b(?:crate|library|struct|function|utility|module|helper|program|enum|cli|iterator|parser|trait)\\b|函数|结构体|小工具|程序|模块|命令行工具|类库|rust\\s*(?:库|包|组件)"
+      ],
+      [
+        "(?:用|使用|通过|基于)\\s*rust\\s*(?:写|编写|开发|做|实现|构建)"
+      ]
+    ],
+    "python-expert": [
+      [
+        "写|实现|创建|做|开发|构建|给我",
+        "(?<![a-z])python\\s*(?:的|小)?(?:解析器|转换器|生成器|迭代器|脚本|函数|模块|工具|类|程序)"
+      ],
+      [
+        "\\bpython(?:3)?(?: [a-z0-9-]+){0,2} (?:utility|tool|script|module|function|program|worker|daemon|command|helper|cli)\\b",
+        "\\b(?:write|generate|make|build|develop|implement|draft|produce|create|design|need|want|refactor|would like|give (?:me|us)|prepare)\\b"
+      ],
+      [
+        "(?<![a-z])python(?![a-z])",
+        "重构|改成|优化|精简|简洁|惯用|标准库|写法|类型|改写|异步|上下文管理|refactor|pythonic|idiom|dataclass|pathlib|typing|type hint|type annotation|context manager|asyncio"
+      ],
+      [
+        "(?<![a-z])python(?![a-z])",
+        "装饰器|生成器|迭代器|类方法|协程|类型注解|异常处理|多线程|迭代|exception|iterators?|generators?|typed |decorators?|concurren|type hints|clean .{0,12}code|async|contextlib|\\b(?:pep.?8|ruff|mypy)\\b"
+      ],
+      [
+        "\\bpython(?:3)?\\b",
+        "\\b(?:rewrite|refactor|fix|modify|write|code|test|lint|develop|implement|convert|optimis?e|optimize|handle|type[ -]?hint|importer|module|function|snippet|package|idiom|generator|coroutine|asyncio)\\b|改写|修复|重构|实现|优化|函数|类型|脚本|调试"
+      ],
+      [
+        "(?<![a-z])python(?:3)?(?![a-z])",
+        "脚本|程序|命令行|工具|函数|模块|封装|重构|类型注解|\\b(?:script|cli|program|tool|function|implementation|module|class|typing)\\b"
+      ],
+      [
+        "\\bpython (?:[a-z-]+ ){0,2}(?:program|script|tool|utility|command|module|package|function|parser|class)\\b",
+        "^(?:an? |another )?(?:separate )?python\\b|\\b(?:need|want|write|generate|develop|deliver|build|prepare|create|implement|produce|provide|supply|give)\\b"
+      ]
+    ],
+    "code-reviewer": [
+      [
+        "审[查阅核]|审一下|审一审|走查|评审|\\b(?:review|inspect|critique|audit)\\b",
+        "代码|补丁|变更|提交|合并请求|(?<![a-z])(?:prs?|diffs?|pull requests?|patch(?:es)?|commits?|code)(?![a-z])"
+      ],
+      [
+        "\\b(?:review|inspect|audit|critique|look (?:at|over|through))\\b",
+        "\\b(?:pull request|merge request|pr|patch|code change|diff|changeset|implementation)\\b"
+      ],
+      [
+        "审查|审阅|评审|走查|\\b(?:review|audit|inspect)\\b",
+        "改动|变更|代码|补丁|提交|拉取请求|\\b(?:patch|pr|pull request|diff|code changes?|commits?)\\b",
+        "行号|标到行|意见|标出|风险|隐患|泄漏|性能|瓶颈|逻辑|事务|兼容|测试缺口|findings?|line numbers?|affected lines?|risks?|defects?|leaks?|regressions?|correctness|race conditions?|performance"
+      ],
+      [
+        "合并请求|拉取请求|代码变更|代码改动|这份\\s*(?:diff|pr|patch)",
+        "看看|看一下|看一遍|检查|过一遍|帮我看|审一遍",
+        "风险|严重程度|代码位置|行号|隐患|缺陷|触发条件"
+      ]
+    ],
+    "receiving-code-review": [
+      [
+        "审查人|评审人|审阅者|审查者|审查(?!页)|评审(?!页)|review(?:ers?)?|pull request",
+        "建议|反馈|意见|逐条|采纳|反驳|质疑|是否合适|改不改|不同意|有道理|suggestions?|comments?|feedback|disagree|push back|reviewer wants"
+      ],
+      [
+        "(?:评审|审查|审阅)(?:人|者|同事)?(?:的)?(?:意见|反馈|建议|评论)|(?:代码|补丁|改动).{0,20}收到.{0,8}(?:反馈|意见|建议)",
+        "合理|成立|核实|核对|采纳|驳回|如何回复|验证|确认"
+      ]
+    ],
+    "requesting-code-review": [
+      [
+        "发起.{0,6}(?:审查|评审)|请人.{0,5}(?:审查|评审)|找人.{0,5}(?:review|评审)|(?:ask|invite|request).{0,22}(?:someone|peer|colleague|colleagues|teammate|someone else).{0,8}review"
+      ],
+      [
+        "安排|邀请|找一个|请求|准备|指定|\\b(?:arrange|request|commission|organize|invoke|assign|schedule|brief|invite|ask for|bring in)\\b",
+        "审查人|审查者|评审人|独立.{0,6}(?:审查|审阅|评审)|(?:independent|external|outside|another) (?:code )?review|reviewer",
+        "改动|提交|分支|代码|合并|变更|实现|补丁|检查|需求|patch|branch|changes?|code|commit|merge|implementation"
+      ],
+      [
+        "\\b(?:want|need|request|arrange|seek|ask for|schedule) (?:an? )?(?:independent|second|external|peer) (?:code )?review\\b",
+        "\\bbefore (?:we )?(?:merg(?:e|ing)|releasing|shipping|landing|commit(?:ting)?)\\b"
+      ]
+    ],
+    "executing-plans": [
+      [
+        "(?:按|照|根据).{0,12}(?:清单|计划|步骤)|\\b(?:follow|execute) .{0,24}(?:plan|checklist)\\b",
+        "实施|执行|落实|分批|按批|\\b(?:batches|checkpoints?|implement)\\b"
+      ],
+      [
+        "计划|\\bplan\\b",
+        "执行|按.{0,6}计划.{0,7}(?:做|开始|落地|实施)|照着|照此|按步骤推进|\\b(?:execute|carry out|follow|implement|work through|proceed with|start working through|put into practice)\\b"
+      ]
+    ],
+    "dispatching-parallel-agents": [
+      [
+        "agent|智能体|代理|助手",
+        "各自|并行|分别|独立|并发|parallel|simultaneous|independent",
+        "分派|开[两三四五0-9]|子\\s*(?:agent|代理|智能体)|分给|分配|调度|委派|派出|sub.?agents?|dispatch|delegate|assign|split|spawn"
+      ],
+      [
+        "agents?\\b|子代理|代理|智能体",
+        "并行|同时.{0,12}处理|in parallel|concurrently|parallelize|parallelise",
+        "separate|independent|unrelated|assign|delegate|dispatch|each|独立|互不相关|每个|分别|分配"
+      ],
+      [
+        "\\b(?:send|have|give|put|let|get|start|task)\\b.{0,30}\\b(?:agents?|assistants?|workers?)\\b",
+        "\\b(?:in parallel|concurrently|independently|disjoint|separate|at the same time)\\b"
+      ]
+    ],
+    "writing-plans": [
+      [
+        "实施方案|开发步骤|编码计划|implementation steps|coding plan|engineering plan",
+        "分解|细化|写|拆|制定|撰写|design|write|draft|prepare|break"
+      ],
+      [
+        "(?:拆成|整理成|制定|拟定|编写|规划|写出|列出|分解成).{0,18}(?:实现计划|实施计划|编码计划|开发计划)",
+        "实现|实施|拆|步骤|文件|测试|验证"
+      ],
+      [
+        "\\b(?:lay out|sketch|draft|devise|prepare|produce|design|outline|write|draw up|break .{0,30}into)\\b",
+        "\\b(?:implementation|engineering|development|coding) (?:plans?|steps?)\\b"
+      ]
+    ],
+    "swiftui-pro": [
+      [
+        "(?<![a-z])swiftui(?![a-z])",
+        "搭|做|写|实现|构建|重构|审[阅查]|优化|开发|创建|设计|编写|(?:需要|给我|请准备)一[个份张]|\\b(?:build|implement|make|design|write|review|refactor|port|create|would like|give (?:me|us)|need|want|prepare)\\b",
+        "页|屏|视图|导航|列表|组件|动画|界面|布局|表单|\\b(?:views?|screens?|lists?|pages?|layouts?|animations?|interface|navigation|forms?)\\b"
+      ]
+    ],
+    "technical-writer": [
+      [
+        "开发者(?:接口)?手册|接口手册|接口说明书|\\bapi (?:reference|manual|handbook)\\b",
+        "生成|写|出一份|整理|创建|\\b(?:generate|write|draft|create|produce|prepare)\\b"
+      ],
+      [
+        "写|起草|编写|整理|完善|制作|出一份",
+        "安装教程|配置教程|使用教程|快速上手|安装指南|开发者指南|运维手册"
+      ],
+      [
+        "用户手册|接入指南|安装手册|操作手册|安装文档|命令行手册|使用说明书|developer documentation|onboarding guide|setup guide",
+        "写|起草|整理|编制|设计|补充|制作|(?:需要|给我|请准备)一份|draft|author|create|write|prepare|document"
+      ],
+      [
+        "接口|api|sdk|webhooks?|endpoints?|command.line|cli |library",
+        "\\bdocument\\b|documentation|reference|\\bmanual\\b|how.to guide|用法示例|参数说明"
+      ],
+      [
+        "操作指南|入门教程|使用教程|开发手册|参考手册|部署手册|集成文档|入门手册|操作流程手册|how.to guide|step.by.step guide|operations? manual|field manual|instruction manual|operator.s guide",
+        "给|写|缺|做|拟|制作|整理|准备|补|draft|prepare|need|write|create|produce|make"
+      ],
+      [
+        "排[障错]手册|维护手册|故障(?:排查|处理)指南|运维手册|上机手册|用户指南|\\b(?:user|operating|quick[ -]?start|troubleshooting|end[ -]?user|customer) (?:manual|guide|handbook|documentation)\\b|\\brunbook\\b",
+        "写|拟|编|整理|制作|做|缺|需要|补|起草|撰|完善|\\b(?:add|author|draft|write|need|produce|want|create|prepare|make|update|document|would like|give (?:me|us))\\b"
+      ],
+      [
+        "写|编|整理|起草|撰写|产出|制定|\\b(?:write|draft|prepare|create|document|publish|produce)\\b",
+        "操作指南|用户指南|操作手册|排障手册|运维手册|使用手册|技术手册|runbook|(?:user|operator|maintenance|troubleshooting|operations|installation|configuration|setup|developer) (?:guide|manual|documentation)"
+      ],
+      [
+        "\\b(?:could (?:also )?use|need|needs|want|deliverable|prepare|would like)\\b",
+        "\\b(?:user|developer|integration|deployment|quick[ -]?start|troubleshooting|installation) (?:guide|reference|manual|tutorial|instructions?)\\b"
+      ],
+      [
+        "写|制作|拟一|撰写|起草|编制|编写",
+        "(?:用户|使用|操作|开发者|部署|排错|排障|故障排查|调试|安装|运维|入门)(?:[一-龥]{0,6})?(?:教程|指南|手册|文档|问答)"
+      ],
+      [
+        "\\b(?:prepare|write|draft|author|compose|create)\\b",
+        "\\b(?:troubleshooting|trouble[ -]?shooting|developer|deployment|installation|user) (?:tutorial|faq|walkthrough|instructions|guide|guidebook|runbook)\\b"
+      ],
+      [
+        "\\b(?:need|owe|deliver|want|give|send|create|require|provide|prepare|publish|produce|draft|write)\\b",
+        "\\b(?:user|operator|quick[ -]?start|reference|setup|usage|deployment|integration|client|troubleshooting) (?:guide|manual|instructions?|tutorial)\\b"
+      ],
+      [
+        "(?:写|要|给|提供|交付|编写|起草|出|准备).{0,26}(?:使用说明|操作指引|使用手册|用户手册|入门教程)",
+        "程序|配置|代码|接口|用户|面向|教.{1,6}怎么|步骤|错误|安装|部署"
+      ],
+      [
+        "\\b(?:give|write|prepare|draft|create|produce|supply|provide|need)\\b",
+        "\\b(?:getting[ -]started|quick[ -]?start|step[ -]by[ -]step|developer|operator|installation|integration|api) (?:guide|tutorial|manual|instructions?|walkthrough)\\b"
+      ],
+      [
+        "\\b(?:user|operator|installation|setup|integration|maintenance|reference|configuration|quick[ -]start) (?:guide|manual|handbook|tutorial)s?\\b",
+        "^(?:a |an |another )?(?:separate )?(?:user|operator|installation|setup|integration|maintenance|reference|configuration|quick[ -]start) (?:guide|manual|handbook|tutorial)\\b|\\b(?:write|draft|need|prepare|create|deliver|publish|want|supply|provide|give)\\b|\\bas (?:an? )?(?:examples?|samples?) in\\b"
+      ],
+      [
+        "(?:api|接口|sdk|端点|请求|调用方).{0,9}(?:参考文档|参考资料|开发手册|调用说明|使用指南)",
+        "请|写|整理|给|生成|起草|制作|编制"
+      ]
+    ],
+    "meeting-notes": [
+      [
+        "会[上议]|例会|周会|会谈|讨论会",
+        "速记|笔记|手记|记录稿",
+        "定了什么|决定|决议|谁负责|责任人|待办|行动项"
+      ],
+      [
+        "会谈|会议|例会|讨论会|复盘会|会后|周会|研讨会|stand.?up|meeting|transcript",
+        "会议纪要|整理.{0,12}纪要|决定|结论|跟进|待办|负责人|决策|recap|minutes|action items|decisions|summari[sz]e"
+      ],
+      [
+        "\\b(?:prepare|take|draft|write|record|compile|produce) (?:the |some )?minutes\\b"
+      ],
+      [
+        "录音|会议转录|讨论记录|通话记录|议事记录|会议内容|录音稿|transcript|standup|meeting recording|call notes",
+        "纪要|整理|拍板|决议|负责人|待办|议题|行动|minutes|decisions?|actions?|summar|takeaways?|follow.ups?|owners"
+      ],
+      [
+        "\\bminutes\\b",
+        "\\b(?:calls?|proceedings?|committee|council|recording|agenda|board|discussion|conference|votes?|motions?|attendees?|decisions?|follow-ups?|took place|plenary|briefing|workshop)\\b",
+        "\\b(?:make|write|draft|take|turn|prepare|give|produce|record|summari[sz]e|compile|create|keep|send|capture|convert|publish|need|want|include|list|extract|recap|format|distribute)\\b"
+      ],
+      [
+        "纪要|会议记录|决议和待办|行动项",
+        "通话|会议|会议室|评审会|座谈|圆桌|口述|录音|速记|沟通记录|通话记录|讨论|逐字稿|转录|会议实录"
+      ],
+      [
+        "\\b(?:meeting|staff|team|committee|conference|project|client|planning|status|sales|board|budget|weekly|standup)\\b.{0,34}\\b(?:recording|minutes|transcript|call|sync|notes)\\b",
+        "\\b(?:action items?|follow[ -]?ups?|approved|decisions?|owners?|assignments?|attendees?|next steps|deadlines?|votes?)\\b"
+      ],
+      [
+        "纪要",
+        "会|转写|决议|期限|跟进|待办|责任人|录音|逐字稿|记录"
+      ],
+      [
+        "\\b(?:formal |meeting |session )?minutes\\b",
+        "\\b(?:transcript|call|recording|agenda|approvals|owners|action items?|decisions|meeting notes|attendees)\\b"
+      ],
+      [
+        "会议|例会|开会|录音|逐字稿|转写",
+        "整理.{0,14}纪要|提炼.{0,8}(?:决定|决议|待办)"
+      ]
+    ],
+    "email-drafter": [
+      [
+        "\\b(?:give (?:me|us)|prepare|provide|supply|produce) (?:an? |the )?(?:[\\w-]+ ){0,3}e-?mail (?:to|for|about|asking|requesting|confirming)\\b"
+      ],
+      [
+        "\\b(?:draft|compose|write|send|craft|prepare)\\b.{0,34}\\b(?:reply|response) to\\b",
+        "\\b(?:subject line|sign.off|salutation|mailbox|inbox|email|recipient|greeting|closing)\\b"
+      ],
+      [
+        "回复|写给|回信|一封|回一封",
+        "主题.{0,5}正文|正文.{0,5}主题|署名.{0,8}称呼|称呼.{0,8}署名"
+      ],
+      [
+        "(?:给.{1,15})?(?:写|起草|拟|代拟|撰写|发|回).{0,10}(?:一封信|封信|一封.{0,8}函|致信|商务函|邮件|电邮)|\\b(?:craft|draft|write|compose|author|reply to).{0,26}(?:e-?mail|business letter|apology letter)\\b"
+      ],
+      [
+        "\\b(?:separate|another|second|short|confirmation|follow.up|formal|thank.you|apology) e-?mail\\b",
+        "\\b(?:to|for|about|regarding|confirming|asking|requesting|informing|explaining|draft|reply|send|write)\\b"
+      ],
+      [
+        "(?:拟|起草|代写|撰写|发|写)(?:一|两)?封.{0,24}(?:邮件|电邮|邀请函)|\\b(?:i|we|they|you|team|office) (?:also |still )?(?:need|want|would like|require)s? (?:you to send |an? |the )?(?:\\w+[ -]){0,3}e-?mail\\b",
+        "封|邮件|\\b(?:to|for|about|regarding|asking|thanking|requesting|confirming|informing|explaining)\\b"
+      ],
+      [
+        "\\b(?:draft|compose|write|send) (?:an? |the )?(?:short |brief |polite )?(?:reply|response) to\\b",
+        "\\b(?:asking|thanking|declining|accepting|apologizing|requesting|confirming|inviting)\\b"
+      ],
+      [
+        "\\b(?:write|draft|compose|send)\\b.{0,23}\\b(?:reply|response) to\\b",
+        "\\b(?:manager|director|teacher|professor|client|customer|author|sender|vendor|landlord|supplier|colleague|applicant|team|organizer|editor)\\b"
+      ],
+      [
+        "(?:另?一[封份](?:是|为)|想要一封|我需要一封).{0,22}(?:客户|顾客|供应商|同事|老师|同学|合作方|家长|读者).{0,6}邮件"
+      ]
+    ],
+    "strategy-advisor": [
+      [
+        "市场|竞争|战略|增长|商业模式|公司|market|business|competitive|growth|swot",
+        "进入|开拓|战略|扩张|策略|定位|布局|竞争|护城河|strateg(?:y|ic|ies)|expansion|positioning|market entry|go.to.market|swot"
+      ],
+      [
+        "(?:growth|business|product|company|sales|pricing|market|brand|corporate|competitive|commercial|channel) strateg(?:y|ies)|商业战略|商业策略|增长(?:战略|策略)|业务战略|战略转型"
+      ],
+      [
+        "\\b(?:strategic|strategy)\\b",
+        "\\b(?:compete|positioning|advantage|partners|direction|investment|market|long[ -]term|year)\\b"
+      ]
+    ],
+    "decision-helper": [
+      [
+        "\\b(?:compare|weigh|evaluate|assess)\\b",
+        "\\b(?:costs?|risks?|benefits?|trade[ -]?offs?|criteria|priorities)\\b",
+        "\\b(?:help me (?:choose|pick|decide)|choose one|recommend (?:one|which)|pick one)\\b"
+      ],
+      [
+        "拿不定|选不出|难以抉择|纠结|选哪|权衡|利弊|各打分|优劣|决策矩阵|pros and cons|weigh .{0,20}options|help me (?:decide|choose)|decision matrix|trade.?offs",
+        "方案|选择|比较|对比|决策|打分|权衡|成本|风险|综合|优劣|该选|利弊|option|choice|versus|between|alternatives|\\bor\\b|which"
+      ],
+      [
+        "决策表|决策树|决策矩阵|加权比较|权重|打分表|权衡.{0,6}利弊|利弊.{0,6}权衡|decision (?:table|matrix|framework)|weighted (?:score|comparison|criteria|matrix)|(?:help me )?(?:weigh|choose|decide|deciding) .{1,65}\\b(?:against|between|or|versus|vs)\\b"
+      ],
+      [
+        "加权(?:选择|决策|评分|评估|表|比较|分数|建议)|决策(?:树|矩阵|表)|多(?:标准|准则|维度)决策|weighted (?:decision|score|choice|matrix|evaluation)|decision matrix"
+      ],
+      [
+        "加权(?:选择|比较|排序|挑选|打分|评分|衡量|决策|优先级)|\\b(?:score|rank|rate|choose|select|compare|decide|evaluate|weigh)\\b.{0,95}\\b(?:weighted|weights?|criteria|weighting)\\b"
+      ],
+      [
+        "加权.{0,6}(?:决策|矩阵|打分)|决策矩阵|weighted (?:decision|matrix)",
+        "比较|比选|选择|方案|选项|取舍|优先|排序|打分|成本|between|compare|rank|choose|options|alternatives"
+      ],
+      [
+        "拿个?主意|权衡|比较|对比|帮我.{0,16}选|帮忙.{0,12}挑",
+        "选一[个款种家]|挑一[个款种家]|买哪|挑哪|选哪|二选一|两款|两家|三款|三家"
+      ],
+      [
+        "\\b(?:weigh(?:ing)?|rank|evaluate|compare)\\b",
+        "\\b(?:pick one|decide between|choose between|recommend (?:an?|one|the)|which (?:one|to))\\b"
+      ],
+      [
+        "\\b(?:decide|deciding|choose|choosing|torn|pick|picking) between\\b",
+        "\\b(?:weigh|weight|trade[ -]?offs?|balance|pros and cons|which (?:option|choice)|criteria|compare|decision matrix)\\b"
+      ]
+    ],
+    "data-analyst": [
+      [
+        "\\b(?:sql|pandas|dataframe)\\b",
+        "\\b(?:estimates?|bootstrap|confidence intervals?|trends?|effects?|variance|correlations?|outliers?)\\b"
+      ],
+      [
+        "(?<![a-z])(?:pandas|sql|csv|parquet|dataframe)(?![a-z])",
+        "比较|聚合|对比|拆分|计算|汇总|统计|分析|compare|break down|summari[sz]e|trends?|distribution|aggregat|segment|ratio|group by|outlier|cohort|\\banalysis\\b"
+      ],
+      [
+        "(?<![a-z])(?:pandas|sql|csv|dataframe|excel|tsv)(?![a-z])",
+        "算|分析|汇总|排名|查找|筛选|找出|分组|比例|占比|按[年月天周日]|计算|聚合|相关性|频次|回归|aggregate|breakdown|trend|compute|calculate|group|compare|per (?:month|day|year)|count by|distribution|retention|cohort|percent|correlation"
+      ],
+      [
+        "统计|计算|汇总|聚合|分组|去重|分析|占比|人数|销量|求和|平均值|中位数|分位数|[逐按][天日周月年]|\\b(?:query|run|compute|count|totals?|return|group|join|select|distinct|sum|filter|aggregate|mean|median|correlation|deduplicate|rows?|per)\\b",
+        "\\b(?:sql|pandas|dataframe|excel|csv|duckdb|sqlite|postgres(?:ql)?)\\b|数据分析"
+      ],
+      [
+        "(?<![a-z])(?:pandas|dataframes?)(?![a-z])",
+        "算|核|清洗|表|求|统计|提取|合并|汇总|分组|分布|分析|哪些|多少|\\b(?:net|gross|revenue|calculate|compute|column|join|aggregate|compare|clean|which|filter|count|report|group|total)\\b"
+      ],
+      [
+        "(?<![a-z])(?:pandas|dataframe|sql|polars|numpy)(?![a-z])",
+        "分析|聚合|数据集|分组|统计|分位数|计算|比较|置信区间|异常值|汇总|quantify|aggregate|group by|analy[sz]e|outliers?|summari[sz]e|confidence interval|compare|distribution|median|calculate"
+      ],
+      [
+        "(?<![a-z])sql(?![a-z])",
+        "按.{1,12}(?:求|取|统计|计算|汇总)|[年月日周]均|计数|分组|求和|环比|同比|\\b(?:count|sum|total|average)s?\\b"
+      ],
+      [
+        "明细|记录表|统计表|打卡记录|签到表|名单|流水表|原始数据|数据表|原始记录",
+        "计算|算一下|求出|汇总|统计|分析|对比|分组",
+        "按|每[天周月年日]|分时|占比|比率|人数|数量|次数|平均|率|总计|比例"
+      ]
+    ],
+    "visualization-expert": [
+      [
+        "\\b(?:draw|prepare|make|render|design|create|generate) (?:a |the )?(?:[a-z]+ ){0,2}(?:chart|plot|histogram)\\b",
+        "\\b(?:results?|data|values|numbers|figures|labels|legend|axes|totals|comparison)\\b"
+      ],
+      [
+        "绘制|制作|生成|绘出|绘成",
+        "柱状图|条形图|折线图|饼图|散点图|箱线图|直方图|热力图"
+      ],
+      [
+        "(?:图表|哪种图|哪类图|可视化|\\bcharts?\\b|\\bplots?\\b|graph type|visuali[sz]ation)",
+        "建议|怎么呈现|怎么展示|选|合适|推荐|比较|趋势|分布|对比|展示|呈现|communicate|recommend|suggest|best|compare|present|distribution|trend|choose|suitable|display"
+      ],
+      [
+        "图表|哪种图|可视化|数据图|\\b(?:chart|plot|graph|visuali[sz]ation)s?\\b",
+        "设计|选择|效果|清晰|突出|直观|展示|比较|颜色|读者|表达|适合|编码|可读性|design|pick|recommend|readable|convey|present|show|colou?r|compare|illustrate|display|which chart"
+      ],
+      [
+        "可视化|图表|折线图|条形图|柱[状形]图|饼图|热[力度]图|散点图|雷达图|瀑布图|直方图|箱线图|环形图|桑基图|气泡图|堆叠图|图形类型|横纵轴",
+        "选|挑|画|展示|适合|怎么|类型|表现|比较|对比|坐标|分布|标注|变化|比例|份额|趋势|推荐|建议|设计|读者|横轴|纵轴|刻度"
+      ],
+      [
+        "\\b(?:chart|charts|plot|plots|scatterplot|histogram|visuali[sz]ation|infographic|boxplot|heatmap|line graph|bar graph|axes)\\b",
+        "\\b(?:select|choose|advise|pick|recommend|plot|visuali[zs]e|best|which|what|trend|compare|axis|axes|label|distribution|represent|show|draw|design|encode)\\b"
+      ],
+      [
+        "可视化|图表|柱状图|折线图|散点图|条形图|\\b(?:chart|graph|plot)\\b",
+        "误导|截断|对比失真|坐标轴|横轴|纵轴|不当|评价|\\b(?:distort\\w*|mislead\\w*|deceptive|truncated|axis|axes)\\b"
+      ],
+      [
+        "统计图|图表|数据可视化|比较图|分布图|趋势图|坐标轴|图例|制图|箱线图|图形化展示|\\b(?:visuali[sz]e|plots?|charts?|legend|axes|outliers?)\\b",
+        "选择|选[哪用一图]|挑选|适合|合适|画|标注|对比|表达|绘制|分面|展示|中位数|\\bhow (?:can|should|would|could)|\\b(?:compare|choose|pick|design|select|show|label|illustrate|which|best way)\\b"
+      ],
+      [
+        "数据|分布|趋势|指标|均值|占比|数据量|变量",
+        "选.{0,9}图|图.{0,6}合适|分面|对数轴|双轴"
+      ],
+      [
+        "选图|图的选型|分面|轴标签|图表类型",
+        "标注|刻度|图例|数据|销售|积压|变化|指标|对比|趋势|类别|数量|比例|分布|差异"
+      ],
+      [
+        "(?:做|出|画|绘|制)(?:一?张|一?幅|一?个|成)?图",
+        "统计|人数|客流|销量|数据|高峰|分布|趋势|对比|峰值|指标"
+      ],
+      [
+        "各.{0,9}趋势|销售|退票|客流|对比|走势|分布|同期|趋势",
+        "趋势(?:对比)?图|对比图|横向对比图|一张.{0,12}(?:图表|比较图|变化图|统计图)"
+      ],
+      [
+        "\\b(?:draw|provide|make|create|produce|design|sketch|give|supply|which)\\b",
+        "\\b(?:charts?|plots?|graph|graphs)\\b",
+        "\\b(?:comparing|compare|showing|represent|mock[ -]?up|distribution|breakdown|trend|axes|series|denominators?)\\b"
+      ],
+      [
+        "用什么图|用哪(?:个|种)图|画什么图|如何选图|图表怎么选",
+        "示意|分母|时间范围|标出|公平|图例|坐标|趋势|占比|比较|对比|样本"
+      ]
+    ],
+    "vercel-react-native-skills": [
+      [
+        "react[ -]?native|\\bexpo\\b",
+        "手势|反馈|屏幕|交互|渲染|动画|原生|缩放|长按|点击|滑动|列表|\\b(?:gesture[s]?|haptics?|pinch|scroll|flatlist|pressable|native modules?|reanimated|keyboard)\\b"
+      ],
+      [
+        "react[ -]?native",
+        "安卓|列表|滚动|移动端|优化|应用|组件|\\b(?:expo|android|ios|scrolling|list|app|mobile)\\b"
+      ]
+    ],
+    "sprint-planner": [
+      [
+        "\\bsprints?\\b|冲刺|迭代",
+        "容量|安排|插入|插进|排期|估点|本[周轮]|待办|故事点|优先级|规划|计划|工作量|\\b(?:stories|capacity|backlog|velocity|estimates?|prioriti[sz]e|scope|commitments?|planning)\\b"
+      ],
+      [
+        "冲刺|迭代|\\bsprints?\\b",
+        "规划|计划|排一下|容量|排期|安排|估算|排进|估点|\\b(?:plan|size|schedule|allocate|capacity|scope|backlog|prioriti[sz]e)\\b"
+      ]
+    ],
+    "ux-designer": [
+      [
+        "\\b(?:usability|user) (?:sessions?|studies|study|interviews?|testing|tests?|research|walkthroughs?)\\b",
+        "\\b(?:prepare|plan|design|moderate|observe|recruit|script|protocol|scenario|tasks|conduct|participants?)\\b"
+      ],
+      [
+        "用户旅程|低保真|线框图|原型测试|可用性测试|用户访谈|用户流程|交互流程|wireframes?|usability test|user (?:flow|journey|interviews?|research)|low.fidelity"
+      ],
+      [
+        "用户画像|用户角色|同理心地图|体验地图|信息架构|user personas?|usability stud(?:y|ies)|persona[s]? (?:map|profile)|journey map|user experience (?:study|design|research)"
+      ],
+      [
+        "访谈|用户观察|可用性|observations?|interview(?:ees?|s|ed)?|participants?",
+        "痛点|归纳|需求洞察|研究报告|场景|任务流|原型|personas?|pain points?|findings|themes|usability|research insights?"
+      ],
+      [
+        "(?:ux|用户体验|交互|可用性|确认框|弹窗|交互流程)",
+        "按钮文案|按钮文字|控件名称|操作提示|界面文案|错误提示|微文案|button (?:text|labels?|copy)|microcopy"
+      ],
+      [
+        "\\b(?:sketch|design|map|prototype|outline|draw|lay out|create|diagram|redesign|model)\\b",
+        "\\b(?:sign[ -]?up|check[ -]?out|registration|user|reservation|booking|payment|order|login|onboarding|return|cancellation|purchase|application|customer) (?:journey|flow|wireframes?|screens?)\\b"
+      ]
+    ],
+    "ego-browser": [
+      [
+        "浏览器|网址|页面|网页|https?://|site|\\bpage\\b|browser",
+        "截.{0,7}(?:图|屏)|填.{0,5}表|点开|抓取|点选|勾选|登录|录制操作|截图|screenshot|take a capture|click|log in|fill in|select an? option",
+        "打开|访问|浏览器|跳转|登录|open|visit|browse|navigate"
+      ],
+      [
+        "浏览器|网址|网页|站点|网站|https?://|\\bbrowser\\b",
+        "打开|访问|浏览|进入|点击|跳转|open|visit|browse|navigate",
+        "打开.{0,14}(?:站|页|网址)|展开|输入|点一遍|点进|点按|下载|截图|切换|滚动|查看|提取|模拟|找到|看看|操作|inspect|locate|expand|switch|capture|find|select|scroll|extract|download|submit|navigate|interact|page|website|\\bsite\\b"
+      ],
+      [
+        "网页.{0,10}操作|打开.{0,12}(?:网页|网站|浏览器)|浏览器里",
+        "勾选|点击|选中|切换|截[屏图给]|表单|输入|下载|填入|导出|页面|登录|展开"
+      ],
+      [
+        "浏览器|页面上|网页上|网站里|browser|on the page|web page",
+        "打开|点[击开]|切到|登录|滚到|截图|截[取下]|抓取|填写|访问|open|log in|click|take a screenshot|navigate|follow the link|extract|visit"
+      ]
+    ],
+    "fact-checker": [
+      [
+        "流传|网传|帖子|报道|传言|说法|断言|传闻|消息|rumou?r|claim|viral|report|assertion",
+        "求证|是真的吗|查真|查查|核对|是否靠谱|有没有依据|可信|verify|credible|true|accurate|check|reliable|evidence"
+      ],
+      [
+        "核实|查证|证实|求证|查.{0,10}(?:靠不靠谱|对不对|是不是真的|真假|真伪|属实)|是否属实|是真是假|辟谣",
+        "原始|权威|一手|来源|证据|出处|引用|官方|依据|研究|媒体|机构|报道|说法|主张|真假|事实|这句话|传言|可信|原文"
+      ],
+      [
+        "\\b(?:verify|debunk|fact[ -]?check|substantiate|check|corroborate|investigate)\\b",
+        "\\b(?:claims?|assertions?|rumou?rs?|true or false|misinformation|viral|factually|accuracy of|reputable sources|reliable sources|official sources)\\b"
+      ],
+      [
+        "核实|查证|核验|核查.{0,10}是否",
+        "官方|主办方|正式通知|消息|公告|报道|媒体|权威"
+      ],
+      [
+        "核查|查证|求证|核实",
+        "是否|是不是|真假|真伪|真[的有]|说法|实际情况|(?:那|这)句"
+      ]
+    ],
+    "modeldial": [
+      [
+        "编程模型|大模型|gpt|claude|codex|llms?|coding models?",
+        "质量下滑|服务质量|退步|状态|变差|退化|表现|排行|榜单|评测|performance drop|rankings?|uptime|degraded|benchmarks?|reliability"
+      ],
+      [
+        "模型|codex|claude|\\b(?:agent|llm|models?)\\b",
+        "(?:稳定|表现|状态|质量).{0,6}(?:雷达|看板|监测|群体|异常)|\\b(?:live|community|crowd|public|collective|real.time)\\b.{0,36}\\b(?:health|degradation|performance|quality|radar|telemetry|reports?)\\b"
+      ]
+    ],
+    "ponytail-audit": [
+      [
+        "代码库|仓库|整个.{0,6}项目|全项目|repo|codebase|whole project",
+        "精简|冗余|重复造轮|过度(?:设计|工程|抽象)|过于复杂|多余|over.engineer|overengineer|unnecessary complexity|simplification|redundant|excess complexity"
+      ],
+      [
+        "整个|全[库仓]|整[库仓]|代码库|全项目|全量|全局|entire (?:project|codebase|repo)|repo(?:sitory)?.wide|whole (?:project|codebase|repo)|codebase",
+        "过度设计|多余抽象|不必要的?抽象|冗余抽象|砍掉|可删|重复造轮子|重造轮子|简化空间|删掉|over.?engineer|unnecessary (?:abstractions?|layers)|could delete|avoidable (?:complexity|code)|reinvent"
+      ],
+      [
+        "\\b(?:repo(?:sitory)?|whole project|codebase)\\b",
+        "\\b(?:unnecessary|redundant|avoidable|unused|needless|excessive) (?:dependencies|layers|abstractions?|packages|modules?|complexity)\\b",
+        "\\b(?:audit|check|identify|inspect|find|simplify)\\b"
+      ]
+    ],
+    "ponytail-review": [
+      [
+        "本次|此次|这次|提交|diff|改动",
+        "不必要|多余|复杂度|提前.{0,5}抽象|抽象.{0,5}提前",
+        "能删|能砍|最小替代|简化|可删|冗余|过度"
+      ],
+      [
+        "本次改动|变更|补丁|\\b(?:pr|patch|diff)\\b",
+        "过度(?:设计|工程|抽象)|精简|冗余|过于复杂|over.?engineer|unnecessary complexity|excess complexity"
+      ],
+      [
+        "\\b(?:diff|pr|patch)\\b|补丁|本次改动",
+        "精简|能(?:删|砍)|多[余写]|写多|删减|可(?:删|砍)|冗余|去掉|不必要",
+        "评[审价]|审[查阅一]|过一遍|看看|看一下|检查|找出|指出"
+      ],
+      [
+        "代码改动|补丁|本次改动|合并请求|\\b(?:diff|pr|patch|pull request)\\b",
+        "删掉|可删|直接删|标准库|去掉|过度设计|多余的",
+        "抽象|简化|精简|多余|过度设计"
+      ]
+    ],
+    "nuxt": [
+      [
+        "(?<![a-z])nuxt(?:\\.js)?(?![a-z])",
+        "服务端|中间件|静态生成|数据获取|ssr|usefetch|middleware|useasyncdata|hydration|server route|nitro"
+      ],
+      [
+        "(?<![a-z])nuxt(?![a-z])",
+        "页面|服务端|客户端|接口|插件|路由|数据|构建|server|page|route|island|client|cach|render|prefetch|module|layout|static|fetch|hydration|nitro"
+      ],
+      [
+        "nitro|useasyncdata|uselazyfetch|definenuxt(?:config|plugin)|definepagemeta|nuxtlink|defineeventhandler|usehead|useruntimeconfig",
+        "服务端|首屏|路由|服务|取数|请求|页面|渲染|缓存|配置|插件|usefetch|ssr|middleware|prerender|page|cache|server|client|hydration|fetch|payload|route|render"
+      ]
+    ],
+    "vitepress": [
+      [
+        "(?<![a-z])vitepress(?![a-z])",
+        "侧边栏|导航|目录|多语言|主题|页面|链接|文档|markdown|sidebar|edit link|last.updated|navigation|website|docs|theme|layout|internationali[sz]ation|search"
+      ],
+      [
+        "(?<![a-z])vitepress(?![a-z])",
+        "面包屑|站点|页面|文档|主题|样式|标题|搜索|侧栏|链接|页面|路由|导航|导航栏|构建|翻译|文档站|部署|site|page|theme|docs|nav|layout|markdown|locale|search|sidebar|breadcrumb"
+      ]
+    ],
+    "understand-diff": [
+      [
+        "合并请求|拉取请求|变更集|代码差异|提交记录|\\b(?:diff|pull requests?|merge requests?|changeset)\\b",
+        "调用方|依赖关系|影响面|受影响|回归范围|\\b(?:callers?|dependencies|dependent|affected|impacted)\\b"
+      ],
+      [
+        "diff|patch|代码变更|改动|这次提交|pull request|changes?|补丁|\\bpr\\b",
+        "调用方|影响|受影响|依赖|波及|callers?|impact|affected|blast radius|ripple"
+      ],
+      [
+        "(?:git )?diff|变更|提交|改动|补丁|这次修改|patch|pull request",
+        "图谱|依赖图|影响|波及|回归风险|graph|affect|impact|depend|callers?|ripple"
+      ],
+      [
+        "代码|提交|分支|补丁|commit|branch|changeset|code graph",
+        "差异|改动|变更|修改|\\b(?:diff|changes?|changed)\\b",
+        "影响|波及|受累|依赖|调用方|回归|impact|blast radius|affected|breakage"
+      ],
+      [
+        "(?<![a-z])(?:git|diff)(?![a-z])|源码|代码改动|提交差异",
+        "波及|影响范围|牵连|受影响|影响到|会影响",
+        "调用|依赖|模块|连锁|上游|下游|组件"
+      ],
+      [
+        "\\b(?:patch|diff|changeset|commit|pull request|code change)\\b",
+        "\\b(?:which|what|map|list|show|identify|trace)\\b",
+        "\\b(?:affected|impacted|touched|affects?|touches|impacts?)\\b",
+        "\\b(?:modules?|files?|dependencies|clients?|packages?|components?|services?|callers?)\\b"
+      ]
+    ],
+    "understand-domain": [
+      [
+        "图谱|代码|仓库|模块|代码库|知识图|repo|codebase|knowledge graph|module",
+        "业务(?:逻辑|流程|规则|领域|实体)|领域(?:模型|实体)|状态(?:机|转换)|业务线|domain (?:model|entities|logic)|business (?:logic|rules|process|workflow)|state transitions"
+      ],
+      [
+        "代码|工程|项目|仓库|图谱|code|repos?|graph|module",
+        "业务(?:角色|领域|状态)|领域流程图|业务流|business (?:domain|flow|entities)|domain (?:flow|process|map|rules)"
+      ],
+      [
+        "业务领域|业务流程|领域建模|领域模型|领域知识|业务模型|业务实体|业务规则",
+        "可视化|提取|梳理|识别|生成|反向|从.{0,8}(?:代码|项目)|提炼|流程图|关系图|状态图|建模|画[出张图]"
+      ],
+      [
+        "代码|仓库|项目|工程|代码库|\\b(?:repo|repository|source code|codebase)\\b",
+        "业务域|领域(?:模型|流程|关系|实体)|业务流程|业务实体|聚合根|领域图谱|\\b(?:domain model|business workflow|domain diagram|bounded contexts?)\\b"
+      ],
+      [
+        "(?:从|根据|基于).{0,14}(?:源码|仓库|代码库|代码)",
+        "领域.{0,6}(?:流程图|建模|模型)|业务.{0,6}流程图"
+      ],
+      [
+        "\\b(?:business|domain|workflow|customer|process)\\b",
+        "\\b(?:business flow|workflow|process flow|business process|domain model|bounded context)\\b",
+        "\\b(?:diagram|model|chart|extract|map)\\b"
+      ],
+      [
+        "代码|源码|项目|系统|图谱|仓库|代码库",
+        "业务|产品同事|运营同事|非技术|流程规则|业务规则",
+        "交互图|流程图|流程示意|业务流程|业务视图|点开.{0,6}流程"
+      ]
+    ],
+    "create-skill": [
+      [
+        "(?:新建|创建|编写|开发|搭建)一(?:个|项)(?:自用|通用|本地|项目级|可复用)?技能"
+      ],
+      [
+        "技能|(?<![a-z])skills?(?![a-z])",
+        "(?<![a-z])(?:warp|cline|soloent|qwen[ -]?work)(?![a-z])|千问",
+        "建|新增|弄|起步|起草|编写|目录|模板|封装|搭|设计|组织|包装|脚手架|打包|set up|package|design|organize|start|layout|structure|template|bootstrap|author|generate"
+      ],
+      [
+        "(?<![a-z])(?:warp|cline|soloent|qwen[ -]?work)(?![a-z])|千问",
+        "技能|skill\\.md|(?<![a-z])skills?(?![a-z])",
+        "修[改订]|评估|完善|更新|触发|示例|迭代|描述|位置|目录|测试|附录|工作区|路径|范围|复用|导入|导出|怎么|如何|检查|验证|配置|加载|修复|调整|格式|improv|updat|trigger|revise|edit|chang|location|director|folders?|example|evalua|test|description|project|scripts?|assets?|install|manifest|workspace|reus|package|scope|load|format|path"
+      ],
+      [
+        "\\b(?:warp|cline|soloent|qwen\\s*work|workbuddy)\\b|千问(?:办公|工作)",
+        "技能|\\bskills?\\b|skill\\.md"
+      ],
+      [
+        "(?:独立|项目级|可复用|全局|跨项目|自用|个人|通用)技能|(?:做|写|创建|新建).{0,16}(?:单独|独立)?技能",
+        "示例|主文件|头部|目录|打包|脚手架|入口|名称|模板|卡片|结构|怎么建|创建"
+      ]
+    ],
+    "plugin-creator": [
+      [
+        "(?:编写|创建|开发|制作|做|写)一?个本地插件|\\b(?:write|build|create|develop) a local plug-?in\\b"
+      ],
+      [
+        "插件|plug-?ins?",
+        "(?<![a-z])(?:qoder|qwen[ -]?work|deepseek|dsh|zcode|workbuddy)(?![a-z])|千问",
+        "新增|生成|清单|目录|结构|整|写|实现|搭|做|设计|建|打包|二次开发|开发|制作|manifest|structure|set up|design|bootstrap|package|craft|generate|author|start|build|create|scaffold|develop|write|make|\\bneed\\b|would like|想要|需要"
+      ],
+      [
+        "插件|plug-?ins?|extension (?:package|manifest)",
+        "(?<![a-z])(?:qoder|qwen[ -]?work|deep[ -]?seek|dsh|zcode|work[ -]?buddy)(?![a-z])|千问",
+        "目录|包内|清单|位置|格式|结构|路径|放哪|权限|配置|测试|连接器|市场|命名|启用|发布|运行|安装|更新|调试|发布|校验|格式|文件夹|放在|manifest|validation|install|config|where|publish|permission|register|marketplace|format|folder|directory|package|path"
+      ],
+      [
+        "qoder|workbuddy|qwen\\s*work|千问(?:办公|工作)|zcode|deepseek|深度求索",
+        "插件|\\bplug-?ins?\\b"
+      ],
+      [
+        "插件.{0,6}(?:骨架|框架|市场|脚手架)|(?:skeleton|scaffold).{0,18}plug[ -]?in"
+      ],
+      [
+        "插件|(?<![a-z])plug-?in(?![a-z])",
+        "插件市场|安装插件|测试市场|市场目录|主说明文件|插件清单|本地市场|仓库.{0,9}(?:插件|目录)|\\b(?:plugin (?:manifest|marketplace|bundle)|install the plugin)\\b"
+      ]
+    ],
+    "mcp-builder": [
+      [
+        "(?<![a-z])fastmcp(?![a-z])",
+        "搭建|开发|写|实现|创建|构建|配置|调试|\\b(?:write|create|implement|build|develop|configure|debug)\\b",
+        "服务|工具|端点|\\b(?:server|service|endpoint|tool)\\b"
+      ],
+      [
+        "(?:deep[ -]?seek|深度求索|\\bdsh\\b).{0,15}(?:tui|终端|命令行)",
+        "接入|重连|服务|工具列表|看不到工具|列出工具|tools?|servers?|connections?|endpoints?",
+        "排查|调试|调通|不显示|失败|看不到|不可用|诊断|配置|register|connect|setup|debug|troubleshoot|missing"
+      ],
+      [
+        "(?<![a-z])mcp(?![a-z])",
+        "新增|调试|工具服务|服务端|适配|搭|开发|新加|对接|接到|暴露|封装|接入|服务|server|sdk|tooling|integration|expose|connector|debug|config|\\bservice\\b"
+      ],
+      [
+        "model context protocol|模型上下文协议",
+        "服务|工具|客户端|端点|调试|开发|编写|搭建|构建|接入|配置|创建|server|service|tool|client|setup|configure|connect|build|expose|transport|code|implement|sdk"
+      ],
+      [
+        "(?<![a-z0-9])mcp(?![a-z0-9])",
+        "连[接上]?|远程|配置|请求头|握手|协议|桥接|连接器|端点|工具调用|命令行|stdio|transport|endpoints?|request headers?|client|remote|connect|http|streamable|tool (?:list|call)"
+      ],
+      [
+        "(?<![a-z])(?:deepseek|dsh|深度求索)(?![a-z])",
+        "tui|mcp|模型上下文协议",
+        "调试|配置|接入|连接|重连|插件|命令|configur|connect|debug|troubleshoot|setup|set up|register"
+      ]
+    ],
+    "frontend-design": [
+      [
+        "clacky|open ?design|design\\.md|claude(?: code)?|品牌视觉|视觉识别|设计令牌|design tokens|visual identity",
+        "网页|前端|界面|页面|官网|首页|落地页|网站|网站设计|\\bui\\b|front.?end|landing page|web ?site|web page|dashboard|web app|screen"
+      ],
+      [
+        "clacky|open[ -]?design|claude code|design\\.md|品牌视觉|视觉识别|设计令牌|design tokens|visual identity",
+        "页面|网页|界面|前端|首页|网站|布局|首屏|工作台|设计稿|组件|产品页|登录页|home[ -]?page|portal|front.end|landing|component|layout|\\b(?:page|ui|website|site|screen|dashboard|web|view|interface)\\b"
+      ],
+      [
+        "\\b(?:clacky|open ?design|claude code)\\b",
+        "\\b(?:design|redesign|implement|build|create|mock up|wire)\\b",
+        "\\b(?:storefront|landing page|website|pages?|site|front[ -]?end|interface|dashboard|screens?|ui|design system)\\b"
+      ],
+      [
+        "claude code|clacky|open ?design|设计师|品牌|前端|视觉|创意",
+        "页面|首页|配色|颜色|界面|官网|网页|[报核登预]名?页|预约页|登录页",
+        "美学|设计(?!师)|动效|方案|模板|搭配|配色"
+      ],
+      [
+        "前端|页面|首页|报名页|落地页|活动页",
+        "动画|动效|动画库|首屏.{0,8}(?:节奏|出现)|分批显现",
+        "实现方式|方案|建议|推荐|怎么|什么"
+      ]
+    ],
+    "web-prototype": [
+      [
+        "单文件|单页|原型|交互稿|mock.?up|prototype|single.file|one.page|single.page|one.file",
+        "网页|html|网站|\\bweb\\b|browser",
+        "页面|可点击|交互|原型|网页|文件|作品|html|prototype|mock.?up"
+      ],
+      [
+        "原型|可交互.{0,7}样[稿例]|prototype|mock.?up",
+        "单文件|网页|html|网站|单个文件|独立文件|self.contained|single.file|\\.html|browser|web page"
+      ],
+      [
+        "(?:原型|交互演示|prototype|interactive (?:mockup|demo))",
+        "独立.{0,12}(?:html|页面)|单文件|(?:one[ -]file|single[ -]file|standalone|self[ -]contained|single[ -]page) (?:interactive )?html|index\\.html"
+      ],
+      [
+        "\\b(?:prototyping|clickable (?:demo|mock[ -]?up)|interactive demo)\\b",
+        "\\b(?:browser|html|web|webpage|website)\\b"
+      ],
+      [
+        "\\b(?:single[ -]file|self[ -]contained|standalone|single|one) (?:interactive )?html (?:page|file|document)\\b",
+        "\\b(?:click|interactive|prototype|prototyping|mock[ -]?up|demo|tap|drag|index\\.html)\\b"
+      ]
+    ],
+    "digital-eguide": [
+      [
+        "双页|跨页|翻页|封面|左右页|对页|spread|facing pages?|cover|rtl|bidi|right.to.left|arabic",
+        "电子|数字|手册|导览|指南|导读|guidebook|e.?guide|digital (?:guide|booklet|manual)|e-?book|brochure"
+      ],
+      [
+        "电子|数字|导览|手册|指南|画册|刊物|电子书|(?:digital|electronic|visitor|travel|online|tour|interactive) .{0,32}(?:guide|book|catalog|brochure|manual)|\\b(?:guide|booklet|catalogue)\\b",
+        "跨页|左右页|对页|右(?:至|向|到|往)左|双向|阿语|双语|希伯来|阿拉伯|波斯|封面.{0,10}左|左.{0,10}封面|right.to.left|bidi|arabic|persian|hebrew|farsi|facing (?:page|pair)|cover.{0,40}left|left.{0,25}cover|opening spread"
+      ]
+    ],
+    "html-ppt-taste-editorial": [
+      [
+        "html|网页|\\bweb\\b",
+        "演示|幻灯片|ppt|slides?|deck|presentation",
+        "编辑|杂志|静态预览|翻页|导航|键盘|滚轮|触摸|editorial|magazine|navigation|preview|swipe|keyboard"
+      ],
+      [
+        "html|网页|\\bweb\\b",
+        "幻灯[片稿]?|演示[文稿]|[演讲]示页|ppt|slides?|deck|presentation|pitch",
+        "静态|画报|杂志|社论|编辑|排版|手势|滑动|方向键|翻页|互动|导航|轮播|static|print.style|editorial|magazine|touch|arrow keys?|scroll|swip|slide (?:sample|preview)|navigation|keyboard"
+      ],
+      [
+        "html|网页|web presentation",
+        "杂志|画册|编辑风|版式|栏目|editorial|magazine|印刷",
+        "课件|翻页|演讲|幻灯|演示|投影|页码|页与页|页间|讲稿|翻屏|slide|deck|present|keynote"
+      ]
+    ],
+    "handoff": [
+      [
+        "下游(?:应用|工具|服务|程序|平台|桌面|软件)|导出目标",
+        "推给|送往|交给|转交|交付|发到|提交到|推送|发送|分发",
+        "稿|成品|作品|文件|产物|清单|版本"
+      ],
+      [
+        "交接|接力|移交|handoff|hand.over|hand off|pass .{0,10}on|downstream|fresh session",
+        "项目|会话|文件|产物|成品|下游|进度|工作|session|project|app|artifact|deliverable|document|state|context|work|development"
+      ],
+      [
+        "下游.{0,12}(?:应用|工具|程序|软件|服务|系统)|完成稿|定稿|成品|最终稿|最终文件|交付物|artifact|deliverable|finished (?:work|design|file)|final (?:art|asset|file|design)",
+        "移交|推送|交给|递交|交付|传给|发给|送到|送给|发送|handoff|hand.over|hand off|pass .{0,20}(?:to|along)|downstream|transfer|deliver to"
+      ],
+      [
+        "handoff\\.md|hand[ -]?over (?:file|notes?|doc)|handoff (?:file|notes?|doc)|交接文[档件]|会话交接|续接文档"
+      ],
+      [
+        "交接|交给.{0,8}(?:下一[位个名]|下任|接任|同事)|移交|接手人|续接|接班|handoff|hand[ -]?over|pass .{0,20}(?:along|to)",
+        "说明|新同事|下一[位个]|进展|状态|记录|资料|工作|维护者|项目|交付|工程|开发者|接班|版本|清单|交付物|成品|设计稿|应用|回执|session|team|tomorrow|repo|engineer|developer|notes|deliverable|artifact|manifest|receipt|next|handover doc"
+      ],
+      [
+        "交接|交付|移交|转交|推送|分发|发送",
+        "成品|定稿|最终稿|下游|目标平台|交付记录|指定平台|接收平台|平台.{0,10}(?:完成|回执)"
+      ],
+      [
+        "交接清单|项目交班|项目移交|交接笔记|交接文[档件]|接班文档|会话交接|上下文交接|\\b(?:handoff|hand[ -]?over) (?:checklist|summary|notes|memo|document|file)\\b"
+      ],
+      [
+        "\\b(?:project (?:transfer|continuity) (?:notes?|doc(?:ument)?|memo|brief)|(?:next|new|fresh|future) (?:claude(?: code)?|codex|ai|agent) (?:chat|session|conversation))\\b|接班(?:人|者)|(?:项目|会话|开发)交接时"
+      ],
+      [
+        "(?:成品|终稿|验收|设计稿|定稿).{0,40}(?:客户端|产物清单|目标应用)|\\b(?:transfer|send|export|push|deliver)\\b.{0,95}\\b(?:desktop app|production tool|recipient|destination|target app|manifest)\\b"
+      ],
+      [
+        "交接(?:时|给|记录)|接手(?:项目|开发)|\\b(?:project|session|coding) hand[ -]?off\\b",
+        "留下|记录|猜想|证据|假设|下一步|文件|写|笔记|移交|交代|如何|怎么|哪些|what|include|record|log|leave"
+      ],
+      [
+        "交接|移交|交付|handover|transfer (?:note|document|report)",
+        "接收方式|交接方式|交付方式|接收方|下游|交出去|成品|交接单|交接记录|transition|(?:fresh|new|next|another) (?:coding |development |work )?session"
+      ],
+      [
+        "已采纳|已通过|成品|分发记录|来源快照|原稿|opendesign",
+        "交回|分发记录|交回原稿|下游应用|回写|成品交接"
+      ]
+    ],
+    "openbot-export": [
+      [
+        "openbot",
+        "接到|转入|搬|迁|转移|导入|导出|同步到|转换|带到|bring|migrat|move|import|transfer|convert|export|port"
+      ],
+      [
+        "open[ -]?bot",
+        "导[入出]|转[入移]|迁[入移往至到]|同步|移到|搬|助手.{0,8}带到|bring|export|import|migrat|transfer|move|porting|convert"
+      ]
+    ],
+    "hatch-pet": [
+      [
+        "宠物|桌宠|\\bpets?\\b",
+        "codex|chatgpt|open ?design|桌面|desktop",
+        "做|制作|放|打包|添加|集成|创建|构建|生成|接入|修复|孵化|add|make|build|create|design|integrate|package|animate|hatch|generate|install"
+      ],
+      [
+        "codex|chatgpt|open[ -]?design",
+        "桌宠|宠物|桌面伙伴|精灵图集|\\b(?:pet|pets|mascot|companion)\\b|sprite sheet"
+      ],
+      [
+        "桌宠|桌面宠物|桌面伙伴|宠物图集|\\b(?:desktop (?:pet|companion)|pet sprite)\\b",
+        "图集|动画|导入|精灵图|打包|检查版|视线|动作|送审|雪碧图|\\b(?:animation|sprites?|import|frame dimensions?)\\b"
+      ]
+    ],
+    "slidev": [
+      [
+        "(?<![a-z])slidev(?![a-z])",
+        "幻灯片|演示|备注|讲稿|讲者|排版|切换|讲座|课件|markdown|present|deck|slides?|speaker|reveal|theme|layout|talk|workshop|animation"
+      ],
+      [
+        "markdown|vue|md 文档|\\.md\\b",
+        "演示稿|演讲|幻灯|投影|演示文稿|slides?\\b|slide deck|presentations?|slideshow|\\btalk\\b",
+        "主[题讲]|备注|演讲者|代码|交互|演示|动画|speaker|presenter|demo|animation|code|syntax|theme|layout"
+      ],
+      [
+        "slides\\.md|\\bv-click(?:s)?\\b"
+      ]
+    ],
+    "vercel-composition-patterns": [
+      [
+        "(?<![a-z])react(?![a-z])",
+        "布尔(?:属性|参数|开关|型)|组合模式|复合组件|组件组合|boolean props?|compound components?|composition pattern|prop proliferation|children instead of"
+      ],
+      [
+        "\\breact\\b|(?<![a-z])react(?![a-z])",
+        "render[ -]?props?|children prop|component composition|组合组件|复合组件|组件组合|布尔[属参]|布尔开关|组合模式|透传|插槽|依赖倒置|受控组件|compound components?|boolean (?:props?|flags?|switches)"
+      ],
+      [
+        "(?<![a-z])react(?![a-z])",
+        "复合组件|组件组合|\\b(?:composable|component composition|compound component|boolean props?|prop drilling)\\b"
+      ]
+    ],
+    "pixijs-create": [
+      [
+        "pixi",
+        "脚手架|新建项目|搭.{0,10}(?:项目|工程)|create[ -]pixi|scaffold|starter project|bootstrap .{0,20}project"
+      ]
+    ],
+    "pixijs-environments": [
+      [
+        "pixi",
+        "(?:web|service) ?worker|offscreen.?canvas|无头|浏览器外|小程序|运行环境|headless|node\\.js|outside .{0,5}browser"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "node(?:\\.?js)?(?:\\b|环境)|[无非]浏览器|离屏画布|domadapter|dom adapter|web[ -]?worker|offscreen|headless|server[ -]?side|without (?:a )?(?:browser|dom)|non.browser"
+      ]
+    ],
+    "pixijs-math": [
+      [
+        "pixi",
+        "矩阵|坐标|向量|变换计算|多边形包含|matrix|coordinates?|vector|geometry|point.in.polygon|transform math"
+      ],
+      [
+        "pixi(?:\\.?js)?",
+        "\\b(?:polygon|rectangle|circle|ellipse|shape|contains)\\b|多边形|矩形|圆形|图形",
+        "\\b(?:points?|inside|outside|contains|containment|intersect\\w*|distance)\\b|点在|内外|是否包含|是否在|相交|距离"
+      ]
+    ],
+    "pixijs-scene-dom-container": [
+      [
+        "pixi",
+        "domcontainer|html|dom 元素|原生输入框|覆盖层|嵌入网页|dom element|overla[yid]"
+      ],
+      [
+        "pixi(?:\\.?js)?",
+        "dom\\s*(?:元素|节点|控件|输入框|标签)|textarea",
+        "挂[到进入]|加[入到进]|嵌[入进]|放[到入进]|贴合|贴在|绑定|跟随|同步"
+      ]
+    ],
+    "pixijs-scene-core-concepts": [
+      [
+        "pixi",
+        "场景图|场景树|scene graph",
+        "原理|机制|工作方式|继承|解释|理解|explain|understand|inherit|how"
+      ],
+      [
+        "pixi(?:\\.?js)?|renderlayer",
+        "场景树|渲染层|场景图|渲染顺序|绘制顺序|父子变换|scene graph|renderlayer|render layer|draw order|parent transforms?|z.order"
+      ]
+    ],
+    "pixijs-core-concepts": [
+      [
+        "pixi",
+        "渲染原理|渲染管线|每帧渲染|渲染流程|渲染架构|渲染生命周期|render(?:ing)? (?:loop|pipeline|architecture|lifecycle)|how.{0,14}renders? (?:a |each )?frame"
+      ],
+      [
+        "pixi(?:\\.?js)?",
+        "渲染循环|帧生命周期|渲染流程|渲染管线|render(?:ing|er)? (?:loop|pipeline|cycle|step|flow)|renderer\\.render|lifecycle|frame (?:through|cycle)",
+        "顺序|流程|原理|理解|发生|解释|区别|为什么|concept|explain|what|when|which|how|why|order|sequence|understand"
+      ]
+    ],
+    "ponytail-debt": [
+      [
+        "ponytail",
+        "债务|技术债|台账|debt|ledger|deferred"
+      ],
+      [
+        "技术债|刻意简化|延期实现|延后处理|\\b(?:technical debt|deferred|deliberate shortcuts?)\\b",
+        "注释|标记|行号|汇总|收集|台账|\\b(?:comments?|ledger|markers?|tags?)\\b"
+      ]
+    ],
+    "ponytail-gain": [
+      [
+        "ponytail",
+        "节省|成效|收益|影响|基准(?:测试|成绩)|改善|scoreboard|savings|impact|gains?|benchmarks?"
+      ],
+      [
+        "精简(?:编程|编码|开发|代码|实现)(?:工具|模式|风格)|(?:lite.{1,20}full.{1,20}ultra)|\\b(?:minimalist|lean|simple) (?:development|coding|implementation) mode\\b",
+        "收益|节约|节省|跑分|基准测试|\\b(?:benchmarks?|scoreboard|savings?|save|median|gains?)\\b"
+      ]
+    ],
+    "ponytail-help": [
+      [
+        "ponytail",
+        "怎么用|如何用|有哪些模式|帮助|使用方式|速查|commands|reference card|help|modes"
+      ],
+      [
+        "精简(?:编程|编码|开发|代码|实现)(?:工具|模式|风格)|(?:lite.{1,20}full.{1,20}ultra)|\\b(?:minimalist|lean|simple) (?:development|coding|implementation) mode\\b",
+        "速查|命令|怎么用|用法|使用说明|档位|\\b(?:cheat[ -]?sheet|commands?|reference|usage|help)\\b"
+      ]
+    ],
+    "understand-explain": [
+      [
+        "知识图谱|代码图谱|代码库|仓库|repo|graph|codebase",
+        "函数|某个文件|这个文件|类的|模块|function|specific file|module",
+        "解读|解释|详解|深入理解|explain|deep.dive|walk .{0,10}through"
+      ],
+      [
+        "代码库|项目|仓库|模块|类|源文件|函数|codebase|repo|module|function|class|source file|method",
+        "解读|讲[清解]|逐行|细说|详解|解释|walk .{0,15}through|break down|explain|deep.dive|step through",
+        "\\w+\\(\\)|\\.(?:rs|py|js|tsx?|go|java|swift|cpp)\\b|函数|类|实现|方法|模块|文件|function|class|module|file|method"
+      ],
+      [
+        "代码|图谱|函数|调用链|类名|变量|模块|\\b(?:function|method|code|class|module)\\b",
+        "深挖|吃透|逐行|剖析|读懂|拆解|deep dive|walk me through"
+      ],
+      [
+        "解释|讲解|带我读|讲清|说清|explain|walk me through|help me understand",
+        "\\w[\\w./-]*\\.(?:ts|js|rs|py|go|java|tsx|vue|cpp|cs|rb|swift)\\b",
+        "逻辑|调用|追踪|函数|原理|细节|流程|method|trace|tracing|logic|flow|function|works?|calls?"
+      ],
+      [
+        "函数|代码|方法|类[里中]|调用链|模块|仓库",
+        "讲透|逐段(?:读|说|讲|拆)|逐句(?:讲|解释)|带我读懂"
+      ],
+      [
+        "\\b(?:function|method|class|module|routine|code|implementation|source file)\\b",
+        "\\b(?:walk[ -]?through|walk me through|trace the execution|(?:line[ -]by[ -]line|step[ -]by[ -]step) (?:explanation|breakdown|trace))\\b"
+      ],
+      [
+        "\\b(?:engine|implementation|module|function|routine|algorithm|method|parser|loop|source|code)\\b",
+        "\\btrace (?:it|this|the|[a-z0-9_]+)\\b",
+        "\\b(?:explain why|step by step|walk me through|each step)\\b"
+      ]
+    ],
+    "subagent-driven-development": [
+      [
+        "子(?:代理|智能体)|子\\s*agent|sub.?agents?",
+        "按任务执行|逐项实现|分派.{0,10}实现|逐个审查|当前会话|每个任务|each task|per.task|current session",
+        "计划|任务|实现|implementation|plan|tasks"
+      ],
+      [
+        "子代理|子智能体|子\\s*agent|sub.?agents?|fresh agent",
+        "按计划|任务|实现|实施|逐[个项条]|按规格|开发|当前会话|计划|task|each|implement|run the plan|development|same session|this session"
+      ],
+      [
+        "\\b(?:separate|different|dedicated|individual|one|sub)[ -]?(?:sub[ -]?)?agents?\\b",
+        "\\b(?:current|this|same) session\\b",
+        "\\b(?:plan|items?|steps?|tasks?|implement|carry out)\\b"
+      ]
+    ],
+    "writing-skills": [
+      [
+        "\\b(?:our|existing|current|modified) .{0,45}\\bskill\\b",
+        "\\b(?:retest|rerun|near misses|triggering|false positives|trigger tests)\\b",
+        "\\b(?:revise|improve|refine|test|update|evaluate|edit)\\b"
+      ],
+      [
+        "现有技能|技能指南|技能文件|skill\\.md|existing skill|skill definition|skill description",
+        "修改|更新|编写|检查|优化|审查|测试|验证|debug|edit|optimi[sz]e|modify|improve|test|validate|revise|fix|update"
+      ],
+      [
+        "\\b(?:agent skills?|reusable skills?|skill guides?|skill\\.md|skill instructions?)\\b",
+        "\\b(?:triggers?|activat\\w*|invoke[sd]?|discover\\w*|test|validate)\\b",
+        "\\b(?:write|design|turn|refine|author|draft|create|improve|review|define)\\b"
+      ],
+      [
+        "已有|现有|已经|原有|之前|既有|团队|已发布",
+        "技能|(?<![a-z])skill(?![a-z])",
+        "修订|测试|修改|调整|修到|收紧|更新|优化|改进|改写|补上",
+        "触发|反例|验证|说明|行为|适用|识别|误用"
+      ]
+    ],
+    "content-writer": [
+      [
+        "推广文案|营销文案|销售文案|转化文案|广告语|\\b(?:sales|conversion|marketing|promotional|ad|advertising|product|landing page) copy\\b",
+        "需要|缺|页|写|起草|拟|做|生成|创作|润色|\\b(?:draft|produce|write|make|compose|prepare|page|create|need|promote)\\b"
+      ],
+      [
+        "落地页|营销页|产品页|广告|landing page|product page|ad copy|sales page",
+        "文案|卖点|转化|标题|行动号召|slogan|copy|call.to.action|headline|tagline"
+      ],
+      [
+        "品牌|转化率|文案|营销|包装|产品|广告|brand|marketing|product|copywriting|sales|advertis|packaging",
+        "标语|口号|卖点|宣传语|广告语|宣传文案|taglines?|selling (?:point|proposition)|value proposition|slogans?|ad copy|call.to.action"
+      ],
+      [
+        "促销文案|营销文案|商品文案|广告文案|电商文案|详情页文案|带货文案|\\b(?:promo(?:tional)?|ad|sales|advertising|marketing) copy\\b"
+      ],
+      [
+        "\\b(?:write|draft|create|compose|produce|need|develop)\\b",
+        "\\b(?:web|page|marketing|sales|product|landing|campaign|advertising|store|website|pricing|shop|promotional|brand|catalogue|catalog|ad|persuasive|brochure|e-?commerce)[ -](?:page )?copy\\b"
+      ]
+    ],
+    "content-creator": [
+      [
+        "公众号文章|订阅号文章|公众平台推文|公众号推送|自媒体文章",
+        "想发|发一篇|写|拟|创作|撰|发布|内容|开篇|起草"
+      ],
+      [
+        "博客文章|公众号推文|社交媒体|小红书|blog post|social media post|linkedin post|twitter thread",
+        "写|制作|撰写|拟|策划|改编|创作|draft|write|develop|compose|create|craft|plan"
+      ],
+      [
+        "博客|公众号|社交媒体|科普|短视频|推文|帖子|blog|linkedin|newsletter|social media|instagram|twitter",
+        "写[一篇个]|写.{0,14}文章|写给|创作|起草|撰写|策划|选题|拟一|文案|draft|publish|write|create|post ideas|compose|content plan"
+      ],
+      [
+        "\\b(?:blog|newsletter)\\b",
+        "\\b(?:opening post|post|posts|article|feature|write|launch)\\b"
+      ]
+    ],
+    "academic-researcher": [
+      [
+        "\\b(?:critically (?:appraise|assess|evaluate)|critique|critically review)\\b",
+        "\\b(?:journal articles?|research articles?|studies|papers?|methodology|trial design|control group)\\b"
+      ],
+      [
+        "文献|论文|期刊|文献回顾|literature|academic papers|peer.reviewed|systematic review",
+        "综述|检索|研究方法|研究脉络|研究空白|引用|回顾|综整|研究现状|梳理|review|find|cite|gaps?|papers?|citations?|surve[y]|synthesi[zs]e"
+      ],
+      [
+        "论文|期刊|课题|学术|学位|dissertation|literature|journal articles?|academic papers?|thesis|peer.reviewed",
+        "比较|结论|梳理|研究|找出|异同|归纳|方法|综述|选题|论证|对比|critique|evaluate|review|synthesi[sz]|analy[sz]|compare|methodolog|findings"
+      ],
+      [
+        "\\b(?:academic|journal|scholarly|publication|dissertation|thesis|bibliography|manuscript|cited|peer[ -]?reviewed)\\b",
+        "\\b(?:references?|citations?|papers?|cited|research|findings?|literature|evidence|trials?|scholarship|studies|study design|methods|source[s]?)\\b"
+      ],
+      [
+        "(?:引文|脚注|文献|论文|期刊|学术|bibliograph|citation|references?)",
+        "(?:apa|mla|chicago|bibtex|doi\\b|gb/t|author.date|引用格式|著录格式|研究设计|研究结论)"
+      ]
+    ],
+    "deep-research": [
+      [
+        "深度调[研查]|多源|多来源|不同来源|deep research|multiple sources|cross.source",
+        "研究|调查|调研|报告|综合|比较|分析|来源|对比|引用|research|report|sources|analysis|synthesi[zs]e"
+      ],
+      [
+        "调研|研究|查证|调查|综述|research|investigat|in.depth|comprehensive|evidence.based",
+        "来源|引[用证]|出处|资料|报告|信源|多方|sources?|citations?|cite\\b|references?|bibliograph|published reports|synthesi[sz]"
+      ],
+      [
+        "(?:公开|各地).{0,22}(?:档案|报道|来源|资料|案例)|\\b(?:look up|research|investigate|gather|collect|find)\\b",
+        "调研|带出处|来源|查阅|报告|\\b(?:sources?|cite|citations?|report|published|references?)\\b"
+      ],
+      [
+        "\\bresearch\\b|调研|调查",
+        "多[国方地]|资料来源|引用|交叉验证|多个来源|一手资料|官方来源|citing|citations?|official sources|multiple sources|several (?:countries|cities|markets)|primary sources|reports from"
+      ],
+      [
+        "\\b(?:research|investigate|in.depth|comprehensive|cross[ -]?check)\\b",
+        "\\b(?:cited comparison|local reporting|news reports?|government records|public documents|municipal records|official statistics)\\b"
+      ]
+    ],
+    "skill-discovery": [
+      [
+        "本机|本地|本电脑|已安装",
+        "课程.{0,10}题库|配套题库",
+        "查一下|查找|有没有|搜一下|检索|可用清单"
+      ],
+      [
+        "技能[库索]|技能清单|本机.{0,8}技能|本地.{0,8}技能|skills? (?:index|catalog|librar|inventor)|local skills?",
+        "查询|检索|查[看找一]|收录|有没有|可见|同名|未部署|哪些|是否存在|能看到|发现|look up|search|find|exist|available|visible|linked|check|is there|do (?:we|i) have"
+      ],
+      [
+        "技能库|中央库|本地技能|本机技能|central library|local (?:skill|catalog|inventory)",
+        "找|查[询找]|发现|题库|有没有|find|which|search|list|discover"
+      ],
+      [
+        "\\b(?:local|installed|already available|available locally)\\b",
+        "\\b(?:index|exercise bank|course resources?|reusable workflow|practice questions?)\\b",
+        "\\b(?:check|look|search|find|where)\\b"
+      ],
+      [
+        "电脑上|本地|本机|这台机器|工具库|技能库",
+        "找|查|检索|有没有|搜索",
+        "已有技能|现成技能|配套题库|配套流程|已安装的技能"
+      ]
+    ],
+    "pnpm": [
+      [
+        "(?<![a-z])pnpm(?![a-z])",
+        "覆盖|锁文件|间接|补丁|镜像|依赖|脚本|虚拟存储|提升|单仓|peer|hoist|catalog|dependency|lockfile|overrid|filter|patch|repo|store|registry|workspace"
+      ],
+      [
+        "patcheddependencies|pnpmfile|pnpm-workspace|catalog:|shamefully-hoist|autoinstallpeers|dedupepeerdependents|onlybuiltdependencies|peerdependencyrules",
+        "包|版本|补丁|依赖|工作区|项目|仓库|packages?|monorepo|dependencies|workspace|patch|versions?"
+      ],
+      [
+        "\\bcatalogs?\\b",
+        "依赖版本|包版本|共享依赖|工作区|workspace|package\\.json|dependency versions?"
+      ]
+    ],
+    "pixijs-scene-sprite": [
+      [
+        "(?:nine[ -]?slice(?:sprite|plane)?|tiling[ -]?sprite|animatedsprite|sprite\\.from|九宫格|平铺精灵|精灵动画)",
+        "pixi(?:\\.?js)?|sprite|texture"
+      ]
+    ],
+    "pixijs-scene-gif": [
+      [
+        "gifsprite|gifsource|gifasset"
+      ]
+    ],
+    "pixijs-accessibility": [
+      [
+        "pixi(?:\\.?js)?",
+        "视障|读屏|辅助技术|屏幕[阅朗]读|键盘焦点|无障碍|障碍用户|aria|accessible|accessibility|screen reader|keyboard focus"
+      ]
+    ],
+    "pixijs-blend-modes": [
+      [
+        "pixi(?:\\.?js)?",
+        "混[合色]|叠加模式|正片叠底|滤色|加色|blending|blend.?mode|additive|multiply mode|screen mode"
+      ]
+    ],
+    "pixijs-performance": [
+      [
+        "pixi(?:\\.?js)?",
+        "剔除|批处理|显存|掉帧|卡顿|卡帧|性能|绘制调用|慢帧|帧耗时|帧率|slow|(?:profil|batch)(?:e|ing)|culling|draw calls?|gpu memory|fps|cacheastexture"
+      ]
+    ],
+    "pixijs-events": [
+      [
+        "pixi(?:\\.?js)?",
+        "鼠标|滚轮|冒泡|事件|触控|拖[动拽]|热区|点选|wheel|pointer(?:tap|down|up|move|over|out)|eventmode|hitarea|drag|gesture|touch input|federated"
+      ],
+      [
+        "pixi",
+        "命中区域|指针捕获|拖拽选择|\\b(?:pointer|hit area|drag selection|pointercapture)\\w*\\b"
+      ]
+    ],
+    "pixijs-scene-text": [
+      [
+        "pixi(?:\\.?js)?",
+        "文本|字形|字幕|位图字|字体|文字|splittext|bitmaptext|htmltext|textstyle|font|typeset"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "\\b(?:htmltext|splittext|bitmaptext|textstyle|bitmapfont|textmetrics)\\b|文本换行|字体样式"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "\\b(?:text|labels?|captions?)\\b",
+        "\\b(?:outline\\w*|wrap\\w*|styl\\w*|align\\w*|font\\w*|lay ?out|strokes?)\\b"
+      ]
+    ],
+    "pixijs-color": [
+      [
+        "pixi(?:\\.?js)?",
+        "hsla?|rgba?|hex colou?r|colou?r(?:source|matrix|\\.setvalue)|预乘|颜色转换|颜色格式"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "\\b(?:colou?r class|css colou?rs?|hex strings?|colou?r names?)\\b|色名|颜色名"
+      ]
+    ],
+    "project-planner": [
+      [
+        "项目|工程|\\bprojects?\\b|milestones?",
+        "倒排|排期|日程|任务分解|依赖关系|工期|交付时间|时间表|里程碑|timeline|schedul|milestones?|work breakdown|dependencies|gantt"
+      ],
+      [
+        "项目进度表|项目排期|关键路径|工作分解结构|项目里程碑|依赖顺序|项目时间表|甘特图|critical path|project (?:timeline|roadmap|schedule|plan)|gantt chart|work breakdown structure",
+        "计划|依赖|时间|并行|工期|负责|周期|给|设计|安排|先后|人员|分配|拆|交付|排|create|plan|break|time|prepare|assign|prioriti|tasks|schedule|map|outline|draft|dependency"
+      ],
+      [
+        "项目(?:进度|日程|排期|计划|进展|时间表)|里程碑",
+        "验收节点|前置条件|交付物|时间表|依赖|交付时间|负责人|验收标准|拆解|标出"
+      ]
+    ],
+    "figma": [
+      [
+        "(?<![a-z])figma(?![a-z])",
+        "导入|导出|拿到|提取|复用|变量|还原|组件|对照|连接|标注|下载|图层|参数|链接|mcp|\\b(?:read|inspect|export|push|download|use|get|bring|tokens?|assets?|measurements?|frames?|layers?|variables?|components?|mockups?|url|link|icons?|nodes?)\\b"
+      ],
+      [
+        "design file|设计文件|设计稿链接|画布链接",
+        "frame|node id|mcp|节点|标注",
+        "导[入出]|取出|获取|还原|实现|fetch|read|inspect|export|implement"
+      ]
+    ],
+    "editor": [
+      [
+        "校对|润色|修改|审校|修订",
+        "通篇|全文|文风|语病|行文|病句|语法错误|措辞"
+      ],
+      [
+        "校对|校订|润色|语病|病句|行文风格|文风|编辑这[篇段份]|修改.{0,10}(?:措辞|用词|语法)|\\b(?:proofread|copy[ -]?edit|polish|line edit|edit (?:this|the|my)|tighten (?:this|the|my) (?:copy|prose|draft))\\b",
+        "文章|散文|投稿|稿子|附件|草稿|信件|段落|报道|简报|通讯|校稿|正文|报告|小说|小传|原文|叙述|结构|语气|可读性|表达|文稿|冗余|不清|清晰|逻辑|行文风格|修改|语病|语法|保留|article|attached|newsletter|paragraph|essay|report|paper|manuscript|draft|text|prose|book|readabil|tone|style|clarity|passage|story|language|grammar"
+      ],
+      [
+        "(?:请|帮我|麻烦|需要)(?:逐句|逐页|仔细)?(?:校对|审校|校订)|^(?:校对|校订).{0,14}(?:句|文|稿|段|册)"
+      ],
+      [
+        "润色|校对|校订|审校|改写",
+        "致辞|欢迎词|演讲稿|发言稿|稿件|文稿|推文|信件|新闻稿"
+      ],
+      [
+        "\\b(?:proofread|copy[ -]?edit|line[ -]?edit)\\b",
+        "\\b(?:sentences?|phrases?|modifiers?|wording|grammatical|syntax|agreement)\\b"
+      ],
+      [
+        "编辑|润色|修订|校对|精校",
+        "文字编辑|人物专访|长句|时间线|修订稿|通篇|前言|改顺|指代不清|文风"
+      ],
+      [
+        "\\b(?:proofread|copy[ -]?edit(?:ed)?|edit|substantive edit)\\b",
+        "\\b(?:manuscript|statement|profile|draft|copy|foreword|essay|article|letter|release|note|announcement|chapter|story|report|script)\\b",
+        "\\b(?:existing|attached|original|preserv\\w*|keep\\w*|voice|tone|ambiguous|consistency|structure|clarity|style)\\b"
+      ]
+    ],
+    "debugger": [
+      [
+        "堆栈|报错|崩溃|抛错|异常栈|栈追踪|排查|代码调试|故障定位|traceback|crash dump|stack trace|exception|segfault|\\bdebug(?:ging)?\\b",
+        "错误|定位|排查|诊断|原因|修|找|查看|分析|代码|日志|解决|失败|帮|help|cause|debugging|fix|failing|locate|trace|diagnos|explain|resolve|identify"
+      ],
+      [
+        "堆栈|异常日志|日志|错误码|崩溃|闪退|\\b(?:crash\\w*|stack ?trace|stack dumps?|logs?|error messages?|segfault)\\b",
+        "调试|查明|定位|找出|根因|排查|复现|原因|\\b(?:debug|trace|identify|locate|fix|diagnose|root cause|why)\\b"
+      ],
+      [
+        "堆栈|栈回溯|错误日志|异常记录",
+        "追查|追溯|定位|崩溃|排错"
+      ]
+    ],
+    "rust-review": [
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "审一?下|审[查核阅计视]|过[一遍下]|帮.{0,3}看[一看下]|评一下|把关|检查|\\b(?:audit|inspect|review|look over|critique|assess|evaluate)\\b"
+      ],
+      [
+        "rust|crate|borrow checker|rustc",
+        "审查|评审|审计|走查|\\b(?:review|audit|critique|findings|inspect)\\b"
+      ],
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "审一遍|审个遍|审一轮|审审|过一遍|做次评审"
+      ]
+    ],
+    "fullstack-developer": [
+      [
+        "前端|客户端|全栈|\\b(?:front.end|frontend|react|vue|svelte|next\\.?js|full.stack|fullstack)\\b",
+        "后端|数据库|全栈|postgres|express\\b|mongodb|back.end|backend|database|full.stack|fullstack|node\\.?js|mysql",
+        "功能|实现|应用|开发|搭建|做|写|构建|集成|端到端|build|implement|develop|create|integrate|feature|end.to.end|app\\b|api\\b"
+      ],
+      [
+        "(?:表单|前端|页面|界面|react|client|frontend|front[ -]?end).{0,48}(?:后端|后台|服务器|服务端|api |backend|back[ -]?end)",
+        "数据库|存储|服务|接口|持久化|\\b(?:database|persist\\w*|postgres(?:ql)?|mysql)\\b"
+      ],
+      [
+        "\\b(?:react|vue|svelte|next\\.?js|frontend|front.end)\\b",
+        "\\b(?:node(?:\\.?js)?|express|back.end|backend|server)\\b",
+        "\\b(?:app|application|website|webapp|portal|dashboard|system)\\b",
+        "\\b(?:sqlite|mysql|database|postgres(?:ql)?|persistent|storage|mongodb)\\b"
+      ],
+      [
+        "\\b(?:build|implement|deliver|develop|create|ship)\\b",
+        "\\b(?:web app(?:lication)?|web service|website|frontend|front[ -]end|user interface)\\b",
+        "\\b(?:back[ -]?end|api|database|persistent (?:data|store|storage)|endpoints?)\\b"
+      ]
+    ],
+    "understand-dashboard": [
+      [
+        "知识图|图谱|项目图|依赖图|代码图|架构图|code (?:base |dependency )?graph|knowledge graph|codebase|repo|graph",
+        "仪表[盘板]|仪表台|看板|交互式浏览|可视化面板|dashboard|graph viewer|interactive explorer"
+      ],
+      [
+        "(?:代码|仓库|知识)(?:知识)?图谱|code (?:knowledge )?graph",
+        "网页面板|浏览面板|可视化面板|图谱面板|dashboard|graph viewer|web viewer|web ui"
+      ],
+      [
+        "代码图谱|知识图谱|依赖图谱|repository graph|knowledge graph",
+        "看板|仪表板|dashboard|图谱页面|交互式网页",
+        "启动|打开|地址|端口|重启|本地|浏览|launch|serve|open|local"
+      ],
+      [
+        "\\b(?:code|architecture|knowledge|dependency) graph\\b",
+        "\\b(?:viewer|interactive explorer|dashboard|graph browser)\\b",
+        "\\b(?:open|launch|show|serve|start|bring up|run)\\b"
+      ]
+    ],
+    "understand-chat": [
+      [
+        "(?:代码|仓库|现有|已有|依赖|项目|知识|生成的)(?:库|的|知识)?图谱|依赖图|existing (?:codebase |code |dependency |knowledge )?graph|codebase graph|call graph|knowledge graph",
+        "查询|问答|追踪|哪些|调用[链方]|依赖谁|经过|路径|谁在|问一下|who |which |how (?:does|is|are)|find|trace|paths?|depend(?:s|encies)|indirect|queries|query"
+      ],
+      [
+        "(?:existing|built|current|indexed|our|query|search|ask|trac\\w+|find).{0,58}(?:knowledge graph|code graph|dependency graph|codebase graph)",
+        "(?:dependenc|call|module|path|cycle|circular|which|trace|where|why|what|question)"
+      ],
+      [
+        "代码(?:知识)?图谱|code (?:knowledge )?graph",
+        "哪些|谁|哪个|调用|查找|查询|哪里|怎么流|\\b(?:which|what|where|who|how|show|find|locate|query)\\b"
+      ]
+    ],
+    "test-driven-development": [
+      [
+        "test[ -]first|red.green.refactor|failing (?:unit )?test|start with (?:a )?red test|先红后绿|红灯.{0,16}绿灯|测试先[行于]|先让测试失败|先写红测"
+      ]
+    ],
+    "verification-before-completion": [
+      [
+        "交付|完成|修好|合并|回归|通过|验证|提交|ship|done|claim|complet|merge|verify|finali[sz]|fixed",
+        "证据|退出码|实际.{0,5}跑|重新跑|亲自.{0,5}运行|验证输出|跑.{0,6}回归|验收命令|exit code|fresh (?:evidence|build|run)|run .{0,25}(?:checks?|suite|tests?)|verification evidence|prove"
+      ],
+      [
+        "重新运行|重新执行|再跑|重跑|重新验收|rerun|run again|re-run|before (?:reporting|claiming)",
+        "测试结果|结果证据|通过证据|交付|完工|验收结果|声称|\\b(?:evidence|passing|verified|release checks?)\\b"
+      ],
+      [
+        "重跑|重新运行|再跑|跑一遍|重新执行|再次运行",
+        "检查|测试|用例|验证",
+        "退出状态|退出码|声称|合并说明|证据|完成|修复|完工"
+      ],
+      [
+        "\\b(?:release|delivery|acceptance|build|regression|final|completion|qa)\\b",
+        "\\b(?:run|re-run|rerun|execute|conduct|perform|verify)\\b.{0,45}\\b(?:checks?|tests?|suite|verification)\\b",
+        "\\b(?:commands?|evidence|proof|record|results?|exit (?:code|status))\\b"
+      ]
+    ],
+    "deploy-to-vercel": [
+      [
+        "\\b(?:put|publish|push|ship|host|upload|deploy)\\b",
+        "\\bvercel\\b",
+        "\\bpreview\\b"
+      ],
+      [
+        "(?<![a-z])vercel(?![a-z])",
+        "上线|发(?:到|布)|部署|放到|推送|预览地址|预览链接|托管|go live|(?:put|make|take) .{0,25}live|live on|preview (?:link|url)|push to|promote to|roll out"
+      ],
+      [
+        "\\bvercel\\b|vercel",
+        "\\b(?:re-?deploy(?:ed|ment|ing)?|deploy(?:ing)?|publish|preview build|ship)\\b|发成.{0,6}预览|发个.{0,6}预览|部署|上线"
+      ]
+    ],
+    "vercel-react-best-practices": [
+      [
+        "(?<![a-z])(?:react|next\\.?js)(?![a-z])",
+        "首屏|并行加载|包体|按需加载|水合|多余渲染|重复渲染|瀑布|bundle|waterfall|re.render|rerender|hydration|performance|lazy.load|slow|loading boundar|first paint|server components?"
+      ],
+      [
+        "react|next\\.?js",
+        "首屏|体积|加载时间|水合|瀑布|依赖体积|首包|性能|first (?:load|paint|render)|first-load|client (?:bundle|dependencies)|hydration|bundle size|waterfall|reduce.{0,24}load"
+      ]
+    ],
+    "pixijs-scene-particle-container": [
+      [
+        "particlecontainer|particle\\.from|粒子容器"
+      ],
+      [
+        "粒子容器|particlecontainer|particle container",
+        "pixi|动态属性|动态更新|\\b(?:dynamic properties|update|batch)\\b"
+      ]
+    ],
+    "pixijs-scene-container": [
+      [
+        "pixi(?:\\.?js)?",
+        "\\bcontainer\\b|父容器|子节点排序|sortablechildren|子对象|addchild|removechild|zindex"
+      ]
+    ],
+    "pixijs-assets": [
+      [
+        "pixi",
+        "资源|贴图|素材|纹理|图片|\\b(?:textures?|assets?|spritesheets?)\\b",
+        "分包|打包加载|预载|预取|按需释放|分组加载|卸载|\\b(?:bundles?|unload|preload)\\b"
+      ],
+      [
+        "pixi(?:\\.?js)?",
+        "资源包|资源加载|资源清单|加载进度|预加载|assets\\.|assetsmanifest|asset bundles?|preload|unload|asset loader"
+      ],
+      [
+        "pixi",
+        "预加载|加载.{0,8}(?:资源|文件|纹理)|资源(?:组|包|清单)|\\b(?:preload|asset bundles?|bundle loading)\\b",
+        "资源|图集|包|纹理|\\b(?:atlas|bundles?|asset|file|texture)s?\\b"
+      ]
+    ],
+    "pixijs-scene-mesh": [
+      [
+        "pixi(?:\\.?js)?",
+        "网格|顶点|三角面|顶点索引|uv坐标|meshes?|meshgeometry|vertex|vertices|ropegeometry|meshrope|simpleplane"
+      ]
+    ],
+    "pixijs-scene-graphics": [
+      [
+        "pixi(?:\\.?js)?",
+        "graphicscontext|graphics\\(|绘制(?:曲线|线段|多边形|圆)|画圆|几何图形|矢量路径|draw (?:a |an )?(?:curve|circle|polygon|rectangle)"
+      ],
+      [
+        "pixi",
+        "绘制|画出|挖孔|镂空|圆角|图形|\\bdraw(?! calls?)\\b|cut out|stroke|hole|fill|shape",
+        "矢量|路径|几何|线条|曲线|边框|填充|圆|形状|\\b(?:vector|circles?|paths?|graphics|curves?|polygon|rectangles?|round(?:ed)? corners?|lines?)\\b"
+      ]
+    ],
+    "gpui-kit": [
+      [
+        "gpui[ -]?kit",
+        "控件|组件|事件|按钮|表格|窗口|弹窗|datatable|sheet|input|widget|component|modal"
+      ],
+      [
+        "gpui[ -]?kit",
+        "按钮|接入|接起|实现|接进|输入框|组件|对话框|代码|工程|\\b(?:widgets?|button|dialog|input|component|code|wire|implementation)\\b"
+      ],
+      [
+        "\\bgpui\\b|gpui[ -]?component",
+        "组件|交互|按钮|视图|弹窗|窗口|焦点|列表|控件|component|window|focus|views?|widget|popover|dialog|interaction"
+      ]
+    ],
+    "understand-knowledge": [
+      [
+        "知识库|wiki|obsidian|笔记库|笔记集|notebooks?|vault|knowledge base|notes collection|notes folder",
+        "知识图|建图|可视化|生成图谱|构建图谱|graph|visuali[sz]e|map links"
+      ]
+    ],
+    "vitest": [
+      [
+        "(?<![a-z])vitest(?![a-z])",
+        "断言|模拟|用例|测试|并行|覆盖率|快照|timers?|snapshot|spies|stubs?|mock|fixtures?|assertion|spec|coverage|workspace|test suite"
+      ],
+      [
+        "(?<![a-z])vitest(?![a-z])",
+        "单测|测一下|覆盖|单元测试|对.{0,18}测试|\\bunit tests?\\b"
+      ]
+    ],
+    "vue-best-practices": [
+      [
+        "(?<![a-z])vue(?![a-z])|vue-tsc|volar",
+        "vue-tsc|volar|sfc|单文件组件|类型推断|类型推导|最佳实践|规范检查|项目规范|严格模式|类型安全|type inference|typed props|best practices|type safety"
+      ]
+    ],
+    "unocss": [
+      [
+        "(?<![a-z])unocss(?![a-z])",
+        "预设|规则|原子|类名|编译|颜色|生成|扫描|preset|rules?|utility|shortcuts?|variants?|attributify|classes|transformer|config|safelist|icons?"
+      ],
+      [
+        "\\buno\\.config\\.(?:[cm]?[jt]s)|\\bpreset(?:wind[34]?|uno|attributify)\\b"
+      ],
+      [
+        "uno\\.config|unocss|presetuno|preseticons|presetwind",
+        "图标|原子|快捷|预设|样式|主题|shortcuts?|icons?|presets?|utilities|rules?|styles?"
+      ]
+    ],
+    "turborepo": [
+      [
+        "(?<![a-z])turbo(?:repo)?(?![a-z])",
+        "任务|包|构建|缓存|并行|依赖|流水线|pipeline|task|cach|build|monorepo|workspac|dependenc|packages?|outputs?|inputs?"
+      ]
+    ],
+    "tsdown": [
+      [
+        "typescript|library|declaration|打包|类库|构建",
+        "rolldown|tsdown|tsup",
+        "库|esm|cjs|\\.d\\.ts|commonjs|声明文件"
+      ],
+      [
+        "rolldown|tsdown\\.config",
+        "打包|构建|产物|库|声明|build|bundl|types?|declarations?|library|\\.d\\.ts"
+      ]
+    ],
+    "antfu": [
+      [
+        "antfu|anthony fu|托尼老师",
+        "eslint|prettier|lint|配置|规范|最佳实践|脚手架|代码风格|conventions?"
+      ]
+    ],
+    "opencode-go-key-setup": [
+      [
+        "opencode[ -]?go",
+        "workbuddy|额度|配置|密钥|订阅|限额|quota|allowance|setup|subscription|api key|usage|remaining"
+      ]
+    ],
+    "web-design-guidelines": [
+      [
+        "网站|网页|页面|前端|界面|样式|web|page|markup|css|(?<![a-z])ui(?![a-z])",
+        "指南|设计规范|合规|可访问性|焦点顺序|web interface|web design|accessibility|guidelines?|wcag|interface standards?",
+        "审[查核阅]|检查|对照|评审|把关|验收|走查|review|check|audit|inspect|assess|evaluate"
+      ],
+      [
+        "web interface guidelines|web design guidelines|网页设计指南|网页界面规范",
+        "检查|审[查阅一]|对照|按|核查|评估|合规|审计|\\b(?:audit|check|review|assess|inspect)\\b"
+      ]
+    ],
+    "vue": [
+      [
+        "(?<![a-z])vue(?![a-z])",
+        "definemodel|defineprops|defineemits|composables?|v-model|ref\\(|computed\\(|watcheffect|composition api|script setup|vue\\.js|响应式|插槽|组合式|模[板版]引用|双向绑定"
+      ]
+    ],
+    "finishing-a-development-branch": [
+      [
+        "分支|工作树|branch|worktree",
+        "测试.{0,8}(?:通过|绿)|已完成|收尾|开发完成|集成选项|清理|green|tests? pass|finished|complete|ready to merge",
+        "合并|收尾|清理|选项|发起|并回|集成|删除|下一步|merge|integrat|finish|clean|options|pull request"
+      ]
+    ],
+    "pinia": [
+      [
+        "(?<![a-z0-9])pinia(?![a-z0-9])",
+        "怎么|如何|怎样|订阅|状态|存储|仓库|持久化|响应式|插件|重置|更新|初始化|store|state|actions?|getters?|subscri|plugin|persist|reset|reactiv|mutat|refactor|hydrate|setup|how"
+      ],
+      [
+        "(?<![a-z])(?:definestore|storetorefs|createpinia|setactivepinia|\\$patch|\\$subscribe)(?![a-z])"
+      ]
+    ],
+    "vite": [
+      [
+        "(?<![a-z0-9])vite(?![a-z0-9])",
+        "构建|产物|内联|依赖|打包|调低|调高|配置|更新|预览|缓存|代理|插件|打包|分包|产出|开发服务器|构建工具|阈值|bundl|build|prebundl|dev server|config|alias|dependenc|split|inline|transform|plugin|preview|proxy|asset"
+      ]
+    ],
+    "pixijs-filters": [
+      [
+        "pixi",
+        "(?:colou?r[ -]?matrix|displacement|blur|alpha|noise|glow|outline|bloom|pixelate)\\s*filter\\b|色彩矩阵|颜色矩阵|位移滤镜|模糊滤镜|\\bsepia\\b"
+      ]
+    ],
+    "pixijs-ticker": [
+      [
+        "pixi",
+        "毫秒|帧间隔|刷新率|赫兹|\\b(?:elapsedms|deltams|deltatime|elapsed time|frame rate|milliseconds|refresh rates?)\\b",
+        "移动|帧|一致|时间差|速度|更新|动画|步进|\\b(?:time|updates?|same speed|move|animate|step|delta|tick)\\b"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "\\bticker\\b|ticker\\.shared|帧循环|帧更新",
+        "帧|更新|时间|每秒|循环|限制|回调|暂停|开始|停止|启动|销毁|频率|倍速|速度|系统|frame|fps|tickers?|loop|callback|speed|throttle|time|slow|shared|private"
+      ],
+      [
+        "(?<![a-z])ticker(?![a-z])",
+        "回调|帧|步长|频率|增量|间隔|毫秒|pixi|\\b(?:tick|callback|delta|elapsed|fps|frame|priority)\\b"
+      ]
+    ],
+    "pixijs-migration-v8": [
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "(?<![0-9])v?8\\b|\\bversion 8|第八版|8[.版]",
+        "迁|升级|改用|以前|移植|旧版|替代|更新到|从.{0,8}7|\\b(?:migrat\\w*|upgrade|upgrading|replace|legacy|previously|v7|7|transition|port)\\b"
+      ]
+    ],
+    "using-git-worktrees": [
+      [
+        "\\bgit (?:working tree|work[ -]?tree)s?\\b|\\bworking tree\\b.{0,42}\\b(?:branch|index|parallel)\\b",
+        "并行|创建|另开|单独|\\b(?:parallel|new|another|separate|second|alongside|open|add|create|isolat\\w*)\\b"
+      ]
+    ],
+    "vue-testing-best-practices": [
+      [
+        "\\b(?:@?vue/test-utils|vue test utils|wrapper\\.emitted)\\b|test utils",
+        "挂载|触发|断言|测试|点击|事件|组件|mount|assert|props|emits?|trigger|wrapper|component"
+      ],
+      [
+        "v-model|vue|@vue/test-utils|vue/test-utils|vuewrapper",
+        "测试|挂载|替身|断言|test(?:s|ing)?\\b|stubs?\\b|mount(?:ing)?|assert"
+      ],
+      [
+        "shallowmount|flushpromises|setprops|wrapper\\.emitted|global\\.stubs",
+        "组件|挂载|桩|component|wrapper|mount"
+      ]
+    ],
+    "vue-router-best-practices": [
+      [
+        "\\bvue[ -]?router\\b",
+        "导航|守卫|鉴权|重定向|跳转|redirect|guard|beforeeach|aftereach"
+      ],
+      [
+        "onbeforeroute(?:update|leave)|router[.-]?view|router[.-]?link|导航守卫|路由守卫|\\bbeforeroute(?:enter|update|leave)\\b"
+      ],
+      [
+        "路由|导航|vue|router",
+        "(?:更新|离开|离开页面|全局|导航|组件内|独享|进入)守卫|路由守卫|before(?:route(?:leave|update|enter)|each|resolve)|aftereach|route (?:leave|update|entry) guard"
+      ]
+    ],
+    "vercel-react-view-transitions": [
+      [
+        "\\bview[ -]?transitions?\\b",
+        "导航|路由|页面|动效|动画|react|story|navigation|animate|animation"
+      ]
+    ],
+    "understand": [
+      [
+        "代码(?:知识)?图谱|code (?:knowledge )?graph",
+        "重建|生成|构建|抽取|\\b(?:generate|regenerate|rebuild|build|refresh)\\b"
+      ],
+      [
+        "\\b(?:repo|repository|codebase|modules?|imports?|source code)\\b",
+        "\\b(?:architecture|interactive|knowledge|dependency|code) graph\\b",
+        "\\b(?:turn|make|generate|rebuild|build|create|render|visualize|map)\\b"
+      ],
+      [
+        "源码|仓库|代码库|代码",
+        "(?:分析成|绘制|建立|创建|转换成|整理成).{0,16}(?:代码|知识)图谱"
+      ],
+      [
+        "\\b(?:architecture|knowledge|dependency) graph\\b",
+        "\\b(?:repo|repository|project|codebase|source (?:tree|code)|modules?|code base)\\b",
+        "\\b(?:draw|generate|build|map|make|create|construct|produce)\\b"
+      ]
+    ],
+    "understand-onboard": [
+      [
+        "入职|项目上手|上手指南|入门路线|代码阅读路线|新人指引|入门指引|\\b(?:onboard\\w*|new developer|new hire)\\b",
+        "代码|工程|仓库|项目|开发|新同事|指南|启动|第一周|repository|repo|codebase|project|new contributor"
+      ],
+      [
+        "新人|新同事|入职|新来的|新成员|onboard|new (?:team member|engineer|developer|contributor|hire)",
+        "仓库|项目|代码库|代码|服务|repos?(\\b|itory)|codebase|project",
+        "上手|导读|手册|教程|指南|学习路径|自测|guide|primer|tutorial|walkthrough|handbook|introduction"
+      ]
+    ],
+    "manage-skills": [
+      [
+        "技能|skills?|preset",
+        "分组|部署|批量启用|(?:group|deploy|enable|publish|create) .{0,60}preset"
+      ],
+      [
+        "技能|skill",
+        "预设|分组|库里|工作区|仓库",
+        "启用|停用|禁用|移到|分配|加入|放进|放进去|另建"
+      ]
+    ],
+    "pixijs-application": [
+      [
+        "pixi",
+        "\\bapplication\\b",
+        "resize|create|render|init|canvas|设置|启动|渲染|缩放|调整|应用|尺寸|创建"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "\\bapplication\\b",
+        "\\b(?:resizing|transparen\\w*|resolution|background|auto[ -]?density|configured?)\\b"
+      ]
+    ],
+    "vueuse-functions": [
+      [
+        "(?<![a-z])use(?:documentvisibility|intervalfn|eventlistener|resizeobserver|storage|localstorage|windowsize|debouncefn|throttlefn|preferredcolorscheme|dark|mousemove|intersectionobserver|clipboard|online|mediacontrols)(?![a-z])"
+      ]
+    ],
+    "systematic-debugging": [
+      [
+        "复现|偶发|间歇|有时|第二次|复现步骤|intermittent|flaky|only on|reproducible|reproduce",
+        "定位|调查|修复前|找出|根因|排查|diagnos|investigate|identify|isolate|before (?:fixing|proposing|changing)|establish|root cause"
+      ]
+    ],
+    "gpui-kit-design-guides": [
+      [
+        "\\bgpui\\b|gpui[ -]?component",
+        "设计规[范则]|设计指南|排版规范|设计原则|design (?:guidance|guides?|guidelines?|system|specs?|principles?)"
+      ],
+      [
+        "(?<![a-z])gpui(?![a-z])",
+        "\\b(?:design rules?|row density|design constraints?|visual hierarchy|visual guidelines?)\\b|视觉层级|行密度|设计规则"
+      ]
+    ],
+    "pixijs": [
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "入门|全貌|从哪.{0,4}入手|先了解|新手|概览|\\b(?:overview|tour|beginner|introduction|new to|main features|getting started|big picture)\\b",
+        "介绍|模块|功能|如何|选择|\\b(?:parts|uses?|features?|library|capabilities|fit together|start)\\b"
+      ],
+      [
+        "(?<![a-z])pixi(?:\\.?js)?(?![a-z])",
+        "第一次|新手|入门|了解|整体|整个引擎|全局|部分",
+        "能力|配合|组成|全貌|概览|能做什么|有什么用|协作"
+      ]
+    ],
+    "ponytail": [
+      [
+        "\\b(?:utility|helper|function|program|code|implementation|script)\\b",
+        "\\b(?:as small as possible|fewest|unnecessary|extra layers?|stripped down|minimal\\w*|simple\\w*)\\b",
+        "\\b(?:built[ -]?ins?|standard library|stdlib|no (?:additional|extra) dependencies|yagni|fewer lines)\\b"
+      ],
+      [
+        "\\b(?:be lazy|the lazy way|lazy (?:solution|approach|way))\\b",
+        "\\b(?:simple|simplest|minimum|smallest|less code|built[ -]?in|native|without (?:any |a )?(?:dependency|framework))\\b"
+      ],
+      [
+        "实现|脚本|程序|代码|函数",
+        "最省事|够用就好|最小改动|最少.{0,5}(?:依赖|行数)|别.{0,18}(?:抽象|过度设计|封装)",
+        "原生|自带|标准库|小脚本|依赖|额外|一次性|临时"
+      ]
+    ],
+    "reverse-engineer-anything": [
+      [
+        "逆向(?:分析|工程|梳理|研究|对比|还原)|反向工程|\\breverse[ -]?engineer(?:ing)?\\b",
+        "发布包|二进制|可执行|运行行为|运行结果|版本|实现|协议|行为|\\b(?:binary|binaries|behavior|behaviour|protocol|version|output|executable)\\b"
+      ],
+      [
+        "应用版本|版本对比|打包的|桌面应用|离线应用",
+        "运行表现|行为变化|运行行为",
+        "还原|推断|比较|对照"
+      ]
+    ],
+    "vercel-cli-with-tokens": [
+      [
+        "(?<![a-z])vercel(?![a-z])",
+        "cli|命令行|非交互|(?<![a-z])ci(?![a-z])",
+        "令牌|凭据|token|认证"
+      ]
+    ],
+    "brainstorming": [
+      [
+        "发散|脑暴|头脑风暴|探索.{0,4}(?:几个|几种|不同|可能)|想.{0,3}(?:点子|创意)",
+        "概念|点子|想法|备选|可选|方案|使用方式|用户需求|思路|方向"
+      ]
+    ]
+  }
+}

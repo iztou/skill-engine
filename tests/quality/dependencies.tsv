@@ -1,0 +1,90 @@
+# Development contrasts only. The dependent and independent rows share an opening request.
+# category	key	expected	prompt
+dependent	01	rust-port	把 C 里的运费取整函数移植到 Rust。然后拿上月那批订单跑一遍新旧实现，结果不一致就修到一致。
+dependent	02	vue-router-best-practices	给 Vue Router 加上访客访问结算页时的登录守卫，再测试一下这条跳转，别让它陷入死循环。
+dependent	03	plugin-creator	帮我做个 Qoder 插件，用来给选中的文字加行号。装到空项目里试一下，启动报错就把这个插件修好。
+dependent	04	mcp-builder	用 FastMCP 把馆藏查询做成 MCP 服务器。然后调试刚加的工具，查不到藏书也得正常返回。
+dependent	05	deploy-to-vercel	把这版菜单网站部署到 Vercel 预览环境，然后在浏览器里打开刚拿到的预览链接，确认菜单能显示。
+dependent	06	email-drafter	给供货商起草一封延后到货的邮件。写好后再润色一下，删掉里面责怪对方的语气。
+dependent	07	meeting-notes	把今天排班会的录音转写稿整理成会议纪要，再对着原话校对一遍，别把周二的值班人写错。
+dependent	08	data-analyst	用 SQL 统计各门店上周的退货率。再检查这条查询里是否重复计算了分批退的订单，发现问题直接更正。
+dependent	09	pixijs-scene-gif	让 PixiJS 的 GifSprite 播完一次停在最后一帧，然后测试一下，修掉它在结尾闪回第一帧的问题。
+dependent	10	digital-eguide	把参观须知做成从右到左翻阅的阿拉伯语双页电子指南。再检查这份指南的页面布局，把挤到页边的标题移回来。
+dependent	11	using-git-worktrees	给票据修复分支单独建一个 Git worktree，接着进去核对它检出的分支，别动原目录的改动。
+dependent	12	swiftui-pro	用 SwiftUI 做一个可展开的行李清单页。做完先试试折叠再展开，勾选状态丢了就修一下。
+dependent	13	web-prototype	Build a clickable web prototype of a room booking flow in index.html. Then test it in a browser and fix any dead buttons before handing it over.
+dependent	14	pixijs-assets	Preload the stadium atlas with PixiJS Assets, then check the cache on the next visit to make sure it isn't downloaded twice.
+dependent	15	tsdown	Bundle our date library with tsdown and emit declarations. Then test the resulting package by importing it from an empty TypeScript project.
+dependent	16	create-skill	Create a Warp skill to archive old build logs. Try it out on a sample directory and revise its trigger if it fires on recent logs.
+dependent	17	technical-writer	Write a quickstart guide for developers installing our photo exporter. Run the commands you put in it and fix any mistakes in those examples.
+dependent	18	vite	Configure a Vite dev proxy for the inventory endpoint, then debug the proxy if it returns a 404 on the sample request.
+dependent	19	vitepress	Turn the recipes folder into a VitePress documentation site. Check the links in the generated sidebar and correct any broken ones.
+dependent	20	python-expert	Write a typed Python function that merges overlapping shifts. Then test it on the two overnight examples and fix any off-by-one errors in your code.
+dependent	21	handoff	Prepare HANDOFF.md so a fresh session can pick up the import job. Check the branch names in that handoff against the log and correct any typos.
+dependent	22	email-drafter	Draft an email asking the venue to extend our reservation. Then proofread your draft and cut it down to three sentences.
+dependent	23	project-planner	Plan the museum move as a project with milestones and dependencies. Review that schedule for impossible dates and move conflicting tasks.
+dependent	24	slidev	Make a Slidev deck for the compiler seminar. Then run through it and adjust the code blocks that overflow the slides.
+independent	01	rust-port+rust-review	把 C 里的运费取整函数移植到 Rust。然后审查另一个仓库的 Rust PR，重点看它的借用和错误处理。
+independent	02	vue-router-best-practices+vitest	给 Vue Router 加上访客访问结算页时的登录守卫，再用 Vitest 给老的优惠券计算函数写单元测试。
+independent	03	plugin-creator+create-skill	帮我做个 Qoder 插件，用来给选中的文字加行号。另外给 Warp 创建一个清理过期草稿的技能。
+independent	04	mcp-builder+debugger	用 FastMCP 把馆藏查询做成 MCP 服务器。然后根据这份错误堆栈排查旧的排班程序为什么崩溃。
+independent	05	deploy-to-vercel+ego-browser	把这版菜单网站部署到 Vercel 预览环境，然后在浏览器里打开另一家店的订餐网站，选两份套餐并截图。
+independent	06	email-drafter+editor	给供货商起草一封延后到货的邮件。另外润色附件里的获奖感言，删掉赘述和病句。
+independent	07	meeting-notes+email-drafter	把今天排班会的录音转写稿整理成会议纪要，再给周二的值班人写一封换班确认邮件。
+independent	08	data-analyst+visualization-expert	用 SQL 统计各门店上周的退货率。再帮我看看去年的库存周转数据，用哪种图表能看出季节变化？
+independent	09	pixijs-scene-gif+pixijs-ticker	让 PixiJS 的 GifSprite 播完一次停在最后一帧，然后用 Ticker 给另一个场景的倒计时加上按帧更新的逻辑。
+independent	10	digital-eguide+web-prototype	把参观须知做成从右到左翻阅的阿拉伯语双页电子指南。再做一个可点击的预约网页原型，用 index.html 作为入口。
+independent	11	using-git-worktrees+code-reviewer	给票据修复分支单独建一个 Git worktree，接着审查队友昨天提交的退款 PR，列出代码的回归风险。
+independent	12	swiftui-pro+vue-router-best-practices	用 SwiftUI 做一个可展开的行李清单页。网页端还要给 Vue Router 加一个登出后重定向到首页的守卫。
+independent	13	web-prototype+ego-browser	Build a clickable web prototype of a room booking flow in index.html. Then open our existing help portal in a browser and take a screenshot of the FAQ.
+independent	14	pixijs-assets+pixijs-events	Preload the stadium atlas with PixiJS Assets, then add pointer drag events to the PixiJS player tokens on the tactics board.
+independent	15	tsdown+vitest	Bundle our date library with tsdown and emit declarations. Then write Vitest unit tests for the unrelated discount calculator.
+independent	16	create-skill+plugin-creator	Create a Warp skill to archive old build logs. Also build a Qoder plugin for sorting the selected lines of text.
+independent	17	technical-writer+fact-checker	Write a quickstart guide for developers installing our photo exporter. Separately, fact-check the claim in the press release that the first camera phone appeared in 1985.
+independent	18	vite+debugger	Configure a Vite dev proxy for the inventory endpoint, then debug the crash in our old payroll worker using the attached stack trace.
+independent	19	vitepress+deploy-to-vercel	Turn the recipes folder into a VitePress documentation site. Deploy our existing catering page to Vercel for a client preview.
+independent	20	python-expert+code-reviewer	Write a typed Python function that merges overlapping shifts. Then review a teammate's payroll patch for regressions and missing edge cases.
+independent	21	handoff+meeting-notes	Prepare HANDOFF.md so a fresh session can pick up the import job. Also turn yesterday's budget meeting transcript into minutes with action owners.
+independent	22	email-drafter+technical-writer	Draft an email asking the venue to extend our reservation. Then write an installation guide for the badge printer API with a working request example.
+independent	23	project-planner+sprint-planner	Plan the museum move as a project with milestones and dependencies. The mobile team also needs a sprint plan based on its backlog and available story points.
+independent	24	slidev+html-ppt-taste-editorial	Make a Slidev deck for the compiler seminar. For a different audience, produce a magazine-style HTML slide deck with a static preview of the art show.
+native	01	-	请在“把 C 里的运费取整函数移植到 Rust”中间加一个合适的断句符号，保留原来的字。
+native	02	-	把给 Vue Router 加上访客登录守卫这几个字放进一对直角引号里。
+native	03	-	“做一个 Qoder 插件，然后调试它”这句话里有几个英文字母？
+native	04	-	把这行提示语改成繁体字：用 FastMCP 构建馆藏查询服务，再测试借阅功能。
+native	05	-	校对题只改标点：把菜单部署到 Vercel？然后打开浏览器！查看预览链接，
+native	06	-	将下面的命令句改写成疑问句：给供货商起草一封延后到货的邮件。
+native	07	-	从“整理会议纪要、记录会议纪要、整理会议纪要”中删掉重复项，其余顺序照旧。
+native	08	-	把用 SQL 统计各门店上周的退货率翻译成韩语，只给译文。
+native	09	-	“请给 PixiJS 精灵绑定拖拽事件”这句话里，把英文字母全部换成小写。
+native	10	-	同一个按钮有两种文案，“生成双页电子指南”和“导出网页原型”，哪一个的汉字更少？
+native	11	-	听写练习，按我念的顺序抄下来：开一个 Git worktree；审查退款 PR；整理会议纪要。
+native	12	-	把这句中的 SwiftUI 换成大写，不动其他部分：用 SwiftUI 做一个清单页，再检查它能否展开。
+native	13	-	Convert the label Build a web prototype in index.html to title case.
+native	14	-	Which verb comes after “then” in “Preload the PixiJS atlas, then check the cache”?
+native	15	-	Repeat these two commands as a single line separated by a slash: Package the library with tsdown. Write unit tests with Vitest.
+native	16	-	For the caption “Create a Warp skill and test it”, replace every space with a dot.
+native	17	-	Translate this instruction into Portuguese: Write a developer quickstart. Run the sample commands and correct any errors.
+native	18	-	Does the sentence Debug the crash in the payroll worker contain a direct object?
+native	19	-	In the line “Deploy the site to Vercel”, change the imperative to the past tense.
+native	20	-	Put square brackets around each phrase: Write a Python parser, review this PR, draft a business email.
+native	21	-	Extract the first word of each instruction in “Prepare HANDOFF.md. Take meeting minutes. Schedule an interview.”
+native	22	-	Please fix only the spelling in this note: Drraft an email to the venue and then proofread it.
+native	23	-	Alphabetize these ticket titles without the numbers: 3. Plan the next sprint 1. Review a Rust patch 2. Make meeting notes.
+native	24	-	Remove the word “please” from this line and return just the line: Please make a Slidev deck and test it.
+mixed	01	rust-port	把“给客户写封延期邮件”翻译成法语。另外，把旧的 C 图像解码器移植到 Rust。
+mixed	02	email-drafter	给物业起草一封申请更换门禁卡的邮件。另把“审查本周的 PR”这句话改成疑问句。
+mixed	03	plugin-creator	把“整理会议纪要”这六个字倒着写。再给 Qoder 做个能按长度排列选中行的插件。
+mixed	04	meeting-notes	整理昨晚的访谈协调会纪要，列出负责人。另外请原样复述“用 FastMCP 开发一个 MCP 服务器”。
+mixed	05	data-analyst	请数一数“把网站部署到 Vercel”有几个字母；还请用 SQL 分析近期各渠道订单的平均客单价。
+mixed	06	deploy-to-vercel	把摄影社主页部署到 Vercel 供大家预览，然后把“写一份项目计划”译成德语。
+mixed	07	technical-writer	用括号把“排查这段程序为什么崩溃”括起来。另外为我们的导出工具写一篇安装教程。
+mixed	08	vitest	用 Vitest 给现有的计时函数写单元测试。顺便把“给 Vue Router 配置守卫”里的英文全改成大写。
+mixed	09	code-reviewer	Translate “Make a clickable web prototype” into Spanish. Then review the attached checkout PR for regressions.
+mixed	10	web-prototype	Make a clickable web prototype of a bus timetable in index.html. Separately, count the letters in “Draft an email”.
+mixed	11	plugin-creator	Put “Make a Warp skill” in lowercase. Also build a Qoder plugin that sorts my open tabs.
+mixed	12	decision-helper	Compare the costs and risks of the two venues and help me choose one. Then repeat “Write meeting minutes” verbatim.
+mixed	13	python-expert	Change “Deploy our site to Vercel” to the past tense, then write a typed Python function that validates a time slot.
+mixed	14	fact-checker	Fact-check the claim that there were no bicycles before 1900. Also spell “Build a VitePress site” backwards.
+mixed	15	deploy-to-vercel	How many words are in “Review this patch”? Please deploy the museum website to Vercel and give me the preview link.
+mixed	16	meeting-notes	Turn today's staff meeting transcript into minutes with action items. For my spelling exercise, copy the words “Write a Rust parser” exactly.

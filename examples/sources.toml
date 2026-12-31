@@ -1,0 +1,21 @@
+# 示例模板。仅在受信任的工作区 sources.toml 中生效。
+# 按本机环境替换路径与技能名，删除用不到的条目。
+ego_lite = true
+
+[[sources]]
+name = "example-guide"
+kind = "external"
+provider = "Example App"
+path = "~/.local/share/example/current/example-guide"
+root = "/Applications/Example.app/Contents/Resources/skills"
+version = "1.0.0"
+agents = ["codex", "pi"]
+priority = 20
+
+[[sources]]
+name = "project-checks"
+kind = "project"
+provider = "Example Project"
+path = "~/Work/Example/docs/project-checks"
+root = "~/Work/Example"
+agents = ["codex"]

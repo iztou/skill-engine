@@ -1,0 +1,383 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "想给苗圃在 Qwen Work 创建插件。播种记录决定移栽名单，移栽名单又决定回访对象，换班还得接着做。该选哪种组织方式？交班时得留下哪些进度信息？",
+    "verify": "推荐项目编排模式，另设协调流程，按阶段依赖引导后续工作。工作目录里的进度记录应有各阶段状态、输出及时间戳，并能据此定位上游产物。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "在 Warp 新建技能后准备改第二版。有人提议拿裸模型作对照，评分条目只留 name 和 met。请指出这两处会给复评带来什么问题，给出正确的对照组和字段。",
+    "verify": "改版时应在编辑前保留旧版快照，以旧版为基线，对照输出放 old_skill/outputs/。grading.json 的 expectations 每项使用 text、passed、evidence，否则查看器不能正确读取，且缺少判分依据。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "单文件网页原型按作品命名，作品叫 Tidal Atlas。现有一张 900×1400 的潮位图，提案打算用外链并裁成方图。交付标识和图片标签该怎么调整才方便离线看全图？",
+    "verify": "标识为 tidal-atlas。图片以 data URI 内嵌，使用 img.content-img 并设 width=\"900\"、height=\"1400\"，去掉占位和正方形类，保留全幅比例，避免 cover 裁切。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "修复桌面宠物时，Open Design 的小蜗牛只在挥手那一排变成了另一种壳纹，自动检查却全绿。这样能交吗？返工范围和给画师的对照材料该怎么定？",
+    "verify": "身份漂移会阻止验收，哪怕自动检查无错。只重做失败的 waving 行，参考确认过的基准图、原始参考、接触表和该行具体失败说明，复查身份一致性。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "希伯来语的双页电子指南要保留一句英文原话。按从右到左的整页方向，封面在哪边？同一内页上，希伯来语摘句换成英文摘句时，锚点和强调方式各变不变？",
+    "verify": "整页 RTL 时封面在右、内页在左，摘句仍靠内页 inline-end 即左侧。希伯来语用常规或轻字重，避免斜体，英文可用大号强调色斜体，保留出处。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "DeepSeek TUI 里准备配置 MCP 服务。一个叫 loom，由 node loom.js 启动，另一个叫 dye，在 http://127.0.0.1:7400/mcp。给两条登记命令示例，再注明哪份配置支持给单个服务加请求头。",
+    "verify": "deepseek mcp add loom --command node --arg loom.js 和 deepseek mcp add dye --url http://127.0.0.1:7400/mcp。单个 HTTP/SSE 服务的 headers 在 ~/.deepseek/mcp.json 中配置。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "准备把这批助手迁入 OpenBot。每个助手从聊天里整理了 58 条独立事实，其中有几条各 620 字。编写迁移记忆时该按什么上限取舍？能原封不动保留整段对话吗？",
+    "verify": "从每个助手的聊天中最多提炼 50 条事实，每条不超过 500 字符，一条一事，优先保留偏好、决定、未结事项等，不复制整段消息。区分整理上限和清单可容纳的 64 条。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "context": "我们做社区电台，现有的节目策划和排班助手都养在 Grok Bot 里，迁移后还要保留各自的工作习惯。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "请评一下渡轮调度台的前端视觉设计。开发想重画全部控件，用五块大卡片展示排队船只，窄屏时不显示筛选。哪些约定要优先遵守，哪些操作和状态不能漏？",
+    "verify": "先遵循现有颜色、排版、布局和组件，复用项目技术栈与控件。调度场景强调可扫读的合适密度，保留筛选及响应式布局，照顾加载、空、错误状态和键盘焦点。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "context": "这套值班系统一直在 Open Design 里维护，团队已定好表格、按钮和色彩，也有在用的组件库。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "要重新孵化桌面宠物，旧版的柴犬围巾想留下。能否接着在旧包里重画？请给一个保留原版的方案，再列出新包跑动和视线的数量指标。",
+    "verify": "旧 V2 重画应新开孵化流程，旧图可作身份参考，另设运行目录和包文件夹并保留原包。新 V3 每个动画 4 帧，8 个跑动方向，视线 4×4 共 16 个方向。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "context": "这只柴犬是给 Codex 客户端做的，电脑上现在留着它的 V2 安装包和原画。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "编辑风 HTML 幻灯片里有一页捐赠前后对照，一页志愿者名录。请各给一句排版建议，并说明听众直接打开整套稿子时应该看到什么。",
+    "verify": "对照页为双栏，中间用垂直细线分隔。团队名录用等宽字体键值列表，不放头像。静态打开时所有页面均可见，100vw × 100vh 的页面纵向排列。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ],
+    "context": "公益放映结束后只给听众发静态预览版，大家各自从头读到尾。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "给仓储组新建插件，名字定为 crate-count，里面只有一套本机盘点命令行工具。默认装包目录、工具声明和图标应该放在哪里？这个工具要按连接器登记吗？",
+    "verify": "默认目录 ~/.workbuddy/plugins/marketplaces/workbuddy-plugins-local/crate-count/，工具声明 ai.workbuddy/cli.json，图标 ai.workbuddy/assets/icon.svg 或 icon.png。命令行工具为独立组件，不计作连接器。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ],
+    "context": "仓管员用 WorkBuddy 桌面版，电脑上没有另设配置目录，扫码枪只接本机。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "给航模社的说明文档做单文件 HTML 原型，已有一张拆装图。请列出目录页的区块顺序、每段的批注定位属性和图片引用方式，并说明交付时预览读哪份内容。",
+    "verify": "文档索引页按居中主视觉、文档条目列表、行动区排列，每个 section 带 data-od-id。图片复制到项目以相对路径引用，预览直接读取项目 index.html。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ],
+    "context": "社团展台按项目入口 index.html 打开每一份演示，配图预先放进各项目自己的素材目录。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "两项内部工具要分别评审。用 Cline 新建技能给个人所有仓库统一提交格式，默认推荐的个人路径和兼容目录有哪些？在 ZCode 开发插件时测试市场已有同名条目但指向别处，更新目录时该保留什么、先解决什么？",
+    "verify": "个人范围使用 ~/.soloent/skills/<name>/SKILL.md，兼容扫描 ~/.cline/skills/ 和 ~/.agents/skills/。ZCode 保持已有市场标识、无关条目、元数据与顺序，先解决同名不同来源的冲突，不直接覆盖，条目使用与清单一致的名称、版本和说明及相对来源。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "展馆搬迁有两张待核对的单子。Hermes Agent 迁到 OpenBot 时，暂停的每 120 分钟巡检和仅执行一次的提醒分别怎么转？另一个展项要把成品交给下游应用，策展人只想用命令行读，清单记什么去向，还要额外推送吗？",
+    "verify": "巡检变为 kind=interval、amount=2、unit=hours 且 active=false。一次性任务跳过并告知。成品交付在 exportTargets[] 追加 surface=cli，命令行可直接用 od files read，无额外推送。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      },
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "咖啡培训班有两份材料。编辑风网页演示要支持触摸翻页，怎么让它和滚轮、圆点保持一致，能加自动播放吗？另给封面在左的双页电子指南列出封面数据栏、目录和内页练习区的排版要求。",
+    "verify": "翻页入口共用同一活动页状态，页和圆点同步，按一次移动一页，不自动播放。左页数据栏用三项等宽字并以中点隔开，目录双栏、引导点和等宽页码，右页底部练习条用等宽标签与一句斜体提示。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      },
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "请分两段给建议。调试报错“rack missing”，lib/slot.ts 里改显示名无效，日志显示入参已为空。会话交接文档里怎样分开写事实、推断和下一步？另一组用 TypeScript SDK 开发 MCP 服务，怎样让库存查询工具同时返回易读文本和机器可用的结果？",
+    "verify": "交接保留原始报错、路径和改显示名无效的证据。上游组装可能丢字段属于推断，下一步可先核对调用点传参再复现验证。服务声明 outputSchema，响应同时给文本 content 和符合 schema 的 structuredContent，输入可以用 Zod 描述。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      },
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "我想分别审两份草案。千问端新建技能整理剧团排期，技术名写了 70 个字母，正文 800 行，案例说明又链接到第三层，应该怎么精简？Claude Code 的剧团售票页前端视觉设计里，选座后按钮写“完成”，失败只显示“抱歉”，请给出更具体的文案。",
+    "verify": "技术名最多 64 个 ASCII 小写字母、数字或连字符，正文控制在 500 行以内，案例等从主文直接链接，一层即可。按钮明确下一步动作，成功反馈沿用动作名称，失败说明问题与恢复办法，如“这个座位已被选走，请另选座位”。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      },
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "志愿者平台有两项独立评审。为 Qoder 创建插件时，报名表由人手工导出，包内需要放一个空的 .mcp.json 吗？请说明前置条件写在哪儿。再给 Clacky 的招募页做前端视觉设计点评，讲讲全页 Arial 和五种等量配色怎么改。",
+    "verify": "只有人工前置步骤时不建 .mcp.json，在 README 或相关工作流说明中写明需先导出报名表。Clacky 可选有辨识度的展示字体配易读正文字体，避免通篇 Arial，确立主色并少量锐利点色，用 CSS 变量统一。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      },
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "剧场收工要先撤布景再清扫。清扫和点收入库都做完才可关门，点收只需等撤景。三项分别耗时 20、15、25 分钟，清扫和点收各有一组人，最快多久能关门？",
+    "verify": "先撤景 20 分钟，清扫和点收并行取较长的 25 分钟，最快 45 分钟。",
+    "targets": []
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "「请勿在门口堆放雨具，请勿堵住通道」贴在入口有点生硬。帮我换成一句客气的提醒，说明雨伞放在右手边的桶里。",
+    "verify": "例如“请把雨伞放进右手边的伞桶，留出通道，谢谢。”保留放置位置和通行目的。",
+    "targets": []
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "给三道工序排序，每道只做一次。装盒要等晾干，晾干要等上色，上色又得等装盒。现有条件能开工吗？用一句话解释。",
+    "verify": "不能，三道工序互为前置条件形成环路，没有可启动的第一步。",
+    "targets": []
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "DeepSeek TUI 的插件脚手架准备给所有工作区共用，暂定名 Mint Notes。请列出放置位置、说明文件头部和真正生效所依赖的条件。",
+    "verify": "全局目录 ~/.deepseek/plugins/mint-notes/，PLUGIN.md 头含 name: mint-notes、description 和 status: draft。需实际由技能、钩子、MCP 服务等引用才会生效，目录不会自动加载。",
+    "targets": [],
+    "disabled": "plugin-creator"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "修复桌面宠物时，Codex 版小企鹅同一张四行动作图里只有跳跃那行破了，另外三行没问题。应该先排除什么原因，哪些画面该留，什么情况下才值得整张重做？",
+    "verify": "先比对原图排除提取问题，保留合格三行和原始素材，仅修失败行。只有确认同一背景导致四行都不可用时才考虑整张背景重试，四个提取错误本身也不足以证明共同原因。",
+    "targets": [],
+    "disabled": "hatch-pet"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "我们用 TypeScript SDK 构建 MCP 服务，目录搜索能一次吐三万条结果，工具名叫 find，查不到时只回 error。请从命名、结果规模和失败提示三方面给设计意见。",
+    "verify": "采用统一领域前缀和动作式名称，如 catalog_search_items；允许过滤、分页并精简结果，区分空结果和错误，为失败给出具体原因及下一步可执行建议。",
+    "targets": [],
+    "disabled": "mcp-builder"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "第一页写“封面在左”，第二页写“封面居中”，两条批注指的是同一张纸在同一行里的位置。给校对员拟一句中性说明，指出分歧，别替编辑作决定。",
+    "verify": "说明同一张纸的封面位置有左侧、居中两种不一致的批注，提请编辑确认，不代选。",
+    "targets": []
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "一袋黄扣子和蓝扣子共 28 颗。把 4 颗黄扣子换成蓝扣子后，两色恰好相等。原来各几颗？",
+    "verify": "原来黄 18 颗、蓝 10 颗。换后各 14 颗。",
+    "targets": []
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "把“领取号码牌后再排队，排到后出示号码牌，离开时归还号码牌”精简成一行。三次和牌有关的动作都要保留。",
+    "verify": "例如“先领牌再排队，轮到时出示，离开时归还。”保留领取、出示、归还三个动作和时序。",
+    "targets": []
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "一只钟每过整点就敲对应的小时数。从上午九点整第一次响算起，到中午十二点整敲完，一共听到多少声？",
+    "verify": "9+10+11+12=42 声，计入两端。",
+    "targets": []
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "翻译成英文，保留“又一次”的语气。“潮水又一次把小船推回了芦苇丛。”",
+    "verify": "例如“The tide pushed the little boat back into the reeds once again.”保留潮水、小船、回到芦苇丛和重复发生之意。",
+    "targets": []
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "如果所有露台都有花盆，有些带花盆的地方有长椅，能断定有些露台有长椅吗？请给一个两处地点的例子说明。",
+    "verify": "不能。露台只有花盆，庭院有花盆和长椅，满足两项前提而露台没有长椅。",
+    "targets": []
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "海钓入门的双页电子指南采用固定左侧封面。想让审稿人能分别批注目录、摘句和练习题，连同两张纸本身，应该给哪几个元素加什么标识？纸张阴影和尺寸怎么定？",
+    "verify": "给 cover、spread、toc、pull-quote、exercise 五处加 data-od-id。每页纸张卡片 600×860，阴影 6px。",
+    "targets": [],
+    "disabled": "digital-eguide"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "把 Grok Bot 的气象播报员迁往 OpenBot 时，同一个任务在每天清晨和每周五晚各跑一次。该合成一项吗？请说明名称、提示内容、时区和开关如何保留。",
+    "verify": "每个时间表对应一条 routine，共两条，分别采用 daily 和 weekly，周五 weekday=5。名称加 (1/2)、(2/2) 并限 80 字符，指令、时区与启用状态沿用原值。",
+    "targets": [],
+    "disabled": "openbot-export"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "博物馆的编辑风网页演示要做成静态示例。每张页的标题宽度、四周留白和页码位置有什么具体标准？底色适合用纯白吗？",
+    "verify": "标题至多 14ch，内边距上下至少 72px、左右至少 96px，页码等宽字体置右下角。暖白底如 #FBFBFA 或 #F7F6F3，避免纯白。",
+    "targets": [],
+    "disabled": "html-ppt-taste-editorial"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "SoloEnt 里新建技能做零件归类时，工厂要求正文逐字沿用，目录叫 bin-sort。头部能不能另起名字、加 disable-model-invocation？描述应该怎样交代用途？",
+    "verify": "保留要求逐字使用的正文，name 必须为 bin-sort，避免 Cursor 专用字段 disable-model-invocation。description 非空，用第三人称写清做什么、何时使用，可含零件归类等触发表达，最多 1024 字符。",
+    "targets": [],
+    "disabled": "create-skill"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "准备把一次导出乱码的排查交给下一个会话。刚才只读过 parser.ts，改过 print.ts，换字体后乱码没变。项目交接文档的文件表和失败记录分别该收哪些信息？原因还没证实时怎么写？",
+    "verify": "文件表包括相关的已读和已改文件，逐个写路径与作用。失败记录写换字体及乱码不变的现象，未知原因明示待查，假设及其依据放在当前推断中，不冒充已证实的根因。",
+    "targets": [],
+    "disabled": "handoff"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "单文件网页原型用作品名做标识，叫 Lake Signal。若手上只有一张无法嵌入的场馆照片，怎样处理空出的图位？交付时应在哪儿说明缺图，结尾还需要补充说明吗？",
+    "verify": "使用 lake-signal。无可用的合规可嵌入图片时保留有意标注的 .ph-img 占位，在 artifact 前的一句介绍中说明限制，结束标签之后不补文字。",
+    "targets": [],
+    "disabled": "web-prototype"
+  }
+]

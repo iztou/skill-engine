@@ -1,0 +1,383 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "给 Warp 新建技能做配音表校对，首轮试用想比较耗时和用量。记录里只有 total_tokens 为 12600、duration_ms 为 8350。每次试跑结束该马上把哪些数记到哪里？最终汇总比较什么？",
+    "verify": "单次完成通知到达即在对应运行目录的 timing.json 记录 total_tokens 12600、duration_ms 8350、total_duration_seconds 8.35。汇总比较不同配置的通过率、耗时、令牌数，含均值、标准差和差异。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "打算在千问工作台创建插件，馆员能单独做藏品编目或拟展签，两件事都要用一份很长的馆内术语表。怎么安排入口和共用材料，才能让菜单里只出现两项？",
+    "verify": "两个独立任务各设可调用入口，选简单工具模式。术语表放内部知识库的 references/，主文作索引，标 user-invocable: false，供两个入口引用，不另设用户菜单项。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "DeepSeek 终端里调试 MCP 服务，配置校验已经通过，工具列表也能看到 parcel_status。验收单还需要哪两种请求？请用包裹编号举例，说明出错时希望看到什么。",
+    "verify": "需各测正常和失败路径。有效编号应返回有类型的结构化结果，无效编号或超时应在合理时限内给出明确错误和改正建议。仅通过配置校验及工具枚举不算完成。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "Open Design 孵化桌面宠物时只有一句“抱着栗子的花栗鼠”，没有参考图。底图和各行动作图的先后关系是什么？如何避免把对齐框也画进成品？",
+    "verify": "仅底图可纯文字起步。先确认并记录基准图，再让动作行参考基准图及对应的 references/layout-guides/<state>.png。布局参考只管帧数、居中、留白和间距，不能保留框线、标记、文字和底色。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "要把气象屏成品交给下游应用，需求写明只留一个自包含容器。有人提议另附公开市场链接，方便预览。清单里的 surface 应取什么值？怎样才算完成这次交付？",
+    "verify": "容器对应 docker，只能按用户意图交付，不自行增加公开市场 web。exportTargets[] 追加匹配的 docker 记录即可满足意图，或用户在确认界面明确跳过。仅有成品文件不能视作交付完毕。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "编辑风 HTML 幻灯片的静态预览有一页能耗数据，草图是三个等宽投影卡，每个数字一样大。请给出网格、主次数字用字和分隔线的具体改法。",
+    "verify": "用不等宽六列网格，主要数据以衬线字体突出，辅助数据用等宽字，采用细线间隔，如 1px #EAEAEA；不用三等分卡片或投影。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "想新建技能做快递面单归档，技术名 label-sort，既有桌面机也有容器。查找个人版本时分别应按什么路径约定，运行环境已经给出资源目录时听哪个？",
+    "verify": "优先 SDK 的 --resource-dir。macOS 宿主为 ~/.qwenworkcn/skills/label-sort/，容器为 /root/.qwenworkcn/skills/label-sort/，主文均为 SKILL.md。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      }
+    ],
+    "context": "分拣组两处都用 Qwen Work。前台是 Mac，培训时用一套独立的 Linux 容器。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "开发插件做尺码换算，内部交付单只写了“清单是合法 JSON，目录名一致”。这足以说已经装好并能用了吗？请按源码、试用市场和实际试用分开说还缺哪些证据。",
+    "verify": "还要校验 .zcode-plugin/plugin.json 的资源路径、边界和占位内容，静态检查不能代替运行。核对 plugins/marketplace.json 的来源、标识和版本，市场需手动添加，插件需安装或更新，最后以新任务的换算样例和预期输出验证。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "context": "我们给服装店试配的是 ZCode 桌面版，门店通过本地开发市场体验新版，不参加公开发布。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "双页电子指南主题是阳台种薄荷。请给两页各写一个简短版面提纲，标出目录和摘句具体在哪边，练习条和分步说明分别怎么排。",
+    "verify": "左页封面含标题、作者、三项统计及双栏目录，右页内文用两栏容纳导语与四步编号说明。摘句固定右侧，强调色大号斜体附署名。底部练习条有等宽标签和一句斜体提示。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ],
+    "context": "周末课堂的展架是固定左右两格，左侧封面永远不换位，右面只放一节课。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "“Signal Box”的单文件网页原型打算先留一个根目录草稿，再生成预览。请评估会不会出现两个正本，给一个统一标识，并说明模板里的六个颜色变量怎么处理。",
+    "verify": "先定 signal-box 为作品标识，用于最终 artifact 的 identifier。只将最终作品作为正本，不另留根目录 HTML 草稿。种子模板六个 :root 变量映射到当前设计系统，避免另造令牌。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "context": "这是收录广播作品的线上陈列室，每份作品按作品名生成 kebab-case 标识，预览直接来自对话中交付的作品。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "前端视觉设计里，常用筛选按钮只有两种颜色，列表展开还会挤掉右栏。请给出一份改稿验收要点，说明沿用哪些约定、怎样检查按钮交互和布局。",
+    "verify": "以已有设计系统的色彩、字体、布局和组件为准，沿用工程栈和控件。区分 hover、focus、active、disabled 并保证键盘可达、焦点可见。检查宽窄屏展开、文本容纳、无重叠和响应式布局。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "context": "民宿排房工具一直在 Open Design 工作区迭代，团队的 DESIGN.md 和一套现成组件已经在用。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "给城市滑板赛报名页做前端视觉设计，怎样把赛道的动感放进构图、背景和首次加载，又不让整页按钮都跟着跳？请给一套具体构想。",
+    "verify": "可采用不对称斜向流动或突破网格的构图，以赛道纹理等营造空间层次。用 CSS 的 animation-delay 把一次高影响力的入场编排成错峰出现，避免到处分散小动画。建议应贴合滑板赛。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      }
+    ],
+    "context": "报名页放在 Clacky 项目里，是一张纯 HTML 页面。主办方想保留滑板场粗糙的水泥质感。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "器材室想按柜号查空位。先给用 TypeScript SDK 开发 MCP 服务的同事一份本地接口草案，拟定服务名、工具名和输入约束。再给 WorkBuddy 插件清单一份配套说明，沿用刚拟的服务名，标出运行配置、连接器声明和工具用途各写在哪儿。",
+    "verify": "接口应给出明确的服务标识和带领域前缀的动作式工具名，使用 stdio 和 Zod 校验柜号。第二份须复用第一份服务标识，在根目录 mcp.json 声明运行配置，在 .codebuddy-plugin/plugin.json 的 connectors[] 写同名条目，在 skills/<名>/SKILL.md 说明工具用途与依赖。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "给阿拉伯语的双页电子指南写一份织布课版式小样，拟一句中文摘句作翻译底稿，标好译文的位置和字形。再用这句原稿做一张编辑风 HTML 幻灯片的引语页说明，给出署名和分隔线排法，以及键盘和触摸切页时怎么保持同步。",
+    "verify": "首份小样应有可引用的织布主题原句，RTL 封面右、内页左，译文靠行尾即左边，用常规或轻字重，无斜体。第二份复用同一原句，单句大号衬线字、等宽署名、上下细线，键盘、触摸等共用活动页状态并同步圆点。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      },
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "Hermes Agent 的 north_pier 准备迁入 OpenBot。早报按 cron 每天 6 点，试播是一次性任务，清盘任务带 script。先列出目标标识和三项去留，再按这份清单拟一小段会话交接文档，让接班人知道接下来要核对什么，哪些缺项属于预期。",
+    "verify": "清单给出 north-pier，早报转 kind=custom，expression 为 0 6 * * *，一次性试播和带脚本的清盘任务跳过并说明。交接必须复用该标识和取舍，区分计划和已完成状态，指明下一步核对 openbot-import.json 中该助手和早报，两项缺失属预期。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      },
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "巡演团队要统一报销摘要。第一份请给 Cline 新建技能的结构建议，自拟标识和描述，把固定样表放在合适的子目录。第二份请给 Qoder 创建插件的迁移对照表，把刚才那套目录和样表链接映射到包内，说明缺了样表应怎么记录。",
+    "verify": "第一份默认项目目录 .soloent/skills/<标识>/，name 与目录一致，description 写明何时及如何生成报销摘要，样表可放 templates/ 并由主文直连。第二份包含 .qoder-plugin/plugin.json，沿用同一标识映射到 skills/<标识>/SKILL.md，复制样表或调整 references/ 等相对链接，缺失项写入 README.md，不宣称已验证。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "两份无关的设计稿请分开点评。Codex 孵化桌面宠物时，running、running-right 和 waiting 三个动作都画成了原地小跑，该如何区分？用 index.html 当项目入口的单文件网页原型里，每屏四处亮黄色，窄屏还固定 1000 像素宽，该怎么改？",
+    "verify": "running 表示专注处理任务，避免真的跑步；running-right 是向右的拖动跑姿，步态交替；waiting 表达期待输入或批准。原型只用一种强调色，每屏不超过两处，去掉固定宽度，保留 920px 断点的响应式重排。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      },
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "我有两个互不相关的问题。Claude Code 的前端视觉设计稿把长篇口述史排成每行 120 个字符，衬线正文行距很紧，怎样调更易读？另一个项目把 Grok Bot 迁到 OpenBot，助手原先引用 /workspace/raw/a.txt，打包到了 agents/radio/files/raw/a.txt，迁后应该怎么引用？",
+    "verify": "口述史通常控制每行少于 80 字符，衬线可稍放宽并增加行高，使用一到两个有清晰分工的字体家族。已导出文件的绝对路径改成 imported/raw/a.txt，助手说明和例行任务中的引用均要处理。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      },
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "给“验票后领取耳机，离场前归还耳机”换一种说法，仍然只用一句，别让人误会离场后也能再还。",
+    "verify": "例如“请在验票后领用耳机，并在离场前交还。”保留验票后、离场前两个时序条件。",
+    "targets": []
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "木工坊要做 7 张矮凳，每张要 3 条腿。一根木条刚好锯出 4 条腿，库里还有 2 条做好的腿。至少再用几根整木条，最后多几条腿？",
+    "verify": "需要 21 条，扣掉 2 条还差 19 条，需 5 根整木条，最后多 1 条腿。",
+    "targets": []
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "来信说“只有通过初审的作品才会收到编号”。我收到了编号，能推出通过初审吗？同伴通过了初审，能推出他也收到编号吗？",
+    "verify": "收到编号可推出通过初审。通过初审仅为必要条件，不能反推收到编号。",
+    "targets": []
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "会话交接文档里已经有按时间排的开发记录。接手的人能查到这些记录，文档还值得补哪些内容？若有很多历史观察，怎样留索引才不会整段重复？",
+    "verify": "补最终目标、当前状态与症状、相关文件和作用、试错及原因、假设和依据、具体有序下一步与约束。若有历史检索能力，仅保留关键观察的 ID、用途及一两个可复用查询。",
+    "targets": [],
+    "disabled": "handoff"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "做 Clacky 的前端视觉设计时，暗房预约页想走极简路线。草图里每块都有紫色渐变、悬浮阴影和循环动效。怎样取舍才能有暗房特色，又不显得拥挤？",
+    "verify": "以明确的暗房主题定调，控制装饰及实现复杂度，注重字体、间距、留白和细节，可用集中主色、暗房安全灯色点缀或适度颗粒纹理，动效集中在有意义的时刻。",
+    "targets": [],
+    "disabled": "frontend-design"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "Hermes Agent 要导入 OpenBot。当前 HERMES_HOME 是 /lab/bot/profiles/viola，另有一个 profiles/.deleted 子目录。请说明清点从哪层开始、默认助手叫什么、靠什么判断普通子目录是不是一个档案。",
+    "verify": "从 /lab/bot 开始，默认档案就是根本身，key 为 hermes，名称 Hermes。检查其 profiles/ 下包含 SOUL.md 或 config.yaml 的子目录，跳过 .deleted。",
+    "targets": [],
+    "disabled": "openbot-export"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "把“候场、换装、上台、谢幕”四个词用顿号排成一行。换装必须在候场前，候场后马上上台，谢幕在上台后。",
+    "verify": "换装、候场、上台、谢幕",
+    "targets": []
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "把“深夜的值班室里，只剩钟摆还在散步”改成不带拟人的客观描述，保留时间、地点和声音。",
+    "verify": "例如“深夜，值班室里只听得见钟摆的滴答声。”不保留拟人的散步。",
+    "targets": []
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "一页说明有 42 行，第一段占全页的三分之一，第二段比第一段少 5 行，其余都是例子。例子占几行？",
+    "verify": "第一段 14 行，第二段 9 行，剩余 19 行。",
+    "targets": []
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "“The last train left before the rain stopped.” 请译成自然中文，再用四个字概括列车开走时的天气。",
+    "verify": "如“雨还没停，末班车就开走了。”天气可概括为“雨还在下”等四字表达。",
+    "targets": []
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "出发后向东走 300 米，再向北走 100 米，接着原路向南退 100 米，最后向西走 80 米。终点相对起点在哪儿？总共走了多少米？",
+    "verify": "终点在起点正东 220 米，总路程 580 米。",
+    "targets": []
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "把重复报到的组名删掉，只留各组最后一次出现的位置，顺序按这些位置从早到晚。记录是“白鹭、松针、白鹭、杏花、松针、蒲草”。",
+    "verify": "保留第 3、4、5、6 项，依次为白鹭、杏花、松针、蒲草。",
+    "targets": []
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "编辑风网页演示要在触摸屏上讲解。设计稿每页从屏幕外滑入，背景先模糊再变清晰，停五秒自行翻页。请按演讲者能自己控制节奏的要求给出替代动效和翻页约定。",
+    "verify": "改为约 400ms cubic-bezier(0.16, 1, 0.3, 1) 淡入，不平移、不模糊、不自动翻页。手势、键盘、滚轮和圆点共享当前页并保持指示同步。",
+    "targets": [],
+    "disabled": "html-ppt-taste-editorial"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "DeepSeek 桌面终端里准备开发插件做排班汇总。包里有一份空白班表和一个转换脚本，各放在哪个目录？想让同事知道如何启用，说明文件的正文还应交代什么？",
+    "verify": "样表放 assets/，脚本放 scripts/，PLUGIN.md 说明用途、依赖及具体激活步骤。当前需由技能、钩子等明确引用才生效，不能承诺放进目录就能使用。",
+    "targets": [],
+    "disabled": "plugin-creator"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "用 FastMCP 搭建 MCP 服务给排练厅订场系统做查询。是把所有接口合成一个“大管家”，还是分出查空档和看场地详情？请从工具组合、参数约束和查询结果过长三个角度给意见。",
+    "verify": "平衡接口覆盖与高层工作流，不确定时优先覆盖常用基础接口，允许组合，采用一致前缀和明确动作。用 Pydantic 约束参数、补描述和示例，结果支持筛选或分页。",
+    "targets": [],
+    "disabled": "mcp-builder"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "设计封面在左的电子指南跨页时，想让标题、正文和小数据一眼能分开。请给字体角色分工，并说说页码、目录引导线和两页各自最醒目的文字怎么处理。",
+    "verify": "封面展示标题和内页大副标题分别为视觉中心，展示标题用衬线字，长正文用正文衬线字。统计、标签和页码用等宽字，双栏目录题名与页码之间用点状引导线。",
+    "targets": [],
+    "disabled": "digital-eguide"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "为 SoloEnt 的新建技能做团队规范，想把操作步骤、长篇背景资料、空表和校验脚本分开放。请给出项目内的目录草图，并注明主文长度和引用层级。",
+    "verify": "默认工作区 .soloent/skills/<name>/，操作步骤在 SKILL.md，背景、模板、脚本分别放 docs/、templates/、scripts/，主文约 500 行以内，支持材料从主文直接链接一层。",
+    "targets": [],
+    "disabled": "create-skill"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "做单文件 HTML 原型时希望按作品命名。版式库少了一个特定栏位，模板的样式表又漏了一个通用类。撰写文案前该怎么选版式，缺失的类要补在何处？作品叫 Harbor Bell，最终用哪个标识？",
+    "verify": "先在已有布局里选最接近的区段进行调整，先定区段次序再写文案。缺少通用类就在模板的 style 中集中补齐，避免每段重复行内定义。最终标识 harbor-bell。",
+    "targets": [],
+    "disabled": "web-prototype"
+  }
+]

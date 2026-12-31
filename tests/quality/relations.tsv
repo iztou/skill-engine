@@ -1,0 +1,160 @@
+support	01	email-drafter	给合唱团的领队写封邮件，问周六能不能提前半小时进场。照排练会的纪要核对一下原定时间，信里把新旧两个时间都写清楚。
+sibling	01	email-drafter+meeting-notes	给合唱团领队拟一封提前半小时进场的询问邮件，周六排练会的录音也请整理成会议纪要，标明谁去取钥匙。
+reverse	01	meeting-notes+email-drafter	周六排练会的录音要整理成一份纪要，取钥匙的人得记上。领队那边，替我起草一封邮件问能否提前半小时进场。
+mention	01	-	邮件上写着九点进场，排练会纪要却写着提前半小时。按纪要我最迟几点到门口？
+support	02	meeting-notes	帮我整理这场旧书义卖筹备会的会议纪要。把谈到的里程碑按日期排好，负责人没拍板的就留空。
+sibling	02	meeting-notes+project-planner	旧书义卖筹备会的逐字稿请整理成纪要。还需要一份从征书到撤摊的项目计划，排出里程碑和各项工作的先后依赖。
+reverse	02	project-planner+meeting-notes	帮我把旧书义卖做成项目排期，列出征书到撤摊之间的依赖和里程碑，再把筹备会那段录音的文字稿整理成会议纪要。
+mention	02	-	小章说“等会议纪要定稿我才排项目计划”。现在他已经在排计划了，按他的说法能推断出什么？
+support	03	editor	润色这份给新志愿者看的欢迎词，改掉拗口的长句。结尾借用邀请邮件里的称呼，让前后语气一致。
+sibling	03	editor+email-drafter	润色新志愿者的欢迎词，读起来要顺口些。给去年的志愿者另写一封邮件，邀请他们回来带新人。
+reverse	03	email-drafter+editor	想请老志愿者回来带一届新人，帮我起草邀请邮件，顺便把附件里的新志愿者欢迎词润色得自然一点。
+mention	03	-	“给志愿者的邮件”和“给志愿者的欢迎词”这两行开头连续相同的字有哪些？
+support	04	data-analyst	写条 SQL 算每条公交线的月均客流，拿报表里的三条线交叉检查一下，遇到同一趟车上报两次的情况只算一趟。
+sibling	04	data-analyst+visualization-expert	用 SQL 统计各条公交线的月均客流。手上这张按小时汇总的换乘表，选什么图表比较容易看出周末和工作日的差别？
+reverse	04	visualization-expert+data-analyst	我想把现成的每小时换乘量画成图，对比周末和工作日，帮我挑个图表类型。再写一条按线路求月均客流的 SQL。
+mention	04	-	公交站的两块展板分别叫“SQL 统计客流”和“客流图表”。只按汉字数算，哪块标题更长？
+support	05	fact-checker	请核查“乒乓球在 1988 年首次成为奥运正式项目”这个说法，回到奥运会的原始资料核对年份，给结论附上出处。
+sibling	05	fact-checker+editor	核查一下乒乓球是不是在 1988 年首次成为奥运正式项目，再校对馆长的开幕致辞，理顺里面几句主语不清的话。
+reverse	05	editor+fact-checker	请帮馆长润色开幕致辞，把指代含混的句子改清楚。展板上说乒乓球到 1988 年才成为奥运正式项目，这条也请做事实核查。
+mention	05	-	“核查乒乓球是否在 1988 年成为奥运正式项目”里的年份，四个数字相加等于几？
+support	06	academic-researcher	根据附件里的五篇论文写一篇有关城市树荫降温的文献综述。每个结论都回到原文核实，特别留意测的是地表温度还是气温。
+sibling	06	academic-researcher+fact-checker	用附件的五篇论文写城市树荫降温的文献综述。顺带帮我查证海报上“全世界第一座国家公园在加拿大”这句话是否属实。
+reverse	06	fact-checker+academic-researcher	海报声称世界上第一座国家公园在加拿大，请做一次事实核查。那五篇有关城市树荫降温的学术论文也请综合成文献综述。
+mention	06	-	文献综述分三节，第一节引用两篇论文，第二节又引用了这两篇，第三节新引一篇。总共用了几篇不同的论文？
+support	07	decision-helper	周末搬谱架的两款折叠车我拿不定主意，按自重、载重和收纳宽度帮我权衡选一款。翻一下店家的回信，核对用来比较的宽度是不是折叠后的。
+sibling	07	decision-helper+email-drafter	按自重、载重、收纳宽度帮我从两款折叠车里选一款，再给店家写封邮件问周末营业到几点。
+reverse	07	email-drafter+decision-helper	帮我拟封邮件向车店打听周末的打烊时间。两款折叠车该买哪款也想请你拿个主意，考虑重量、承重和折好后的宽度。
+mention	07	-	车店的邮件说两款折叠车都能放进 60 厘米宽的柜子。只凭这句话，能判断哪一款更窄吗？
+support	08	project-planner	安排社区花园改造的项目计划，标出工期和前后依赖。复查排期时对照场地日历，别让铺路和送土撞在同一天。
+sibling	08	project-planner+decision-helper	把社区花园改造拆成有工期和依赖的项目计划。工具房有两种现成的架子，帮我比较占地和取用便利性，挑一款。
+reverse	08	decision-helper+project-planner	工具房这两种架子买哪种好？请权衡占地和拿工具是否方便。社区花园改造也得做一份项目计划，排好工期和任务依赖。
+mention	08	-	花园改造的项目计划里写着“送土后两天铺路”。如果周四送土，按自然日算周几铺路？
+support	09	sprint-planner	用看板里这些用户故事规划下一轮两周的 Sprint。再按大家请假的天数复核团队容量，点数超了就把低优先级的故事挪到下轮。
+sibling	09	sprint-planner+code-reviewer	根据用户故事和团队容量排一下接下来两周的 Sprint，也请审查上周那份导出功能的 PR，指出可能的回归和漏测场景。
+reverse	09	code-reviewer+sprint-planner	先给上周的导出 PR 做代码审查，找找回归风险和测试遗漏。再按团队能接的故事点规划下个两周 Sprint。
+mention	09	-	白板上从左到右是“Sprint 计划”“导出 PR 审查”“已完成”。把最左边那张移到最右边，中间是哪张？
+support	10	technical-writer	给开发者写一份离线地图 SDK 的接入指南，把第一次加载地图的示例跑通，再将这段示例缩到投影片上一屏能放下。
+sibling	10	technical-writer+slidev	为离线地图 SDK 写一份开发者接入指南，带首次加载示例。培训那边还要一套用 Slidev 做的地图投影原理课件。
+reverse	10	slidev+technical-writer	请用 Slidev 把地图投影的原理做成培训幻灯片，再给离线地图 SDK 写一篇含首次加载示例的开发者接入指南。
+mention	10	-	目录里有“SDK 接入指南”和“Slidev 培训课件”，把每个标题开头的英文部分抄出来，保持大小写。
+support	11	python-expert	写个有类型标注的 Python 函数，把混写的展柜编号规范成统一格式。用导出的十条 SQL 查询结果试一下，已经规范的编号再跑一次也不能变。
+sibling	11	python-expert+data-analyst	帮我写个规范展柜编号的 Python 函数，补齐类型标注。库房还要一条 SQL，按展厅统计每月调换展品的次数。
+reverse	11	data-analyst+python-expert	请用 SQL 按展厅汇总每个月换展的次数，另外用 Python 实现展柜编号的格式归一化函数，参数和返回值都标上类型。
+mention	11	-	“写 Python 函数”和“跑 SQL 查询”是两张工单的标题。按里面英文单词的首字母升序排，哪张在前？
+support	12	rust-port	把旧的 Go 页码范围解析器移植成 Rust，审一遍移植后的错误分支，拿空输入和倒序区间对比两个版本的输出，有偏差就修正。
+sibling	12	rust-port+rust-review	把 Go 写的页码范围解析器移植到 Rust。另请审查现有的 Rust 排版模块，按严重程度列出错误处理和所有权方面的问题。
+reverse	12	rust-review+rust-port	给仓库里现成的 Rust 排版模块做一次代码审查，重点看所有权和错误处理。页码范围解析器还在用 Go，也请把它移植到 Rust。
+mention	12	-	有人把“从 Go 移植到 Rust”抄成了“从 Rust 移植到 Go”，变动的是起点、终点，还是两者都变了？
+support	13	vue-router-best-practices	在 Vue Router 里加个离开编辑页前的导航守卫，取现有 Pinia store 里的未保存标记来判断要不要询问。点取消时应当留在原页。
+sibling	13	vue-router-best-practices+pinia	给 Vue Router 的编辑页加离开前确认的导航守卫。再用 Pinia 写一个管理最近打开文档的 store，提供按时间排序的 getter。
+reverse	13	pinia+vue-router-best-practices	用 Pinia 做一个最近文档的 store，getter 按打开时间排序。编辑页则用 Vue Router 配置离开确认的路由守卫。
+mention	13	-	“Vue Router 的导航守卫读取 Pinia 的状态”这句话里，读取动作的主语是什么？
+support	14	vitepress	把实验手册做成 VitePress 文档站，按章节生成侧边栏。构建完开一下本地预览，逐个点过侧栏链接，找不到页面的就更正路径。
+sibling	14	vitepress+vite	把实验手册整理成带章节侧栏的 VitePress 文档站。同一仓库里的仪器面板还缺 Vite 的开发代理配置，把读数请求转到本地模拟服务。
+reverse	14	vite+vitepress	请给仪器面板配置 Vite 开发服务器代理，让读数请求走本地模拟服务。实验手册这边用 VitePress 搭个按章节导航的文档站。
+mention	14	-	把“VitePress 实验手册”和“Vite 仪器面板”里共有的英文前缀写出来，只要前缀。
+support	15	vite	给 Vite 构建配置加上图片目录别名，拿现有的 Vitest 样例中那条导入路径试一下，确认生产构建也能找到同一张图。
+sibling	15	vite+vitest	在 Vite 里配好图片目录的导入别名，接着用 Vitest 给原来的缩略图尺寸计算函数写单元测试，覆盖超宽图片。
+reverse	15	vitest+vite	用 Vitest 测一下老的缩略图尺寸计算函数，补一组超宽图片的单测。再改 Vite 配置，让图片目录可以用别名导入。
+mention	15	-	同事把“Vite 构建”和“Vitest 单测”印在两枚贴纸上。第二枚的英文比第一枚多几个字母？
+support	16	swiftui-pro	用 SwiftUI 实现一个支持多选的相册列表，照用户指南里那组操作来回切换两次相册，检查选中项有没有串到别的相册。
+sibling	16	swiftui-pro+technical-writer	用 SwiftUI 给相册列表做多选。另写一份相片批量导出功能的用户指南，讲清楚怎么保留拍摄日期。
+reverse	16	technical-writer+swiftui-pro	写份批量导出相片的使用教程，告诉用户怎样保留拍摄日期。手机端还请用 SwiftUI 实现能多选的相册列表。
+mention	16	-	SwiftUI 相册的用户指南把“多选”放在“导出”之前，把“导出”放在“分享”之前。这三节里哪一节居中？
+support	17	pixijs-events	给 PixiJS 画布上的座位绑定 pointertap 事件，沿用已有的无障碍标签当座位名。点到椅背图标时也只能触发一次选座。
+sibling	17	pixijs-events+pixijs-accessibility	给 PixiJS 座位图加上点选用的 pointertap 事件。还要让 PixiJS 的场次切换栏支持键盘导航，并为读屏软件补齐无障碍标签。
+reverse	17	pixijs-accessibility+pixijs-events	先为 PixiJS 的场次切换栏配置读屏标签和键盘无障碍导航，再给 PixiJS 座位图绑定 pointertap 事件来选座。
+mention	17	-	工单标题是“给 PixiJS 座位图绑定 pointertap 事件”，里面哪个英文词全部由小写字母组成？
+support	18	pixijs-assets	用 PixiJS Assets 把集市的摊位图集做成资源包并预加载。加载进度沿用现成的 Graphics 进度条来显示，回到集市时检查资源是否命中缓存。
+sibling	18	pixijs-assets+pixijs-scene-graphics	用 PixiJS Assets 预加载集市的摊位图集，再用 PixiJS Graphics 在地图上画一条带圆角的摊位边框。
+reverse	18	pixijs-scene-graphics+pixijs-assets	地图上的摊位要用 PixiJS Graphics 画圆角边框，摊位图集也请交给 PixiJS Assets 做资源预加载。
+mention	18	-	标签“PixiJS Assets”和“PixiJS Graphics”各印了三张。给两只箱子各贴一套之后还剩几张？
+support	19	pixijs-ticker	把 PixiJS 的沙漏计时改成用 Ticker 的 deltaMS 累加。开着场景里原有的模糊滤镜跑一分钟，确认帧率掉下来时沙漏也不会走慢。
+sibling	19	pixijs-ticker+pixijs-filters	用 PixiJS Ticker 的 deltaMS 驱动沙漏计时，暂停菜单后面的背景请用 PixiJS BlurFilter 加一层模糊效果。
+reverse	19	pixijs-filters+pixijs-ticker	请给 PixiJS 暂停菜单的背景应用 BlurFilter 模糊滤镜。沙漏则改用 PixiJS 的 Ticker，按 deltaMS 更新剩余时间。
+mention	19	-	笔记里“打开暂停菜单”在“停下 PixiJS Ticker”前面。把两个动作倒过来写，保留原话。
+support	20	code-reviewer	帮我审查这份批量打印的 PR，重点看失败重试会不会打出两份。用附件里那段错误堆栈核对你的判断，评审意见标出具体行号。
+sibling	20	code-reviewer+debugger	审查批量打印的 PR，留意重试造成的重复打印。还有一份旧版扫描程序启动时的崩溃堆栈，帮我排查闪退的根因。
+reverse	20	debugger+code-reviewer	根据堆栈追查旧扫描程序为什么一启动就崩溃。批量打印的 PR 也帮忙做个代码审查，看看重试有没有重复出单风险。
+mention	20	-	卡片甲写“审查打印 PR”，卡片乙写“排查扫描程序崩溃”。假如乙必须在甲之前完成，哪张能先拿走？
+support	21	fact-checker	Our minutes say the first London Underground line opened in 1863. Fact-check that claim against the transport museum's records and quote the date that settles it.
+sibling	21	fact-checker+meeting-notes	Fact-check the exhibit's claim that London's first underground railway opened in 1863. Could you also turn the gallery committee recording into meeting minutes with named action owners?
+reverse	21	meeting-notes+fact-checker	I need minutes of the gallery committee meeting from the recording, including who took each action. One label needs a fact-check too. Did the first London Underground line really open in 1863?
+mention	21	-	The minutes say “Fact-check the date before printing the label.” Does that wording tell us the label has already been printed?
+support	22	email-drafter	Write a reply to the print shop asking for a matte sample. Use the paper name from the printer's user guide, then proofread the email and keep the subject under six words.
+sibling	22	email-drafter+technical-writer	Write an email to the print shop asking for a sample on matte paper. Our volunteers could also use a short user guide to loading the large-format printer's manual feed tray.
+reverse	22	technical-writer+email-drafter	Please write a quick user guide for volunteers on loading the manual feed tray on our large-format printer. I also need a draft email asking the print shop for a matte paper sample.
+mention	22	-	In the reminder “Draft an email to the printer asking for a matte sample,” who is supposed to receive the email?
+support	23	meeting-notes	Turn the recording of our choir retreat meeting into minutes. Put the two catering options side by side so readers can see what the group weighed, and record only the decision they actually reached.
+sibling	23	meeting-notes+decision-helper	Take minutes from the choir retreat meeting recording. We're still torn between the two catering quotes in the attachment. Weigh cost and dietary flexibility and recommend one.
+reverse	23	decision-helper+meeting-notes	Which of these two caterers should we pick for the retreat given price and dietary flexibility? Help me decide, then write up minutes from the choir's planning call.
+mention	23	-	The meeting minutes list Jo as the person who proposed the buffet and Kai as the person who seconded it. Can you tell from that alone whether the proposal passed?
+support	24	deep-research	Research how three port cities reused old warehouses as public libraries. Synthesize municipal reports and local reporting with citations, checking each opening date against the city records before you include it.
+sibling	24	deep-research+technical-writer	Research warehouse conversions into public libraries in three port cities and synthesize local news and city records with citations. For the digital archive, write a developer guide to paging through the buildings API.
+reverse	24	technical-writer+deep-research	Write a developer tutorial on pagination in our archive's buildings API. I also need an in-depth, cited comparison of warehouse conversions into libraries across three port cities, drawing on city files and local news.
+mention	24	-	My note reads “Research three port cities and cite two local reports per city.” Assuming no report covers two cities, how many reports does that call for?
+support	25	visualization-expert	Which chart would make the gaps between each runner's lap times easiest to spot? Use the attached splits to illustrate your choice and size the labels for the narrow column in our weekly email.
+sibling	25	visualization-expert+email-drafter	Recommend a chart for showing differences in lap times across runners. The track manager also needs an email from us asking whether lane four will be open on Tuesday. Please draft it.
+reverse	25	email-drafter+visualization-expert	Draft an email to the track manager about lane four's availability on Tuesday. For the attached lap splits, what type of chart would best show the gaps between runners?
+mention	25	-	The chart in the coach's email shows one bar per runner. Two runners have the same time. If there are eight runners, how many bars are there?
+support	26	project-planner	Plan the digitization of the town's postcard collection as a six-month project. Break it into milestones and dependencies, then reconcile those dates with the scanning team's existing sprint calendar.
+sibling	26	project-planner+sprint-planner	Draw up a six-month project plan for digitizing the postcard collection with milestones and dependencies. The scanner team needs its next sprint planned from the current backlog with a budget of 22 story points.
+reverse	26	sprint-planner+project-planner	Plan the scanner team's next sprint from its backlog, keeping the total within 22 story points. At the collection level, map out the six-month digitization project with milestones and task dependencies.
+mention	26	-	The postcard project plan says each sprint lasts two weeks. With no breaks, how many complete sprints fit into ten weeks?
+support	27	slidev	Make a Slidev deck for our workshop on daylight and shadows. Check the times on each example slide against the supplied observation log and correct any transposed digits in the deck.
+sibling	27	slidev+fact-checker	Build a Slidev presentation for the daylight and shadows workshop. Our flyer says every place on Earth gets exactly twelve hours of daylight on the equinox. Please fact-check that statement.
+reverse	27	fact-checker+slidev	Verify the flyer's claim that every place on Earth has exactly twelve hours of daylight on the equinox, with sources. The daylight and shadows workshop needs a Slidev deck as well.
+mention	27	-	The workshop starts with two introductory Slidev slides, then four examples with two slides each. What is the number of the last slide?
+support	28	technical-writer	Write an API reference for the library's hold endpoint. Review the request examples against the merged patch, make sure the field names match and fix any errors in the reference.
+sibling	28	technical-writer+code-reviewer	Write an API reference for placing a library hold. There's also a pending PR for renewing a loan. Review the patch for regressions in due-date handling.
+reverse	28	code-reviewer+technical-writer	Please do a code review of the loan renewal PR, focusing on possible due-date regressions, and document the library's hold endpoint in an API reference for developers.
+mention	28	-	The index lists “API reference” on page 17 and “PR review” on page 23. How many pages are strictly between those two pages?
+support	29	editor	Edit the attached essay on urban birds for clarity and fix shifts in tense. Keep the author's voice, and compare the quotations with the supplied papers so the edits don't change what was said.
+sibling	29	editor+academic-researcher	Edit the urban birds essay for clarity and consistency of tense. I also need a literature review comparing the sampling methods in the six attached papers on dawn bird counts.
+reverse	29	academic-researcher+editor	Prepare a literature review of the sampling methods used in these six papers on dawn bird counts. While you're at it, polish the separate essay on urban birds and straighten out its tense changes.
+mention	29	-	In the sentence “After the editor returned my essay, I filed the literature review,” which document did I file?
+support	30	decision-helper	Help me pick one of these two pottery classes by weighing travel time, class size and access to a kiln. Cross-check the class sizes against the attached brochures before you score the options.
+sibling	30	decision-helper+fact-checker	Help me choose between these two pottery classes based on travel time, group size and kiln access. Also fact-check the studio's claim that porcelain was first made in Europe.
+reverse	30	fact-checker+decision-helper	The studio website says porcelain originated in Europe. Can you verify that claim with sources? Then weigh the commute, class size and kiln access in the two course offers and recommend a class.
+mention	30	-	My friend says “Compare the classes and help me choose one.” Does that sentence tell us how many pottery classes are on offer?
+support	31	python-expert	Implement a typed Python iterator that yields the dates of the first Sunday of each month. Try it with the dates from our Vitest fixture and correct any rollover mistakes around New Year.
+sibling	31	python-expert+vitest	Write a Python iterator with type hints for the first Sunday of every month. For the website, add Vitest unit tests for the existing JavaScript function that formats a calendar week.
+reverse	31	vitest+python-expert	Cover the site's current JavaScript week formatter with Vitest unit tests. I need a typed Python iterator for first Sundays of the month too.
+mention	31	-	The timetable has a Python class on the first Sunday and a Vitest class exactly a week later. If the first class is on the 5th, what date is the second?
+support	32	vitest	Add Vitest unit tests for our TypeScript text wrapper. Use the expected output saved from the Rust port as your fixture, and check the tests fail when a trailing space is lost.
+sibling	32	vitest+rust-port	Add Vitest unit tests for the TypeScript text wrapper and port the old C line-number formatter to Rust, preserving its padding rules.
+reverse	32	rust-port+vitest	Move the C line-number formatter over to Rust without changing the padding. The TypeScript text wrapper still needs a set of Vitest unit tests.
+mention	32	-	The ticket says “Port the formatter to Rust after writing the Vitest tests.” Which activity does the word “after” put first?
+support	33	tsdown	Bundle the units library for ESM and CommonJS with tsdown, including type declarations. Try both outputs in the tiny consumer example from our VitePress docs to confirm the exports work.
+sibling	33	tsdown+vitepress	Use tsdown to package the units library as ESM and CommonJS with declarations. Turn the existing conversion manual into a VitePress site with a sidebar for each measurement family.
+reverse	33	vitepress+tsdown	Build a VitePress documentation site from the conversion manual, with sidebars grouped by measurement family. Package the units library with tsdown for both ESM and CommonJS and include its types.
+mention	33	-	For a file label, join the words “tsdown”, “units” and “VitePress” in that order with one underscore between words. Keep the original capitalization.
+support	34	pnpm	Move the shared date dependency into the pnpm workspace catalog. Reinstall from the lockfile and run the existing Turborepo build to verify that both packages resolve the catalog version.
+sibling	34	pnpm+turborepo	Set up a pnpm workspace catalog for the shared date dependency. In turbo.json, configure the Turborepo task graph so each package builds only after its upstream packages have built.
+reverse	34	turborepo+pnpm	Wire up build dependencies in the Turborepo pipeline using dependsOn in turbo.json. I'd also like the date library's version managed in a shared pnpm workspace catalog.
+mention	34	-	The note says “Use pnpm in both workspaces and Turborepo in just the larger one.” How many workspaces are meant to use both?
+support	35	nuxt	Implement a Nuxt server route that returns the trail of the day. Exercise the route from our existing useFetch page and fix the response if that page needs a second fetch on hydration.
+sibling	35	nuxt+unocss	Implement the trail-of-the-day server route in Nuxt. For the existing difficulty badges, define UnoCSS shortcuts for the three color and spacing combinations in the mockup.
+reverse	35	unocss+nuxt	Please add three UnoCSS shortcuts for the difficulty badges' colors and spacing. We also need a Nuxt server endpoint that returns today's featured trail.
+mention	35	-	Our printed schedule has “Nuxt server routes” at noon and “UnoCSS shortcuts” ninety minutes later. What time does the second session start?
+support	36	pixijs-scene-gif	Make the PixiJS GifSprite for the weather vane play twice and stop. Use the frame counter in the existing BitmapText label to check that the second pass ends on the right frame.
+sibling	36	pixijs-scene-gif+pixijs-scene-text	Have the PixiJS weather vane GifSprite run through exactly two loops. Render the wind speed with PixiJS BitmapText using the supplied bitmap font and a right-aligned label.
+reverse	36	pixijs-scene-text+pixijs-scene-gif	Use PixiJS BitmapText for the right-aligned wind speed readout with our bitmap font, then set the weather vane's PixiJS GifSprite to stop after two passes.
+mention	36	-	The PixiJS GifSprite plays a six-frame sequence twice. Counting repeated frames, how many frames will someone see?
+support	37	pixijs-application	Initialize a PixiJS v8 Application that resizes with the exhibition panel. Run the existing pointer demo after resizing and check that the canvas still fills the panel at double pixel density.
+sibling	37	pixijs-application+pixijs-events	Configure the PixiJS v8 Application to resize with the exhibition panel. In our existing map scene, handle PixiJS pointer events so visitors can drag the map pins.
+reverse	37	pixijs-events+pixijs-application	Make the pins on our current PixiJS map draggable using pointerdown and pointermove. Set up the kiosk's PixiJS v8 Application to size its canvas to the exhibition panel as well.
+mention	37	-	A workshop has three tables for PixiJS pointer events and two for canvas setup. Each table seats four. How many seats are there in all?
+support	38	pixijs-blend-modes	Apply a multiply blend mode to the ink layer in PixiJS. Compare a few overlapping swatches with the supplied color chart and adjust the compositing until the paper grain shows through.
+sibling	38	pixijs-blend-modes+pixijs-color	Set the ink layer's blend mode to multiply in PixiJS. For the palette inspector, use the PixiJS Color class to turn CSS color names into hex strings and RGBA arrays.
+reverse	38	pixijs-color+pixijs-blend-modes	Convert CSS color names to hex strings and RGBA arrays in the palette inspector using PixiJS Color. The ink layer in the print preview should also use the PixiJS multiply blend mode.
+mention	38	-	Count the words beginning with the letter C in “Convert CSS colors with PixiJS Color”, ignoring case.
+support	39	rust-review	Review the existing Rust catalog reader for error handling and API design. Trace each finding back to a line of code, and use the SwiftUI client's call sites to check which errors callers can actually distinguish.
+sibling	39	rust-review+swiftui-pro	Review the Rust catalog reader's public API and error handling, with concrete fixes for each finding. Build a collapsible list of recently viewed items in SwiftUI for the phone app.
+reverse	39	swiftui-pro+rust-review	Implement a SwiftUI list that expands and collapses the phone app's recently viewed items. I'd also like a review of the Rust catalog reader with suggested fixes for API and error handling issues.
+mention	39	-	A note says “The Rust review was finished before the SwiftUI list was started.” Could the two tasks have overlapped, assuming each was done once?
+support	40	debugger	Diagnose the crash in our photo importer from this stack trace. Reproduce it with the small folder in the bug report, fix the root cause and run the same import again to confirm the fix.
+sibling	40	debugger+vite	Find and fix the photo importer crash using the attached stack trace. The gallery frontend also needs its Vite config changed so development requests for thumbnails go to the local preview service.
+reverse	40	vite+debugger	Configure a Vite dev server proxy for the gallery's thumbnail requests to the local preview service. Can you also debug the photo importer's crash from the attached stack trace and fix the cause?
+mention	40	-	The notes say “The importer crashed twice before lunch and once during the Vite demo after lunch.” How many crashes does that describe?

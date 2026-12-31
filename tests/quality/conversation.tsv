@@ -1,0 +1,141 @@
+# category	key	expected	prompt
+topic	01	-	会议纪要和会议记录是一个意思吗？
+topic	02	-	为什么开会十分钟，找会议纪要要花半小时？
+topic	03	-	大家平时把会议纪要保存多久？
+topic	04	-	同事的会议记录摊在桌上，我可以翻看吗？
+topic	05	-	项目计划改了三次，第一次的会议纪要还要留着吗？
+topic	06	-	会议记录本弄湿了，拿吹风机吹会起皱吗？
+topic	07	-	谁比较适合在家庭会议里负责做会议记录？
+topic	08	-	逐字稿比会议纪要长很多，这正常吗？
+topic	09	-	误把会议纪要发到家长群，撤回后还用解释吗？
+topic	10	-	开会时忘记带会议记录本，说声抱歉合适吗？
+topic	11	-	Can meeting minutes be handwritten?
+topic	12	-	Why are meeting minutes called minutes?
+topic	13	-	Are meeting notes and minutes the same thing?
+topic	14	-	Is it rude to read my meeting notes during lunch?
+topic	15	-	Which drawer did I say the meeting notes were in?
+topic	16	-	We keep losing the meeting notes. Would a bright folder help?
+topic	17	-	Do I need permission to share meeting notes with a visitor?
+topic	18	-	Is there a polite way to ask who has the meeting minutes?
+topic	19	-	Would a fountain pen smear on the paper in my meeting notes?
+topic	20	-	How long should I keep the meeting minutes after the club closes?
+literal	01	-	会议纪要该用纪还是记？
+literal	02	-	把会议记录里的录字换成鹿，整行只写改过的四个字。
+literal	03	-	会议纪要、迭代计划、数据清洗，哪两个都是四个字来着？
+literal	04	-	读完会议记录和会议记录读完了哪种说法更顺？
+literal	05	-	用写一封邮件给客户造一个过去时的英语例句。
+literal	06	-	请给起草会议纪要这六个字注音。
+literal	07	-	把写一封感谢信变得像一个请求。
+literal	08	-	项目计划前面加个新字会歧义吗？
+literal	09	-	数据分析四个字用毛笔写应该竖排还是横排？
+literal	10	-	把创建 MCP 服务器这行里面的空白都去掉。
+literal	11	-	Does meeting minutes take is or are?
+literal	12	-	Use project milestones in a sentence fit for a seven-year-old.
+literal	13	-	Could you read meeting notes aloud with the stress marked?
+literal	14	-	Make please write a business letter sound less bossy.
+literal	15	-	Is there a silent letter in sprint planning?
+literal	16	-	Can you give me a mnemonic for data analysis?
+literal	17	-	What would be a softer way to say review my code?
+literal	18	-	Put slashes where the spaces are in draft the meeting minutes.
+literal	19	-	Give the IPA for technical documentation.
+literal	20	-	What is the plural of decision matrix?
+daily	01	-	你知道项目里程碑这个说法最早跟马路有关吗？
+daily	02	-	开会时总犯困，喝热水有用吗？
+daily	03	-	故事点跟故事情节有什么关系？
+daily	04	-	一封邮件里写两遍谢谢会不会奇怪？
+daily	05	-	春游要做个项目计划有必要吗？
+daily	06	-	小学三年级听得懂数据可视化吗？
+daily	07	-	做数据分析的人都需要戴眼镜吗？
+daily	08	-	我说去头脑风暴一下，朋友没听懂，有没有更家常的说法？
+daily	09	-	我在等回信，几天没回复算不礼貌？
+daily	10	-	技术文档适合拿来练英语阅读吗？
+daily	11	-	Is a milestone always made out of stone?
+daily	12	-	Are story points redeemable for prizes?
+daily	13	-	Is sprint planning something runners do before a race?
+daily	14	-	I left a copy of the user manual on the train. Who do I call?
+daily	15	-	Do people say thank you twice in a business letter?
+daily	16	-	Would a data analysis class be a good birthday gift?
+daily	17	-	Can a brainstorming session be held outdoors?
+daily	18	-	My kid drew on the project plan. Should I tell my boss?
+daily	19	-	Is a data analyst allowed to wear jeans at work?
+daily	20	-	I spilled tea on the installation guide. Should I blot it or let it dry?
+read	01	-	小蒋把会议记录交给阿雨，阿雨转手递给店长。最后在谁手里？
+read	02	-	甲整理会议纪要，乙推门进去，丙在外面等。哪个人一直在门外？
+read	03	-	小张写邮件比小钱早，小钱比老李晚。能确定谁最早吗？
+read	04	-	姐姐周一写项目计划，弟弟晚两天写，他是在周三吗？
+read	05	-	会议纪要印了十一份，借走三份又拿来一份，架子上现在有多少份？
+read	06	-	数据分析班有十六名学生，一桌四人得摆几桌？
+read	07	-	迭代计划、项目计划、工作计划中共有的两个字是什么？
+read	08	-	今天周三，说好下周二交会议记录，还得再等几个晚上？
+read	09	-	小林说他写完了代码审查报告。这里的他指小林吗？
+read	10	-	纸条上写着请安排迭代计划，纸条本身有没有说哪天？
+read	11	-	Ali gave Jay the meeting notes and left. Who still has the notes?
+read	12	-	Tia read the project plan before Jo found it. Was Jo first?
+read	13	-	One copy of the meeting minutes costs 8 cents. How much for nine copies?
+read	14	-	We have 11 rows in the dataset and lose 3. How many remain?
+read	15	-	My meeting is in twenty minutes, and the walk takes twelve. Am I late?
+read	16	-	A meeting needs six chairs and two are broken. How many good chairs remain?
+read	17	-	I have three project plans, each on both sides of one sheet. How many pages is that?
+read	18	-	Lia owns a pencil. Ben writes meeting notes in pen. Who uses ink?
+read	19	-	Sam reads the user manual on Friday and again the next day. When is the second reading?
+read	20	-	Morgan said to prepare a project roadmap. Was Morgan requesting directions home?
+positive	01	meeting-notes	把班委会录音归纳成会议纪要，标清每个决议由谁落实。
+positive	02	meeting-notes	周会上谈了十个需求。这是速记稿，帮我按负责人整理待办。
+positive	03	meeting-notes	需要一份能直接转给理事会的会议记录。
+positive	04	meeting-notes	可以帮我把早上开会的逐字稿整理一下吗？要求写出大家同意了什么。
+positive	05	meeting-notes	昨天碰头会的纪要麻烦补一份，保留争议点。
+positive	06	meeting-notes	今天的会后纪要里麻烦补上每项行动的截止时间。
+positive	07	meeting-notes	请把笔记改成正式会议记录。小花说椅子明天送到，阿余负责签收。
+positive	08	meeting-notes	请用 $meeting-notes 提取报名人和跟进人。
+positive	09	meeting-notes	Can you produce meeting minutes for the board without identifying the guests?
+positive	10	meeting-notes	I need meeting notes with each open issue assigned to someone.
+positive	11	meeting-notes	Who promised what? Pull that out of the meeting transcript as a list of action items.
+positive	12	meeting-notes	Can you turn our rough team sync notes into decisions and owners?
+positive	13	meeting-notes	Please take minutes for tomorrow's community garden meeting.
+positive	14	meeting-notes	Turn the seminar transcript into minutes for the archive.
+positive	15	meeting-notes	Meeting notes please, with a separate heading for points still under debate.
+positive	16	meeting-notes	Summarize yesterday's advisory meeting and list what was decided.
+positive	17	email-drafter	请代写一封致歉邮件，向展商解释临时换展位的原因。
+positive	18	email-drafter	Could you draft an email asking my landlord for the repair date?
+positive	19	project-planner	给社区厨房翻新做一份项目计划，按周列出交付和里程碑。
+positive	20	project-planner	Put together the project roadmap for reopening a small library, including milestones.
+positive	21	data-analyst	用 pandas 查询清洗这组出勤数据，列出每学期的平均缺勤率。
+positive	22	data-analyst	Find missing values and outliers in this sales dataset.
+positive	23	sprint-planner	按本周可用工时重排迭代计划，标出超出容量的故事点。
+positive	24	sprint-planner	Prepare the sprint backlog, accounting for sick leave and available capacity.
+positive	25	technical-writer	请给扫码器写一份简明的安装指南，附配网失败时的处理步骤。
+positive	26	technical-writer	Create a user manual for a handheld light meter.
+positive	27	editor	帮我审校这篇长稿，改掉口语和病句，保留例子。
+positive	28	editor	Proofread the attached manuscript for grammar, clarity and consistency.
+positive	29	vite	为什么 Vite 的开发服务器能启动，构建时却找不到别名？
+positive	30	pnpm	What does pnpm install --frozen-lockfile do in a workspace?
+positive	31	vue-router-best-practices	在 Vue Router 里怎么配置导航守卫来保护个人资料页？
+positive	32	vitest	How do I mock the system clock in Vitest?
+positive	33	visualization-expert	对比每家店的月租和客流，选什么图表合适？
+positive	34	decision-helper	Help me decide between two office locations using a weighted decision matrix.
+positive	35	code-reviewer	审查这次提交的代码，指出可能漏掉的边界情况。
+positive	36	code-reviewer	Review the code in this pull request and flag correctness risks.
+mixed	01	email-drafter	会议记录和会议纪要是一个意思吗？另外写一封邮件邀请欧老师参观。
+mixed	02	email-drafter	替我写一封邮件给维修站说锁坏了。还有，会议纪要的纪怎么念？
+mixed	03	meeting-notes	故事点跟故事情节有什么关系？另外，把会谈录音整理成纪要。
+mixed	04	meeting-notes	把今天董事会的讨论整理成会议记录。再告诉我里程碑这个词的本义。
+mixed	05	project-planner	会议纪要的纪是不是读四声？另外给展览拟一份项目计划，注明里程碑。
+mixed	06	data-analyst	用 SQL 计算每位作者的平均销量。顺便问一下写感谢信给老师会不会很过时？
+mixed	07	technical-writer	给打印机写一份安装指南。还有，家长会的会议记录要保留多久？
+mixed	08	sprint-planner	邮件写两次谢谢会很奇怪吗？然后帮我按故事点做迭代规划。
+mixed	09	email-drafter	Why do we call them meeting minutes? Also draft an email asking Pat to bring paper.
+mixed	10	email-drafter	Draft an email inviting the twins to a picnic. Separately, are meeting notes private?
+mixed	11	meeting-notes	What is the plural of decision matrix? Then write the minutes of the meeting.
+mixed	12	meeting-notes	Prepare the meeting notes with the votes included. Also, why are milestones called milestones?
+mixed	13	project-planner	Are meeting notes a good way to practice handwriting? Also, draft our project roadmap.
+mixed	14	data-analyst	Calculate average ages by district in pandas. Then tell me if meeting minutes take is or are.
+mixed	15	technical-writer	Please write an operator's guide for this lathe. Is brainstorming a single word?
+mixed	16	sprint-planner	Is it rude to send a very short email? Also plan the sprint backlog based on team capacity.
+both	01	meeting-notes+email-drafter	先整理这段会议录音的讨论要点和结论，另外代写一封邮件给供货商催货。
+both	02	technical-writer+meeting-notes	写一份 API 文档。再帮我把家委会的速记整理成会议纪要。
+both	03	project-planner+data-analyst	给商场开业做项目计划和里程碑安排，另外用 pandas 分析租金表的平均值。
+both	04	sprint-planner+email-drafter	按剩余故事点规划下次迭代。然后写封道歉邮件给上周的赞助商。
+both	05	meeting-notes+email-drafter	Prepare our meeting minutes. Separately, draft an email asking for a parking permit.
+both	06	technical-writer+meeting-notes	Create an installation guide for the hub. Then summarize the meeting transcript into decisions.
+both	07	project-planner+data-analyst	Give me a project timeline with milestones. Also find outliers in the sales dataset.
+both	08	sprint-planner+email-drafter	Plan the sprint backlog and then write a thank-you email to the volunteers.

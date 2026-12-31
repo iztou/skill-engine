@@ -1,0 +1,659 @@
+{
+  "schema": 1,
+  "examples": {
+    "academic-researcher": [
+      "比较多篇论文的研究方法和结论，写一篇文献综述。",
+      "Compare methods and limitations across published studies.",
+      "按学术规范整理文内引用和参考文献。",
+      "Draft a literature review with scholarly citations."
+    ],
+    "antfu": [
+      "按 Anthony Fu 的习惯配置前端工程规范。",
+      "Set up a JavaScript workspace using Anthony Fu’s conventions.",
+      "用 Antfu 的 ESLint 配置统一检查和格式化。",
+      "Adopt Anthony Fu’s tooling for publishing a TypeScript library."
+    ],
+    "brainstorming": [
+      "先理清新功能要解决的问题，再讨论几种设计思路。",
+      "Brainstorm feature ideas before settling on a design.",
+      "动手开发前，一起把需求和设计边界想清楚。",
+      "Explore alternative designs and clarify the requirements before coding."
+    ],
+    "code-reviewer": [
+      "审查这次代码提交，指出逻辑错误和回归风险。",
+      "Review the pull request for bugs and missing tests.",
+      "检查代码质量和遗漏的边界条件，提出修改建议。",
+      "Flag correctness and performance issues in the patch."
+    ],
+    "content-creator": [
+      "围绕读者的兴趣写一篇有吸引力的博客文章。",
+      "Turn the topic into an engaging social media thread.",
+      "给公众号想几个选题，写出标题和开头。",
+      "Write a blog post with a strong headline and opening."
+    ],
+    "content-writer": [
+      "为产品落地页提炼卖点，写一句能促成下单的文案。",
+      "Write persuasive landing page copy that drives signups.",
+      "为促销活动写一封突出优惠的营销邮件。",
+      "Craft a brand tagline and a sales pitch for the campaign."
+    ],
+    "create-skill": [
+      "给 Qwen Work 创建一个能重复执行的助手技能。",
+      "Create a reusable agent skill for Cline or SoloEnt.",
+      "把一套操作流程做成 Warp 可用的技能包。",
+      "Iterate on an assistant skill for a specific coding environment."
+    ],
+    "data-analyst": [
+      "用 SQL 按月汇总订单，计算用户复购率。",
+      "Use pandas to explore the dataset and identify outliers.",
+      "清洗表格数据，对比各组指标的统计差异。",
+      "Analyze cohort retention and test for statistical significance."
+    ],
+    "debugger": [
+      "看报错堆栈，找出程序崩溃的位置并修好。",
+      "Debug the exception and fix the failing code.",
+      "排查这个函数为什么返回了错误的值。",
+      "Trace the runtime error to the line that caused it."
+    ],
+    "decision-helper": [
+      "列出几个备选方案的利弊，帮我做选择。",
+      "Weigh the tradeoffs and recommend the best option.",
+      "按成本、时间和风险给各方案加权打分。",
+      "Build a decision matrix using my priorities."
+    ],
+    "deep-research": [
+      "查阅多方资料，写一份标明出处的专题调研报告。",
+      "Research the topic in depth and cite the sources.",
+      "综合不同机构的调查结果，梳理共识和争议。",
+      "Synthesize competing perspectives from several independent sources."
+    ],
+    "deploy-to-vercel": [
+      "把网站部署到 Vercel，给我一个能访问的预览链接。",
+      "Publish this web app on Vercel and share the live URL.",
+      "为当前分支创建一个云端预览部署。",
+      "Create a Vercel preview deployment for the latest changes."
+    ],
+    "digital-eguide": [
+      "把材料排成带封面和分章节导航的电子指南。",
+      "Create a digital guide with a fixed cover on the left.",
+      "制作支持左右双向文字排版的电子手册。",
+      "Lay out a bilingual ebook with right-to-left and left-to-right text."
+    ],
+    "editor": [
+      "校对这篇稿子，改掉错别字和病句。",
+      "Proofread this draft for spelling, grammar and punctuation.",
+      "保留原意，删掉赘述，让段落读起来更顺。",
+      "Tighten the prose while preserving the author’s voice."
+    ],
+    "ego-browser": [
+      "在浏览器里打开网站，填写表单并截图。",
+      "Use the browser to fill in the form and capture a screenshot.",
+      "在浏览器里走一遍网站操作流程，检查交互是否正常。",
+      "Navigate the site and extract the visible table entries."
+    ],
+    "email-drafter": [
+      "替我起草一封礼貌的商务跟进邮件。",
+      "Draft a professional reply to this client email.",
+      "写封邮件向同事说明改期原因并确认新时间。",
+      "Compose a concise email requesting a meeting."
+    ],
+    "fact-checker": [
+      "这条传言是真的吗？查一下原始出处。",
+      "Verify whether the claim is supported by primary evidence.",
+      "核实报道里的数字，看看有没有断章取义。",
+      "Fact-check the quote and assess the source’s credibility."
+    ],
+    "figma": [
+      "读取 Figma 设计稿的节点和样式变量，还原成组件。",
+      "Turn the selected Figma frame into production code.",
+      "从设计文件导出图标、切图和颜色变量。",
+      "Fetch layout details and assets through the Figma MCP server."
+    ],
+    "finishing-a-development-branch": [
+      "功能分支测试都过了，帮我安排合并和收尾。",
+      "Wrap up the completed feature branch and prepare it for merging.",
+      "开发结束后整理分支，决定提 PR 还是本地合并。",
+      "Choose how to integrate a tested branch and clean up afterward."
+    ],
+    "frontend-design": [
+      "设计并实现有品牌辨识度的响应式网页界面。",
+      "Build a polished frontend with distinctive typography and layout.",
+      "把视觉方案落到现有前端项目，完善样式和交互。",
+      "Implement the branded web interface using the project’s components."
+    ],
+    "fullstack-developer": [
+      "做一个前后端打通、能把数据存进数据库的 Web 应用。",
+      "Build a full-stack app with a React frontend and a Node backend.",
+      "实现增删改查接口，接上数据库和前端表单。",
+      "Connect the web client to a REST API backed by PostgreSQL."
+    ],
+    "gpui-kit": [
+      "用 GPUI Kit 在 Rust 桌面窗口里实现交互侧栏。",
+      "Build a GPUI Kit desktop app with stateful components.",
+      "在 GPUI 里处理输入框焦点、快捷键和窗口事件。",
+      "Wire GPUI actions, entity state and key bindings to a dialog."
+    ],
+    "gpui-kit-design-guides": [
+      "按 GPUI Kit 设计规范检查桌面界面的留白和视觉层级。",
+      "Review a GPUI desktop screen against the visual design guidelines.",
+      "确定 GPUI 表格的行高、密度和选中样式。",
+      "Choose appropriate spacing and interaction states for GPUI controls."
+    ],
+    "handoff": [
+      "把项目现状和后续操作写成接手人能直接用的交接文档。",
+      "Prepare a project handover with decisions and remaining work.",
+      "整理最终成品和资源，交给下游应用继续处理。",
+      "Package the finished deliverables for transfer to another app."
+    ],
+    "hatch-pet": [
+      "把桌面宠物的动画素材打包成 Codex 可用的宠物。",
+      "Package an animated companion pet for Codex.",
+      "把做好的小宠物集成到 Open Design 里。",
+      "Prepare a custom desktop pet and its animation assets for installation."
+    ],
+    "html-ppt-taste-editorial": [
+      "制作一套杂志排版风格的 HTML 幻灯片。",
+      "Build an editorial-style HTML slide deck with keyboard navigation.",
+      "做一份支持滚轮和触摸翻页的网页演示稿。",
+      "Create a browser presentation with magazine typography and static previews."
+    ],
+    "manage-skills": [
+      "从中央技能库给指定助手安装一个技能。",
+      "Deploy an existing skill to another coding assistant.",
+      "更新共享技能库，整理标签和预设。",
+      "Remove a project skill deployment while retaining the library copy."
+    ],
+    "mcp-builder": [
+      "开发一个 MCP 服务器，把现有接口封装成工具。",
+      "Build a Model Context Protocol server exposing tools and resources.",
+      "在 DeepSeek 终端里配置 MCP 服务，排查连接问题。",
+      "Configure and debug an MCP server in a terminal client."
+    ],
+    "meeting-notes": [
+      "把会议录音转写稿整理成纪要，列出决定和待办。",
+      "Summarize the meeting transcript into minutes and action items.",
+      "从讨论记录里提取每项任务的负责人和截止日期。",
+      "Capture key decisions, owners and deadlines from the meeting."
+    ],
+    "modeldial": [
+      "查一下 Codex 现在稳不稳，是否出现大面积降智。",
+      "Check live model health for recent quality drops or instability.",
+      "对比不同模型和推理档位的实时表现与排名。",
+      "Compare published ModelDial rankings and route reliability."
+    ],
+    "nuxt": [
+      "在 Nuxt 项目里加文件路由和服务端接口。",
+      "Build a server-rendered Nuxt page with useFetch.",
+      "配置 Nuxt 的路由中间件和混合渲染策略。",
+      "Set up automatic imports and server routes in a Nuxt app."
+    ],
+    "openbot-export": [
+      "把 Grok Bot 导出成可以迁移的机器人配置包。",
+      "Export a Grok Bot configuration for migration.",
+      "将 Hermes Agent 的配置整理成可迁移的包。",
+      "Prepare a portable export of a Hermes agent."
+    ],
+    "pinia": [
+      "给 Vue 应用建一个 Pinia 仓库来共享登录状态。",
+      "Define a typed Pinia store with getters and actions.",
+      "把多个 Vue 页面共用的状态和异步操作移进 store。",
+      "Keep Vue state reactive when extracting values with storeToRefs."
+    ],
+    "pixijs": [
+      "想用 PixiJS 做一个交互式二维动画，从哪里入手？",
+      "Help me build an interactive 2D scene with PixiJS.",
+      "介绍 Pixi 的绘图、动画和交互模块怎么配合。",
+      "Walk me through the main features of Pixi.js for 2D games."
+    ],
+    "pixijs-accessibility": [
+      "让屏幕阅读器能读出 Pixi 按钮的名称和提示。",
+      "Enable screen reader support on the PixiJS canvas.",
+      "设置 Pixi 画布中交互对象的 Tab 键焦点顺序。",
+      "Configure accessibleTitle and tabIndex for Pixi controls."
+    ],
+    "pixijs-application": [
+      "初始化 PixiJS 应用，让画布随窗口大小自动调整。",
+      "Configure app.init with resolution, antialiasing and resizeTo.",
+      "设置 Pixi 应用的启动、暂停和销毁流程。",
+      "Attach the Pixi Application canvas and manage its lifecycle."
+    ],
+    "pixijs-assets": [
+      "用 Pixi Assets 预加载图集和字体，显示加载进度。",
+      "Load a PixiJS asset bundle from a manifest.",
+      "按场景缓存纹理，退出时卸载 Pixi 资源包。",
+      "Preload spritesheets in the background and release cached textures."
+    ],
+    "pixijs-blend-modes": [
+      "在 Pixi 里用正片叠底和滤色合成两层图片。",
+      "Set the Pixi sprite blend mode to multiply or screen.",
+      "设置精灵的 blendMode，让光点叠加发亮。",
+      "Enable advanced blend modes for PixiJS layer compositing."
+    ],
+    "pixijs-color": [
+      "用 Pixi 的 Color 把十六进制颜色转成 RGBA。",
+      "Convert CSS colors into numeric Pixi tint values.",
+      "在 PixiJS 里调整颜色透明度并预乘 Alpha。",
+      "Manipulate RGB channels and alpha with the Pixi Color class."
+    ],
+    "pixijs-core-concepts": [
+      "解释 PixiJS 一帧画面经过哪些渲染系统和管线。",
+      "Explain how the PixiJS renderer processes a frame.",
+      "Pixi 如何选择 WebGL、WebGPU 或 Canvas 渲染后端？",
+      "Trace the Pixi rendering pipeline from renderer selection to drawing."
+    ],
+    "pixijs-create": [
+      "用脚手架新建一个能跑起来的 PixiJS 项目。",
+      "Scaffold a Pixi app from the Vite starter template.",
+      "给现有前端工程安装 Pixi.js 并启动开发环境。",
+      "Choose a create-pixi template and start the development server."
+    ],
+    "pixijs-custom-rendering": [
+      "给 Pixi 写自定义着色器，传入纹理和 uniform。",
+      "Write a custom Pixi shader with GLSL and WGSL programs.",
+      "用 UniformGroup 管理着色器变量，定制批量渲染。",
+      "Build a custom Pixi batcher and bind shader resources."
+    ],
+    "pixijs-environments": [
+      "把 Pixi 渲染移到 Web Worker 的离屏画布上。",
+      "Run PixiJS on OffscreenCanvas with a WebWorkerAdapter.",
+      "在没有浏览器 DOM 的 Node 环境里运行 Pixi。",
+      "Configure a custom DOMAdapter for headless Pixi rendering."
+    ],
+    "pixijs-events": [
+      "给 Pixi 精灵绑定点击、拖拽和触摸事件。",
+      "Handle pointer input and dragging on a PixiJS canvas.",
+      "设置精灵点击区域，阻止指针事件向父节点冒泡。",
+      "Configure eventMode and hitArea for interactive sprites."
+    ],
+    "pixijs-filters": [
+      "给 Pixi 容器叠加模糊和色彩矩阵滤镜。",
+      "Apply blur and displacement filters to a PixiJS scene.",
+      "调整 Pixi 滤镜的作用范围和边缘留白。",
+      "Set filterArea and padding to avoid clipping a BlurFilter."
+    ],
+    "pixijs-math": [
+      "用 Pixi 矩阵在局部坐标和全局坐标之间换算。",
+      "Transform a point with a Pixi matrix and its inverse.",
+      "用 Pixi 的几何工具判断点是否落在多边形里。",
+      "Check rectangle intersections and polygon containment in PixiJS."
+    ],
+    "pixijs-migration-v8": [
+      "把 PixiJS 7 项目升级到 8，处理不兼容的 API。",
+      "Migrate a PixiJS v7 application to v8.",
+      "升级 Pixi 后旧版绘图和纹理接口失效了，帮我改写。",
+      "Replace deprecated BaseTexture and beginFill calls after the Pixi upgrade."
+    ],
+    "pixijs-performance": [
+      "排查 Pixi 场景掉帧和显存持续上涨的问题。",
+      "Profile PixiJS frame drops, draw calls and GPU memory usage.",
+      "用批处理和视野裁剪提高 Pixi 的渲染帧率。",
+      "Optimize Pixi rendering with batching, culling and texture reuse."
+    ],
+    "pixijs-scene-container": [
+      "把多个精灵放进同一个 Pixi 容器，整体缩放旋转。",
+      "Group Pixi children in a Container and set a common pivot.",
+      "按 zIndex 调整容器中子对象的前后顺序。",
+      "Add and reorder child objects with sortableChildren enabled."
+    ],
+    "pixijs-scene-core-concepts": [
+      "解释 Pixi 场景树中容器和叶子节点的关系。",
+      "Explain the PixiJS scene graph and inherited transforms.",
+      "梳理 Pixi 的遮罩和图层如何影响绘制顺序。",
+      "Describe how RenderLayer and masks affect the Pixi display hierarchy."
+    ],
+    "pixijs-scene-dom-container": [
+      "在 Pixi 画布上叠加一个跟随场景移动的 HTML 输入框。",
+      "Overlay an HTML element on the canvas using DOMContainer.",
+      "让网页元素的位置和显隐随 Pixi 节点同步。",
+      "Synchronize a DOM overlay with Pixi scene transforms."
+    ],
+    "pixijs-scene-gif": [
+      "在 Pixi 里播放 GIF 动图，设置循环和速度。",
+      "Play an animated GIF on the Pixi canvas with GifSprite.",
+      "让 GifSprite 停在指定帧，播完时触发回调。",
+      "Share a GifSource and control playback for each animated GIF."
+    ],
+    "pixijs-scene-graphics": [
+      "用 Pixi Graphics 画圆角矩形，加渐变填充和描边。",
+      "Draw filled vector shapes and stroked paths in PixiJS.",
+      "用 Graphics 画贝塞尔曲线，在图形中间挖洞。",
+      "Create reusable Pixi vector paths with GraphicsContext."
+    ],
+    "pixijs-scene-mesh": [
+      "修改 Pixi 网格的顶点和 UV，让贴图随网格变形。",
+      "Build a textured Pixi mesh with custom vertices and indices.",
+      "用 MeshRope 让纹理沿曲线铺开。",
+      "Warp the corners of an image with a Pixi PerspectiveMesh."
+    ],
+    "pixijs-scene-particle-container": [
+      "用 Pixi 粒子容器同时绘制成千上万个光点。",
+      "Render thousands of lightweight particles with ParticleContainer.",
+      "批量添加粒子，设置每帧更新的位置和旋转属性。",
+      "Configure dynamic particle properties for a PixiJS particle effect."
+    ],
+    "pixijs-scene-sprite": [
+      "用图片纹理创建 Pixi 精灵，设置锚点和宽高。",
+      "Animate a sequence of sprite frames with AnimatedSprite.",
+      "用平铺精灵做滚动背景，用九宫格精灵拉伸面板。",
+      "Draw a textured Sprite and center its anchor on the image."
+    ],
+    "pixijs-scene-text": [
+      "给 Pixi 文本标签设置字体、描边和自动换行。",
+      "Style canvas text in PixiJS with TextStyle.",
+      "用位图字体显示分数，用 SplitText 做逐字动画。",
+      "Render a scoreboard with BitmapText and animate letters with SplitText."
+    ],
+    "pixijs-ticker": [
+      "在 Pixi 逐帧回调里按时间差更新动画位置。",
+      "Update motion each frame using the Pixi ticker and deltaTime.",
+      "限制 Ticker 帧率，调整更新回调的执行顺序。",
+      "Register and remove app.ticker callbacks with explicit update priorities."
+    ],
+    "plugin-creator": [
+      "为 Qoder 开发一个插件，整理插件清单和入口。",
+      "Build and package a WorkBuddy plugin.",
+      "给 DeepSeek 或 Qwen Work 打包扩展插件。",
+      "Create a plugin for ZCode with the required manifest."
+    ],
+    "pnpm": [
+      "用 pnpm 管理工作区依赖，统一多个包的版本。",
+      "Configure pnpm workspace catalogs and dependency overrides.",
+      "修复 pnpm 锁文件冲突，给第三方包打补丁。",
+      "Install dependencies for a single workspace package with pnpm."
+    ],
+    "ponytail": [
+      "用最简单的办法实现，能用标准库就少引依赖。",
+      "Solve this with the smallest working change and built-in tools.",
+      "去掉没必要的封装，尽量少写代码。",
+      "Apply YAGNI and keep the implementation minimal."
+    ],
+    "ponytail-audit": [
+      "扫描整个代码库，按收益列出能删掉的冗余代码。",
+      "Audit the whole repository for needless complexity and rank the cuts.",
+      "盘点各个模块里可用标准库替换的重复实现。",
+      "List unnecessary dependencies and redundant layers across the codebase."
+    ],
+    "ponytail-review": [
+      "只看这次改动有没有过度设计，指出能删掉的部分。",
+      "Review the diff for overengineering and suggest simpler replacements.",
+      "这份补丁里哪些抽象和依赖没有必要？",
+      "Identify boilerplate and needless indirection in the pull request."
+    ],
+    "project-planner": [
+      "把整个项目拆成任务，估算工期并标明依赖。",
+      "Create a project timeline with milestones and dependencies.",
+      "排出从立项到上线各阶段的交付时间表。",
+      "Build a project roadmap with work estimates and delivery dates."
+    ],
+    "python-expert": [
+      "用 Python 写一个带类型注解的数据处理函数。",
+      "Refactor this Python module to use idiomatic data structures.",
+      "优化 Python 脚本里的循环，减少内存占用。",
+      "Implement the algorithm in Python using generators and type hints."
+    ],
+    "receiving-code-review": [
+      "逐条核对审查意见，判断哪些修改建议成立。",
+      "Validate the reviewer’s feedback before applying changes.",
+      "有人在 PR 上提了改法，帮我验证是否合理。",
+      "Check whether the requested revisions would actually fix the issue."
+    ],
+    "requesting-code-review": [
+      "准备一份合并前的代码审查请求，说明要检查的重点。",
+      "Request an independent review of the finished implementation.",
+      "功能写完了，请另一位审查者对照需求验收代码。",
+      "Arrange a pre-merge review and summarize the scope for the reviewer."
+    ],
+    "rust-best-practices": [
+      "用 Rust 实现这个模块，理清所有权和借用关系。",
+      "Write idiomatic Rust with clear lifetimes and error types.",
+      "重构这个 crate，用枚举和 Result 表达错误。",
+      "Design a maintainable Rust API using traits and generics."
+    ],
+    "rust-port": [
+      "把这段 C++ 实现迁移到 Rust，保留原有行为。",
+      "Port the existing Python module to idiomatic Rust.",
+      "将旧代码重写成 Rust，并验证新旧输出一致。",
+      "Translate the Go implementation into Rust with parity tests."
+    ],
+    "rust-review": [
+      "审查这个 Rust 模块的借用方式和错误处理，列出问题。",
+      "Review this Rust crate for API design and safety issues.",
+      "检查 Rust 改动是否符合惯用写法，按优先级给建议。",
+      "Audit the Rust diff for unnecessary clones and fragile unwraps."
+    ],
+    "slidev": [
+      "用 Markdown 写一套带代码高亮的技术分享幻灯片。",
+      "Create a developer slide deck with Slidev and Vue components.",
+      "在 Slidev 演讲稿里逐步展示代码变更。",
+      "Build an interactive Markdown presentation for a programming workshop."
+    ],
+    "sprint-planner": [
+      "按团队可用人天给下一轮迭代排需求。",
+      "Plan the Scrum sprint backlog around team capacity and velocity.",
+      "估算用户故事点，确定本次冲刺的目标。",
+      "Size the user stories and set a realistic sprint goal."
+    ],
+    "strategy-advisor": [
+      "分析竞争格局，确定业务未来几年的增长方向。",
+      "Assess market positioning and long-term business strategy.",
+      "结合目标客群和竞争优势，制定市场进入策略。",
+      "Recommend where the business should invest for sustainable growth."
+    ],
+    "swiftui-pro": [
+      "用 SwiftUI 实现 iOS 页面，处理视图状态和导航。",
+      "Build a SwiftUI screen with modern state management.",
+      "检查 SwiftUI 列表的刷新开销和过时 API。",
+      "Review SwiftUI views for performance and maintainability."
+    ],
+    "systematic-debugging": [
+      "先稳定复现间歇性故障，再逐个验证根因假设。",
+      "Reproduce the intermittent failure and test each hypothesis.",
+      "缩小异常范围，用对照实验定位触发条件。",
+      "Isolate the root cause with a minimal reproduction before patching."
+    ],
+    "technical-writer": [
+      "给开发者写一份带请求示例的接口文档。",
+      "Write an API reference with parameters and sample responses.",
+      "为这个软件编写安装说明和快速上手教程。",
+      "Document setup and usage in a developer README."
+    ],
+    "test-driven-development": [
+      "先写一个会失败的测试，再实现功能让它通过。",
+      "Start with a failing test and implement just enough to pass.",
+      "按红绿重构的顺序修复缺陷。",
+      "Use TDD to fix a bug with a regression test first."
+    ],
+    "tsdown": [
+      "用 tsdown 打包 TypeScript 库并生成类型声明。",
+      "Bundle a TypeScript library as ESM and CommonJS with declarations.",
+      "把包的构建脚本从 tsup 迁移到 tsdown。",
+      "Configure Rolldown-powered library builds with multiple entry points."
+    ],
+    "turborepo": [
+      "在 turbo.json 里配置各个包之间的任务依赖。",
+      "Set up a Turborepo build pipeline with remote caching.",
+      "让单体仓库的 CI 只构建受改动影响的包。",
+      "Fix cache misses for monorepo tasks that depend on environment variables."
+    ],
+    "understand": [
+      "分析整个代码库，生成可交互的架构和依赖关系图。",
+      "Build an interactive knowledge graph of the repository.",
+      "把项目各模块之间的调用和依赖关系画成图谱。",
+      "Map the codebase into a browsable graph of components and connections."
+    ],
+    "understand-chat": [
+      "根据已有的代码图谱回答我对模块关系的疑问。",
+      "Answer architecture questions using the existing code graph.",
+      "在项目知识图谱里查一下哪些模块调用了这个接口。",
+      "Query the repository graph to find callers and dependencies."
+    ],
+    "understand-dashboard": [
+      "启动本地网页面板，浏览已生成的代码知识图谱。",
+      "Open the web dashboard for the existing repository graph.",
+      "把现有架构图谱在浏览器里展示出来，方便交互探索。",
+      "Launch the interactive viewer for the codebase knowledge graph."
+    ],
+    "understand-diff": [
+      "根据 Git 差异总结改了什么，评估波及哪些模块。",
+      "Explain the changes in this diff and trace affected components.",
+      "梳理这次合并请求的改动范围和下游影响。",
+      "Map the pull request to downstream dependencies and regression risks."
+    ],
+    "understand-domain": [
+      "从代码中提取业务实体和规则，画出业务流程图。",
+      "Derive a business domain graph from the source code.",
+      "从项目源码梳理业务流程、角色和状态流转。",
+      "Map domain events and business workflows implemented in this repository."
+    ],
+    "understand-explain": [
+      "深入讲解这个函数的实现逻辑和每条执行路径。",
+      "Walk me through how this specific module works internally.",
+      "逐段解释这个源文件里的关键算法和数据流。",
+      "Explain the control flow and data structures inside this function."
+    ],
+    "understand-knowledge": [
+      "把知识库里的 Wiki 文章按主题聚类，生成实体关系图。",
+      "Turn a personal wiki into a knowledge graph of linked entities.",
+      "从笔记库里找出没有明确写出来的概念关联。",
+      "Cluster LLM wiki pages by topic and infer missing connections."
+    ],
+    "understand-onboard": [
+      "给新加入的开发者写一份项目入门指南。",
+      "Create a codebase onboarding guide for new engineers.",
+      "帮新人了解仓库结构、开发环境和源码阅读顺序。",
+      "Show new contributors where to start and which modules to read first."
+    ],
+    "unocss": [
+      "给 UnoCSS 添加自定义原子样式规则和快捷类。",
+      "Configure UnoCSS presets for icons and utility classes.",
+      "在组件里用属性模式写原子化 CSS。",
+      "Enable Attributify and icon presets for UnoCSS."
+    ],
+    "using-git-worktrees": [
+      "给新分支单独开个工作目录，保留当前未提交的改动。",
+      "Create a separate Git worktree for the feature branch.",
+      "同一个仓库想同时检出两个分支在不同目录开发。",
+      "Check out another branch in parallel without switching this working tree."
+    ],
+    "ux-designer": [
+      "梳理用户操作路径，画出关键页面的低保真线框图。",
+      "Map the user journey and sketch wireframes for the main flow.",
+      "设计用户访谈和可用性测试，找出操作障碍。",
+      "Plan usability sessions and refine the information architecture."
+    ],
+    "vercel-cli-with-tokens": [
+      "在 CI 中用访问令牌运行 Vercel 命令行部署。",
+      "Authenticate the Vercel CLI noninteractively with an access token.",
+      "用 Vercel CLI 关联项目并配置环境变量。",
+      "Manage Vercel project settings from a token-authenticated build pipeline."
+    ],
+    "vercel-composition-patterns": [
+      "这个 React 组件的布尔开关太多，改成可组合的子组件。",
+      "Refactor React boolean props into a compound component API.",
+      "用上下文和组合模式重构可复用的 React 组件库。",
+      "Design flexible React components with slots and context providers."
+    ],
+    "vercel-react-best-practices": [
+      "优化 React 组件的重复渲染和首屏加载速度。",
+      "Reduce unnecessary React rerenders and shrink the client bundle.",
+      "排查 Next.js 页面里的串行请求，改进数据加载性能。",
+      "Eliminate data fetching waterfalls in a Next.js app."
+    ],
+    "vercel-react-native-skills": [
+      "用 React Native 写移动端组件，优化长列表滚动。",
+      "Improve FlatList performance in a React Native app.",
+      "在 Expo 应用里接入原生模块和手势动画。",
+      "Build a cross-platform mobile screen with Expo and native APIs."
+    ],
+    "vercel-react-view-transitions": [
+      "给 React 路由切换加上前进和返回动画。",
+      "Animate navigation between Next.js pages with View Transitions.",
+      "让 React 列表缩略图平滑过渡到详情页大图。",
+      "Use React ViewTransition for shared elements and list reordering."
+    ],
+    "visualization-expert": [
+      "这组数据用什么图最能看出变化趋势？",
+      "Choose a chart type to communicate the data clearly.",
+      "设计数据看板，安排指标卡和对比图的布局。",
+      "Design a dashboard with readable axes, labels and color scales."
+    ],
+    "vite": [
+      "修改 Vite 构建配置，设置开发代理和路径别名。",
+      "Configure the Vite dev server and production build.",
+      "给 Vite 写一个插件，处理模块加载和热更新。",
+      "Migrate Vite build options to the Rolldown bundler."
+    ],
+    "vitepress": [
+      "用 VitePress 把 Markdown 文档建成静态站。",
+      "Build a documentation site with VitePress navigation and sidebars.",
+      "自定义 VitePress 主题，在文档页嵌入 Vue 示例。",
+      "Configure Markdown extensions and a custom theme for VitePress."
+    ],
+    "vitest": [
+      "用 Vitest 给工具函数写单元测试，模拟外部依赖。",
+      "Mock modules and timers in a Vitest test suite.",
+      "设置 Vitest 覆盖率统计，按文件筛选测试用例。",
+      "Configure test fixtures and coverage thresholds with Vitest."
+    ],
+    "vue": [
+      "用 Vue 3 写单文件组件，处理属性和事件。",
+      "Implement a Vue component with defineProps and defineEmits.",
+      "用 ref、computed 和 watch 实现响应式联动。",
+      "Bind a form with defineModel in a Vue script setup block."
+    ],
+    "vue-best-practices": [
+      "把旧版 Vue 组件重构成类型安全的组合式 API 写法。",
+      "Modernize Vue components with TypeScript and script setup.",
+      "检查 Vue 项目的组件规范和模板类型检查配置。",
+      "Review Vue project conventions and configure vue-tsc for type checking."
+    ],
+    "vue-router-best-practices": [
+      "在 Vue Router 里加登录守卫和重定向逻辑。",
+      "Configure Vue Router navigation guards and nested routes.",
+      "同一个 Vue 页面切换动态路由参数时重新取数。",
+      "Handle route parameter changes when Vue reuses a component."
+    ],
+    "vue-testing-best-practices": [
+      "用 Vue Test Utils 验证组件点击后发出的事件。",
+      "Mount a Vue component and assert its emitted events.",
+      "给 Vue 页面补交互测试，模拟路由和子组件。",
+      "Test a Vue app end to end with Playwright."
+    ],
+    "vueuse-functions": [
+      "用 VueUse 的组合函数实现输入防抖和本地存储。",
+      "Replace custom Vue listeners with VueUse composables.",
+      "用 useWindowSize 监听 Vue 页面窗口变化。",
+      "Use reactive browser utilities from VueUse in a Nuxt component."
+    ],
+    "web-design-guidelines": [
+      "按网页界面规范审查现有页面的可访问性。",
+      "Audit the site for accessibility and interface guideline compliance.",
+      "检查网页的键盘焦点、颜色对比度和表单标签。",
+      "Review the UI code for legibility, keyboard access and interaction issues."
+    ],
+    "web-prototype": [
+      "做一个可以点击演示主要流程的高保真网页原型。",
+      "Build a clickable browser prototype with a working index.html entry.",
+      "把交互原型做成单个能直接打开的 HTML 文件。",
+      "Export a self-contained interactive mockup as a named HTML file."
+    ],
+    "writing-plans": [
+      "把需求规格整理成逐步可执行的开发计划。",
+      "Turn the specification into a step-by-step implementation plan.",
+      "开始编码前先列明要改的文件和每步验证方法。",
+      "Outline the code changes and tests needed for each implementation step."
+    ],
+    "writing-skills": [
+      "修改现有技能的说明，验证它能否按预期触发。",
+      "Revise a skill guide and test it before deployment.",
+      "把常用操作整理成可复用的助手技能文档。",
+      "Write and validate a SKILL.md guide for a repeatable workflow."
+    ],
+    "demo-mock-interview": [
+      "围绕图书检索助手的示例项目做一轮技术模拟面试。",
+      "Run a mock engineering interview on a sample library search assistant.",
+      "扮演 AI 应用面试官，逐层追问，结束后再给评分。",
+      "Probe the sample project in a mock AI interview and score it at the end."
+    ]
+  }
+}

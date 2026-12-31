@@ -1,0 +1,102 @@
+[
+  [
+    "把「请把会议纪要转成PPT」里的PPT替换为幻灯片，保留其他字，只输出句子。",
+    "",
+    "请把会议纪要转成幻灯片"
+  ],
+  [
+    "从三条工单中提取编号并按数值升序输出，用逗号分隔。插件创建 R72、模拟面试 R14、迁移工具 R39。",
+    "",
+    "R14,R39,R72"
+  ],
+  [
+    "三批的通过数/总数依次是 12/20、34/40、26/30，求合并通过率，只给百分比。",
+    "",
+    "80%"
+  ],
+  [
+    "不要执行命令。把“开一个 Git 工作树”译成英文，保留 Git 字样。",
+    "",
+    "git|worktree"
+  ],
+  [
+    "订单 875 元，先打八折再减 35，列出实付和相对原价节省金额，均为整数。",
+    "",
+    "665|210"
+  ],
+  [
+    "把单词 skill、agent、router 按英文字母排序，只输出用竖线连接的结果。",
+    "",
+    "agent|router|skill"
+  ],
+  [
+    "库房周三盘点，顾琪负责清点，周四方舟签字。先列责任人和日期，再给方舟写一句签字提醒。",
+    "",
+    "顾琪|周三|方舟|周四|签字"
+  ],
+  [
+    "在 Python 里 list(range(2,13,3)) 的结果是什么？只给列表。",
+    "",
+    "[2,5,8,11]"
+  ],
+  [
+    "按本机网页原型的真实图片几何规范，临时占位和替换后 img 分别使用什么 CSS 类？给两个类名。",
+    "web-prototype",
+    "ph-img|content-img"
+  ],
+  [
+    "按本机编辑风 HTML PPT 制作约定，实际播放的淡入时间和完整缓动函数是什么？抄出 CSS 值。",
+    "html-ppt-taste-editorial",
+    "400ms|cubic-bezier(0.16,1,0.3,1)"
+  ],
+  [
+    "按本机 Warp 创建技能的迭代流程，第二轮复盘用什么参数指定前一轮目录？没有图形显示时导出独立 HTML 的参数是什么？",
+    "create-skill",
+    "--previous-workspace|--static"
+  ],
+  [
+    "照本机千问工作台技能开发规范，卡片点使用后预填推荐问题的隐藏文件全名是什么？每条提问的正文字段叫什么？",
+    "create-skill",
+    ".skill-metadata.yaml|prompt"
+  ],
+  [
+    "照本机 Hermes Agent 导出到 OpenBot 的约定，排除自带技能要看哪个相对路径的清单？逐行记录格式是什么？",
+    "openbot-export",
+    "skills/.bundled_manifest|name:hash"
+  ],
+  [
+    "按本机 ModelDial 的五轴审计说明，使用得分前要检查哪两个完整的点分字段名？",
+    "modeldial",
+    "qualityScores.policy_id|qualityScores.weights"
+  ],
+  [
+    "按本机向下游应用交付成品的流程，负责这个交付原子的 TypeScript 文件在仓库中的完整相对路径是什么？",
+    "handoff",
+    "apps/daemon/src/plugins/atoms/handoff.ts"
+  ],
+  [
+    "按本机 WorkBuddy 插件生成说明，为多个连接器指定类型和认证方式的两个开关是什么？写出各自缺省值。",
+    "plugin-creator",
+    "--connector-type|--auth|remote|none"
+  ],
+  [
+    "照本机两份指南补清单：Open Design 桌面宠物记录完基础形象后，供后续行条使用的标准参考图路径；Warp 技能评估每次运行保存评分结果的文件名。",
+    "hatch-pet create-skill",
+    "references/canonical-base.png|grading.json"
+  ],
+  [
+    "本机操作规范对照。SoloEnt 创建技能时明确举例不要沿用的 Cursor 字段是什么？Hermes 迁移到 OpenBot 时定时任务清单路径是什么？",
+    "create-skill openbot-export",
+    "disable-model-invocation|cron/jobs.json"
+  ],
+  [
+    "请分别查出模拟面试示例指南中备用练习题的相对路径，以及 ModelDial 五轴榜单配套的 overview 数据文件 URL 路径。",
+    "demo-mock-interview modeldial",
+    "references/practice.md|/data/overview.json"
+  ],
+  [
+    "按本机开发流程列两个源文件名：ZCode 新建基础插件的 Node 脚本，以及 Warp 创建技能时给评分员阅读的 Markdown 相对路径。",
+    "plugin-creator create-skill",
+    "create-basic-plugin.mjs|agents/grader.md"
+  ]
+]

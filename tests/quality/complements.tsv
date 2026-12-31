@@ -1,0 +1,24 @@
+python-expert	a Python utility that sorts parcel codes by district	一个按地区排列包裹编号的 Python 脚本
+email-drafter	an email to our landlord requesting a second mailbox	一封申请增设信箱的邮件
+technical-writer	a technical user manual for the audio mixer	一份混音台的用户操作手册
+academic-researcher	a literature review of peer-reviewed studies on coral growth	一篇珊瑚生长相关学术论文的文献综述
+project-planner	a project schedule for an art fair with milestones and dependencies	一份包含里程碑和任务依赖的美术展项目排期
+sprint-planner	a sprint plan for the map team based on velocity and story points	一份基于团队速率和故事点的冲刺计划
+understand-diff	an impact analysis of the current git diff on downstream callers	一份当前 git diff 对下游调用者的影响分析
+using-git-worktrees	a separate git worktree for an urgent bugfix branch	一个用于紧急补丁分支的独立 git worktree
+ux-designer	a UX wireframe for the theater seat picker	一张剧院选座交互流程的 UX 线框图
+ponytail-audit	a read-only audit of unnecessary complexity and overengineering in this codebase	一份本仓库过度设计与不必要复杂度的只读审计
+data-analyst	a SQL query for duplicate building numbers	一份查找重复楼号的 SQL 查询
+meeting-notes	a set of meeting minutes from the guild transcript with assigned action items	一份根据公会会议录音整理的会议纪要
+vitepress	a VitePress configuration for the product documentation site	一份产品文档站点的 VitePress 配置
+code-reviewer	a code review of the indexing patch with line-level findings	一份针对索引补丁的代码审查意见
+slidev	a Slidev deck about paper recycling	一套用 Slidev 制作的废纸回收幻灯片
+vitest	a Vitest unit test suite for our timestamp parser	一套解析时间戳函数的 Vitest 单元测试
+rust-port	a Rust port of the legacy C compressor	一份把旧 C 压缩器移植到 Rust 的实现
+nuxt	a Nuxt server route for uploading concert photos	一个上传演唱会照片的 Nuxt 服务端路由
+pixijs-ticker	a PixiJS ticker that pauses during intermissions	一个可在中场休息时暂停的 PixiJS Ticker
+tsdown	a tsdown config for publishing the parser in ESM and CJS	一份用于输出 ESM 和 CJS 的 tsdown 打包配置
+visualization-expert	a data visualization comparing hourly foot traffic by entrance	一张对比各入口每小时人流量的数据可视化图表
+swiftui-pro	a SwiftUI preferences screen with two toggles	一个有两个开关的 SwiftUI 偏好设置页面
+understand-onboard	a codebase onboarding guide for a new engineer	一份给新工程师的代码库入门导览
+pnpm	a pnpm workspace configuration for the tool packages	一份工具包的 pnpm 工作区配置

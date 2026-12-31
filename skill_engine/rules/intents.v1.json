@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "patterns": {
+    "ego-browser": [
+      [
+        "用浏览器|打开(?:这个|网页|网站|链接|网址|https?://)|浏览器里|浏览器中",
+        "截图|点击|填写表单|提取(?:页面|网页|表格)|抓取页面|登录网站"
+      ],
+      [
+        "\\b(?:browser|open (?:this |the )?(?:site|page|https?://))",
+        "\\b(?:screenshot|click|fill (?:out )?(?:a |the )?form|extract page)\\b"
+      ]
+    ],
+    "using-git-worktrees": [
+      [
+        "工作树|工作区隔离|隔离工作区|another working (tree|directory)|\\bwork[ -]?trees?\\b|isolated workspace"
+      ],
+      [
+        "隔离|独立|另开|单独|并行|同时|并排|保留未提交|互不干扰|不影响|不干扰|不动|分开|不切换|不想切",
+        "仓库|分支|工作区|工作目录|代码目录|当前改动|开发环境|git|开发目录|未提交"
+      ],
+      [
+        "两份",
+        "仓库|分支|当前改动|开发环境|git|开发目录|代码目录|未提交|两份(?:独立的?)?(?:工作区|工作目录)|(?:工作区|工作目录)(?:复制|分成|拆成)?两份"
+      ],
+      [
+        "不想|不用|不必|无需",
+        "stash|暂存|切分支",
+        "修|分支|开发|改动"
+      ],
+      [
+        "branch|repo|checkout|git",
+        "side.by.side|in parallel|separate (directory|folder|checkout)|without (stashing|switching)"
+      ]
+    ],
+    "modeldial": [
+      [
+        "model\\s*dial|降智|模型榜|模型排行|模型排名|模型稳定|模型跑分|大模型评测|模型对比|模型测评|模型天梯|模型选型"
+      ],
+      [
+        "模型|codex|gemini|claude|gpt|llm|model",
+        "榜|排名|排行|跑分|评分|基准|评测|稳不稳|稳定|状态|降级|掉档|抖动|变慢|故障|正常吗|正常不|服务异常|宕机|可用性|对比|比较|哪.{0,5}(强|好|靠谱|稳)|退化|波动|异常|切换|leaderboard|rank|stabil|stable|outage|degrad|live status|tier.drop|slowdown|掉级|不稳定|抽风"
+      ]
+    ],
+    "fact-checker": [
+      [
+        "事实核[实查验对]|核[实查验对]事实|查证|辟谣|打假|辨伪|谣言|真伪|真假|真不真|是不是真的|是真是假|真的假的|虚假信息|可信度|到底真|属实|fact[ -]?check|misinformation|verif\\w* (?:the |a |this )?(?:claim|statement|rumou?r)|is (?:it|this) true|debunk|核实这句话|核实一下这句话|查验.{0,10}说法"
+      ],
+      [
+        "核查|核实|核验|求证|验证|可靠|属实|可信|靠谱|辨别|有依据|有根据|真假|是真的吗",
+        "消息|说法|数据|报道|传闻|声明|新闻|事实|传言|网上|来源|文章|观点|断言|引文|统计|网传|信息|出处|帖子|截图|结论|内容|引述"
+      ]
+    ],
+    "code-reviewer": [
+      [
+        "代码审查|审查代码|评审代码|代码评审|代码走查|审代码|审[一下个这]*\\s*pr|code review|review (a )?pr"
+      ]
+    ],
+    "receiving-code-review": [
+      [
+        "评审意见|审查意见|审查反馈|review feedback|review 意见"
+      ]
+    ],
+    "requesting-code-review": [
+      [
+        "请求评审|请求审查|发起评审|request.+review"
+      ]
+    ],
+    "swiftui-pro": [
+      [
+        "(?<![a-z0-9])swiftui(?![a-z0-9])",
+        "检查|审查|评审|重构|优化|实现|开发|改进|排查|\\b(inspect|review|refactor|improve|optimi[sz]e|implement|build|debug|audit)\\b"
+      ]
+    ],
+    "rust-review": [
+      [
+        "rust",
+        "审查|评审|review|检查"
+      ]
+    ],
+    "rust-port": [
+      [
+        "(?:移植|迁移|迁到|转换|翻译|改写|重写|改成|转成|转为|换成)(?:到|成|为|至)?\\s*rust"
+      ],
+      [
+        "(?:用|使用|采用)\\s*rust\\s*(?:重写|改写|移植)"
+      ],
+      [
+        "\\b(?:port|migrate|rewrite|translate|convert)\\b",
+        "\\b(?:to|into|in) (?:idiomatic )?rust\\b"
+      ]
+    ],
+    "rust-best-practices": [
+      [
+        "rust",
+        "惯用|规范|最佳实践|所有权|借用"
+      ]
+    ],
+    "writing-plans": [
+      [
+        "实现计划|实施计划|实现步骤|实施步骤|编写计划|落地计划|implementation plan"
+      ]
+    ],
+    "executing-plans": [
+      [
+        "执行计划|按计划实施|执行已有计划|按计划开发|execute (the )?plan"
+      ]
+    ],
+    "finishing-a-development-branch": [
+      [
+        "分支收尾|合并分支|合入主干|收尾分支|清理分支|merge branch|finish branch"
+      ],
+      [
+        "分支",
+        "完工|合并|收尾|合入|完毕"
+      ]
+    ],
+    "systematic-debugging": [
+      [
+        "调试|根因|排障|排错|复现故障|排查.{0,9}(故障|错误|报错|崩溃|失败)|崩溃排查|root cause"
+      ]
+    ],
+    "test-driven-development": [
+      [
+        "测试驱动|测试先行|先写测试|先写.{0,9}失败.{0,5}(?:用例|测试|断言)|先写失败|write (?:a |the )?failing test|红绿重构|\\btdd\\b"
+      ]
+    ],
+    "verification-before-completion": [
+      [
+        "提交前验证|完成前验证|交付前检查|完工验证|交付前验证|验收证据"
+      ]
+    ],
+    "pinia": [
+      [
+        "vue|pinia",
+        "状态管理|状态库|state management|状态存储|store\\b|状态持久化"
+      ]
+    ],
+    "vue-testing-best-practices": [
+      [
+        "vue",
+        "测试|断言|mock|test"
+      ]
+    ],
+    "vue-router-best-practices": [
+      [
+        "vue",
+        "路由|守卫|导航|router"
+      ]
+    ],
+    "understand": [
+      [
+        "代码库|仓库|项目|代码|codebase|repo",
+        "知识图谱|依赖图|建图|架构图|关系图|knowledge graph"
+      ]
+    ],
+    "understand-onboard": [
+      [
+        "代码库入门|项目入门|上手指南|新人入门|新人上手|新手导览|入职指南|onboarding"
+      ]
+    ],
+    "understand-diff": [
+      [
+        "影响范围|影响分析|变更影响|波及模块|上游依赖|blast radius"
+      ]
+    ],
+    "understand-knowledge": [
+      [
+        "wiki|知识库",
+        "图谱|建图|graph"
+      ]
+    ],
+    "brainstorming": [
+      [
+        "头脑风暴|脑暴|需求澄清|澄清需求|模糊需求|梳理需求|模糊想法|需求梳理|设计前讨论|brainstorm"
+      ]
+    ],
+    "manage-skills": [
+      [
+        "管理技能|技能管理|管理预设|预设分组|技能预设|技能部署|技能分组|skills manager"
+      ]
+    ],
+    "pixijs-performance": [
+      [
+        "pixi",
+        "帧率|掉帧|卡顿|性能|显存|帧耗时|fps"
+      ]
+    ],
+    "pixijs-scene-particle-container": [
+      [
+        "pixi",
+        "粒子|particle"
+      ]
+    ],
+    "pixijs-events": [
+      [
+        "pixi",
+        "点击|交互|事件|指针|触摸|events?"
+      ]
+    ],
+    "deploy-to-vercel": [
+      [
+        "vercel",
+        "预览部署|发布预览|预览环境|部署预览|部署项目|上线|预览链接|preview"
+      ]
+    ],
+    "vercel-cli-with-tokens": [
+      [
+        "vercel",
+        "令牌|环境变量|域名|日志|token"
+      ]
+    ],
+    "demo-mock-interview": [
+      [
+        "模拟面试|面试练习|面试复盘|mock (?:technical |engineering )?interview"
+      ]
+    ],
+    "meeting-notes": [
+      [
+        "会议纪要|会议记录"
+      ]
+    ],
+    "deep-research": [
+      [
+        "深度研究|深度调研|多源调研"
+      ]
+    ],
+    "academic-researcher": [
+      [
+        "文献综述|学术研究|论文分析"
+      ]
+    ],
+    "ponytail": [
+      [
+        "最简实现|最小实现|极简实现"
+      ]
+    ]
+  },
+  "hints": {
+    "预设": "presets",
+    "知识图谱": "knowledge graph",
+    "单元测试": "unit testing",
+    "性能优化": "performance",
+    "部署": "deploy",
+    "着色器": "shader",
+    "粒子": "particle",
+    "精灵": "sprite",
+    "无障碍": "accessibility",
+    "状态管理": "store pinia",
+    "路由": "router",
+    "打包": "bundle",
+    "字体": "font",
+    "命中测试": "hit testing",
+    "动画": "animation",
+    "文档站": "vitepress",
+    "回归测试": "regression testing",
+    "工作树": "worktree",
+    "分支": "branch",
+    "核查": "verification",
+    "审查": "review",
+    "评审": "review",
+    "通用测试": "testing",
+    "图表": "chart",
+    "数据分析": "data analysis",
+    "代码移植": "port",
+    "项目依赖": "dependencies",
+    "构建缓存": "turborepo",
+    "依赖管理": "pnpm"
+  },
+  "ignore": [
+    "a",
+    "about",
+    "an",
+    "and",
+    "any",
+    "are",
+    "can",
+    "check",
+    "could",
+    "do",
+    "does",
+    "find",
+    "for",
+    "from",
+    "get",
+    "have",
+    "help",
+    "how",
+    "i",
+    "in",
+    "installed",
+    "is",
+    "library",
+    "like",
+    "local",
+    "me",
+    "my",
+    "of",
+    "on",
+    "only",
+    "or",
+    "please",
+    "read",
+    "search",
+    "show",
+    "skill",
+    "skills",
+    "that",
+    "the",
+    "there",
+    "this",
+    "to",
+    "tool",
+    "tools",
+    "use",
+    "what",
+    "which",
+    "with",
+    "would",
+    "技能",
+    "技能库",
+    "本地",
+    "本机"
+  ]
+}

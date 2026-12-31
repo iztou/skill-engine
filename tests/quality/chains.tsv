@@ -1,0 +1,30 @@
+en	meeting-notes	Prepare the meeting minutes from this morning's release call transcript.
+en	rust-best-practices	Write a Rust library to store the concert hall seat labels.
+en	code-reviewer	Review the attached JavaScript patch for correctness and code quality.
+en	technical-writer	Draft a troubleshooting guide for users of the route planner.
+en	sprint-planner	Plan the next sprint from our backlog and the team's available capacity.
+en	email-drafter	Write a short email to the volunteers confirming the tour.
+en	python-expert	Build a Python script to read attendance from a CSV file.
+en	visualization-expert	Choose a chart to compare monthly sales across three stores.
+en	writing-plans	Lay out an implementation plan for the approved gallery redesign.
+en	web-prototype	Build a clickable web prototype in index.html where visitors can choose a time.
+en	ego-browser	Open our existing news page in the browser and take a screenshot.
+en	fact-checker	Fact-check the claim that last winter was the warmest on record in Belfast.
+en	mcp-builder	Develop a FastMCP server for the tram timetable.
+en	deploy-to-vercel	Deploy the already finished gallery site to Vercel and return the preview link.
+en	decision-helper	Compare these two delivery vendors with a weighted decision matrix and recommend one.
+zh	technical-writer	给这个天气工具写一篇用户排障教程。
+zh	meeting-notes	把社区志愿者例会的逐字稿整理成会议纪要。
+zh	sprint-planner	再根据团队的故事点容量安排下一个敏捷冲刺。
+zh	email-drafter	给赞助方起草一封确认展位的邮件。
+zh	rust-review	对刚合入的 Rust 代码做一次审查，检查生命周期问题。
+zh	web-prototype	为图书馆做一个可点击的单文件网页原型，用作品名命名，读者能选择楼层。
+zh	project-planner	把馆舍改造项目拆成项目里程碑和排期，标明依赖关系。
+zh	visualization-expert	为去年每月的销量数据选一种图表，说明如何展示趋势。
+zh	python-expert	用 Python 写一个小脚本合并考试报名记录。
+zh	vue-testing-best-practices	给标签页写组件测试，用 Vue Test Utils 挂载，核对点击次数。
+zh	fact-checker	核实一下今年长江提前进入汛期的说法是否属实。
+zh	ego-browser	打开浏览器访问现有的演出日历并截张图。
+zh	mcp-builder	用 FastMCP 搭建一个查询水位的 MCP 服务。
+zh	decision-helper	帮我用加权决策矩阵从这两处展厅中选一个。
+zh	writing-plans	给已经评审通过的读卡器需求编写一份实施计划，列出每一步的验证方法。

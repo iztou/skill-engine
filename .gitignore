@@ -1,0 +1,33 @@
+# Python, macOS and build outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.engine-env/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+node_modules/
+dist/
+build/
+*.pyz
+*.whl
+*.zip
+
+# Local runtimes and private workspaces
+.models/
+.cache/
+.console/
+local-adapters/
+my-adapters/
+backups/
+*.sqlite*
+.env
+.env.*
+!.env.example
+
+# Raw replays and local data exports. Keep public fixtures under tests/.
+/reports/
+/review.json
+skill-engine-governance.json
+skill-engine-preferences.json

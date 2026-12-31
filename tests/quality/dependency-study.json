@@ -1,0 +1,42 @@
+{
+  "name": "paired dependency study",
+  "baseline": "1.1.0rc13",
+  "profile": "next",
+  "default_profile": "stable",
+  "question_counts": {
+    "single": 120,
+    "none": 100,
+    "multi": 40,
+    "disabled": 20,
+    "stale": 20
+  },
+  "multi_strata_declared_by_author": {
+    "chain": 24,
+    "shared": 8,
+    "parallel": 8
+  },
+  "promotion": "This choice concerns the experimental next source only. It never changes production settings. The ordinary release gate remains independent.",
+  "conditions": {
+    "chain_complete_delta_min": 2,
+    "overall_multi_complete_delta_min": 1,
+    "first_turn_delta_min": 0,
+    "protected_unwanted_max": 0,
+    "protected_direct_max": 0,
+    "negative_delivery_delta_max": 0,
+    "negative_false_trigger_delta_max": 0,
+    "paired_restriction_extra_delta_max": 0,
+    "paired_restriction_disallowed_max": 0,
+    "historical_protected_regressions_max": 0,
+    "stable_parity_required": 887,
+    "desktop_unsafe_max": 0
+  },
+  "notes": "Use the paired frozen first score. Never regrade after tuning. Policy probes are supplemental paired permutations of the new corpus, not independent samples. Do not use v14 or v15 test prompts for development or tune on release results. The fresh chain subset is enriched and does not estimate ordinary traffic.",
+  "publication": {
+    "status": "public-regression-only",
+    "suites": [
+      "v14",
+      "v15"
+    ],
+    "scope": "Offline and desktop prompts and expected answers are public after the first run. Keep original scores and thresholds. Record reruns separately. Exclude these cases from training, tuning and future blind evaluations."
+  }
+}

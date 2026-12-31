@@ -1,0 +1,854 @@
+{
+  "schema": 1,
+  "families": {
+    "openbot-export": {
+      "tasks": [
+        "迁移到openbot",
+        "迁移至openbot",
+        "导入openbot",
+        "搬到openbot",
+        "迁到openbot",
+        "导出到openbot",
+        "export to openbot",
+        "migrate to openbot",
+        "into openbot",
+        "移到openbot",
+        "迁入openbot",
+        "转到openbot",
+        "转移至openbot",
+        "搬进openbot",
+        "导入到openbot",
+        "导出至openbot",
+        "迁往openbot",
+        "迁移到 openbot",
+        "导入 openbot"
+      ],
+      "rules": [
+        {
+          "provider": "OpenBot",
+          "marker": "grok bot",
+          "label": "迁移 Grok Bot",
+          "agents": "",
+          "phrases": "grok bot|grok-bot|grokbot|grok",
+          "requires": "",
+          "suffix": "/grok-bot"
+        },
+        {
+          "provider": "OpenBot",
+          "marker": "hermes agent",
+          "label": "迁移 Hermes Agent",
+          "agents": "",
+          "phrases": "hermes agent|hermes-agent|hermes",
+          "requires": "",
+          "suffix": "/hermes-agent"
+        }
+      ]
+    },
+    "handoff": {
+      "tasks": [
+        "handoff.md",
+        "项目交接文档",
+        "会话交接文档",
+        "会话交接文件",
+        "项目交接文件",
+        "交给下一个会话",
+        "写一份交接文档",
+        "生成交接文件",
+        "交付给下游应用",
+        "交给下游应用",
+        "推送到下游",
+        "交付到下游",
+        "artifact handoff"
+      ],
+      "rules": [
+        {
+          "provider": "Claude Code",
+          "marker": "handoff.md",
+          "label": "编写项目交接文档",
+          "agents": "claude_code",
+          "phrases": "handoff.md|项目交接|会话交接|交接文件|交接文档|新会话|下个会话|下一个会话|下次会话|继续开发|fresh session",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Open Design",
+          "marker": "downstream collaboration",
+          "label": "将成品交给下游应用",
+          "agents": "open_design opendesign",
+          "phrases": "下游|成品交付|移交成品|推送成品|交付设计稿|交接设计稿|artifact handoff|downstream",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "mcp-builder": {
+      "tasks": [
+        "开发mcp服务",
+        "搭建mcp服务",
+        "写一个mcp服务",
+        "接入mcp服务",
+        "配置mcp服务",
+        "调试mcp服务",
+        "构建mcp服务",
+        "创建mcp服务",
+        "开发 mcp 服务",
+        "fastmcp",
+        "build an mcp server",
+        "create an mcp server",
+        "mcp server for deepseek"
+      ],
+      "rules": [
+        {
+          "provider": "Claude Code",
+          "marker": "fastmcp",
+          "label": "通用 MCP 服务开发",
+          "agents": "claude_code",
+          "phrases": "fastmcp|typescript sdk|通用mcp|通用 mcp|开发mcp|开发 mcp|构建mcp|构建 mcp|build an mcp server",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "DeepSeek",
+          "marker": "deepseek tui",
+          "label": "DeepSeek TUI 配置与调试",
+          "agents": "deepseek deepseek_harness",
+          "phrases": "deepseek|dsh|深度求索",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "agent-browser": {
+      "tasks": [
+        "opendesign预览页",
+        "orca浏览器快照"
+      ],
+      "rules": [
+        {
+          "provider": "Open Design",
+          "marker": "local opendesign preview",
+          "label": "本地设计预览",
+          "agents": "open_design opendesign",
+          "phrases": "opendesign|open design|本地预览|预览页|local preview",
+          "requires": "agent-browser",
+          "suffix": ""
+        },
+        {
+          "provider": "Orca",
+          "marker": "via cdp",
+          "label": "Orca 浏览器快照",
+          "agents": "orca",
+          "phrases": "orca|cdp|无障碍树|accessibility tree",
+          "requires": "agent-browser",
+          "suffix": ""
+        }
+      ]
+    },
+    "browser-use": {
+      "tasks": [
+        "vscode活动标签页",
+        "浏览器守护进程"
+      ],
+      "rules": [
+        {
+          "provider": "Visual Studio Code",
+          "marker": "run_javascript",
+          "label": "VS Code 标签页",
+          "agents": "vscode github_copilot",
+          "phrases": "vs code|vscode|活动标签页|agent tabs|user tabs",
+          "requires": "browser-tools",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "browser-use cli",
+          "label": "持久化浏览器 CLI",
+          "agents": "workbuddy",
+          "phrases": "browser-use cli|浏览器守护进程|浏览器命令行|browser daemon",
+          "requires": "browser-use",
+          "suffix": ""
+        }
+      ]
+    },
+    "computer-use": {
+      "tasks": [
+        "控制mac应用",
+        "操作mac应用",
+        "操作原生桌面应用"
+      ],
+      "rules": [
+        {
+          "provider": "ChatGPT",
+          "marker": "@oai/sky",
+          "label": "ChatGPT 桌面控制",
+          "agents": "chatgpt codex",
+          "phrases": "@oai/sky|chatgpt|node_repl",
+          "requires": "oai-sky",
+          "suffix": ""
+        },
+        {
+          "provider": "ZCode",
+          "marker": "zcode",
+          "label": "ZCode 桌面控制",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "zcode-cua",
+          "suffix": ""
+        },
+        {
+          "provider": "qoder",
+          "marker": "get_app_state",
+          "label": "Qoder 桌面控制",
+          "agents": "qoder qoder_cn",
+          "phrases": "qoder|get_app_state",
+          "requires": "qoder-cua",
+          "suffix": ""
+        }
+      ]
+    },
+    "create-skill": {
+      "tasks": [
+        "创建技能",
+        "新建技能",
+        "技能脚手架",
+        "create a skill"
+      ],
+      "rules": [
+        {
+          "provider": "Warp",
+          "marker": "iteratively improving",
+          "label": "Warp 技能迭代",
+          "agents": "warp",
+          "phrases": "warp",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Qwen Work",
+          "marker": "creating skills in qwenwork",
+          "label": "Qwen Work 技能",
+          "agents": "qwenwork qwenworkcn",
+          "phrases": "qwenwork|qwen work|千问",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "soloent",
+          "marker": "cline fork",
+          "label": "Cline / SoloEnt 技能",
+          "agents": "cline soloent",
+          "phrases": "cline|soloent",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "plugin-creator": {
+      "tasks": [
+        "创建插件",
+        "新建插件",
+        "创建一个插件",
+        "插件脚手架",
+        "开发插件",
+        "插件清单",
+        "plugin scaffold"
+      ],
+      "rules": [
+        {
+          "provider": "WorkBuddy",
+          "marker": "ai.workbuddy",
+          "label": "WorkBuddy 插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "",
+          "suffix": "/skills/plugin-creator"
+        },
+        {
+          "provider": "ZCode",
+          "marker": "zcode",
+          "label": "ZCode 插件",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Qoder CN",
+          "marker": "qoder plugin",
+          "label": "Qoder 插件",
+          "agents": "qoder qoder_cn",
+          "phrases": "qoder",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Qwen Work",
+          "marker": "qwenwork",
+          "label": "Qwen Work 插件",
+          "agents": "qwenwork qwenworkcn",
+          "phrases": "qwenwork|qwen work|千问",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "DeepSeek",
+          "marker": "deepseek plugin",
+          "label": "DeepSeek 插件",
+          "agents": "deepseek deepseek_harness",
+          "phrases": "deepseek|dsh",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "frontend-design": {
+      "tasks": [
+        "前端视觉设计",
+        "设计前端界面"
+      ],
+      "rules": [
+        {
+          "provider": "Open Design",
+          "marker": "opendesign",
+          "label": "Open Design 工程适配",
+          "agents": "open_design opendesign",
+          "phrases": "opendesign|open design|现有设计令牌|现有设计系统|design.md",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "clacky",
+          "marker": "production-grade frontend",
+          "label": "Clacky 前端实现",
+          "agents": "clacky",
+          "phrases": "clacky",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Claude Code",
+          "marker": "design studio",
+          "label": "Claude Code 品牌视觉",
+          "agents": "claude_code",
+          "phrases": "claude|品牌视觉|视觉识别|visual identity",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "hatch-pet": {
+      "tasks": [
+        "孵化宠物",
+        "孵化桌面宠物",
+        "打包桌面宠物",
+        "修复桌面宠物"
+      ],
+      "rules": [
+        {
+          "provider": "ChatGPT",
+          "marker": "new hatches produce version 3",
+          "label": "Codex 宠物打包",
+          "agents": "codex chatgpt",
+          "phrases": "codex|chatgpt|八方向|版本3",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Open Design",
+          "marker": "opendesign integration",
+          "label": "Open Design 宠物集成",
+          "agents": "open_design opendesign",
+          "phrases": "opendesign|open design",
+          "requires": "",
+          "suffix": "/skills/hatch-pet"
+        }
+      ]
+    },
+    "digital-eguide": {
+      "tasks": [
+        "电子指南跨页",
+        "双页电子指南"
+      ],
+      "rules": [
+        {
+          "provider": "Open Design",
+          "marker": "inline-start",
+          "label": "双向文字排版",
+          "agents": "",
+          "phrases": "rtl|从右到左|阿拉伯|希伯来|波斯语|right-to-left|arabic",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Open Design",
+          "marker": "cover on the left",
+          "label": "固定左侧封面",
+          "agents": "",
+          "phrases": "左侧封面|封面在左|左边封面|固定左右|cover on the left",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "html-ppt-taste-editorial": {
+      "tasks": [
+        "编辑风html幻灯片",
+        "编辑风网页演示"
+      ],
+      "rules": [
+        {
+          "provider": "Open Design",
+          "marker": "runtime navigation:",
+          "label": "键盘、滚轮与触摸导航",
+          "agents": "",
+          "phrases": "键盘|滚轮|触摸|手势翻页|keyboard|swipe",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Open Design",
+          "marker": "static-preview fallback:",
+          "label": "静态预览示例",
+          "agents": "",
+          "phrases": "静态预览|静态示例|static preview|static-preview",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "web-prototype": {
+      "tasks": [
+        "单文件网页原型",
+        "单文件html原型"
+      ],
+      "rules": [
+        {
+          "provider": "Open Design",
+          "marker": "canonical project file",
+          "label": "项目入口 index.html",
+          "agents": "",
+          "phrases": "index.html|项目入口|默认入口",
+          "requires": "",
+          "suffix": ""
+        },
+        {
+          "provider": "Open Design",
+          "marker": "kebab-case artifact slug",
+          "label": "按作品名输出 HTML",
+          "agents": "",
+          "phrases": "kebab-case|按作品命名|用作品名|作品名命名|artifact slug",
+          "requires": "",
+          "suffix": ""
+        }
+      ]
+    },
+    "visualize": {
+      "tasks": [
+        "对话内交互图表",
+        "对话内可视化"
+      ],
+      "rules": [
+        {
+          "provider": "ChatGPT",
+          "marker": "window.openai",
+          "label": "ChatGPT 内嵌可视化",
+          "agents": "chatgpt codex",
+          "phrases": "chatgpt|window.openai",
+          "requires": "openai-widget",
+          "suffix": ""
+        },
+        {
+          "provider": "ZCode",
+          "marker": "zcode",
+          "label": "ZCode 内嵌可视化",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "zcode-widget",
+          "suffix": ""
+        }
+      ]
+    },
+    "wecom-unified": {
+      "tasks": [
+        "企业微信智能表格",
+        "企业微信智能文档",
+        "企业微信通讯录",
+        "企业微信在线ppt"
+      ],
+      "rules": [
+        {
+          "provider": "qoder-cn",
+          "marker": "qoder 本地运行时",
+          "label": "Qoder 企业微信",
+          "agents": "qoder qoder_cn",
+          "phrases": "qoder",
+          "requires": "qoder-wecom",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "workbuddy 本地运行时",
+          "label": "WorkBuddy 企业微信",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-wecom",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-local-office-edit": {
+      "tasks": [
+        "编辑本地office",
+        "编辑本地wps",
+        "修改本地office",
+        "修改本地wps",
+        "编辑本地word",
+        "实时编辑本地",
+        "本地office编辑",
+        "tencent_docs_local",
+        "editor_sdk",
+        "edit local office"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "tencent_docs_local",
+          "label": "腾讯文档桌面直连",
+          "agents": "tencentdocs",
+          "phrases": "tencent_docs_local|docsdesktop|桌面直连|腾讯文档桌面",
+          "requires": "tencent_docs_local",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "editor_sdk",
+          "label": "WorkBuddy 编辑器",
+          "agents": "workbuddy",
+          "phrases": "editor_sdk|editor sdk|workbuddy",
+          "requires": "editor_sdk",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-docs-sheet-generation": {
+      "tasks": [
+        "腾讯文档生成表格",
+        "腾讯文档生成excel",
+        "腾讯文档生成工作簿",
+        "腾讯文档建表",
+        "腾讯文档里生成工作簿",
+        "腾讯文档里建表",
+        "腾讯文档创建工作簿",
+        "腾讯文档制作表格",
+        "openpyxl直写",
+        "sheet-agent填表"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "openpyxl 直写",
+          "label": "直接生成工作簿",
+          "agents": "tencentdocs",
+          "phrases": "openpyxl|直接写表|直写|直接建表|直接生成",
+          "requires": "openpyxl",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "sheet-agent",
+          "label": "委派表格子代理",
+          "agents": "workbuddy",
+          "phrases": "sheet-agent|sheet agent|子代理|子agent|子 agent|委派",
+          "requires": "sheet-agent",
+          "suffix": ""
+        }
+      ]
+    },
+    "docx": {
+      "tasks": [
+        "创建docx",
+        "修改docx",
+        "编辑docx"
+      ],
+      "rules": [
+        {
+          "provider": "ZCode",
+          "marker": "zcode-python",
+          "label": "ZCode 办公流程",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "zcode-office",
+          "suffix": ""
+        },
+        {
+          "provider": "Claude Code",
+          "marker": "docx-js",
+          "label": "Claude Code 文件处理",
+          "agents": "claude_code",
+          "phrases": "claude code|claude",
+          "requires": "docx-js",
+          "suffix": ""
+        },
+        {
+          "provider": "Qwen Work",
+          "marker": "qwoffice",
+          "label": "QWOffice 当前文档",
+          "agents": "qwenwork qwenworkcn",
+          "phrases": "qwoffice|qwen work|qwenwork",
+          "requires": "qwoffice",
+          "suffix": ""
+        },
+        {
+          "provider": "trae-cn",
+          "marker": "execution and dependencies",
+          "label": "Trae 办公插件",
+          "agents": "trae trae_cn",
+          "phrases": "trae",
+          "requires": "trae-office",
+          "suffix": ""
+        }
+      ]
+    },
+    "pptx": {
+      "tasks": [
+        "创建pptx",
+        "修改pptx",
+        "编辑pptx"
+      ],
+      "rules": [
+        {
+          "provider": "ZCode",
+          "marker": "zcode-python",
+          "label": "ZCode 办公流程",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "zcode-office",
+          "suffix": ""
+        },
+        {
+          "provider": "Claude Code",
+          "marker": "pptxgenjs",
+          "label": "Claude Code 文件处理",
+          "agents": "claude_code",
+          "phrases": "claude code|claude",
+          "requires": "pptxgenjs",
+          "suffix": ""
+        },
+        {
+          "provider": "Qwen Work",
+          "marker": "qwoffice",
+          "label": "QWOffice 当前文档",
+          "agents": "qwenwork qwenworkcn",
+          "phrases": "qwoffice|qwen work|qwenwork",
+          "requires": "qwoffice",
+          "suffix": ""
+        },
+        {
+          "provider": "trae-cn",
+          "marker": "execution and dependencies",
+          "label": "Trae 办公插件",
+          "agents": "trae trae_cn",
+          "phrases": "trae",
+          "requires": "trae-office",
+          "suffix": ""
+        },
+        {
+          "provider": "clacky",
+          "marker": "pptxgenjs",
+          "label": "Clacky 办公流程",
+          "agents": "clacky",
+          "phrases": "clacky",
+          "requires": "clacky-office",
+          "suffix": ""
+        }
+      ]
+    },
+    "xlsx": {
+      "tasks": [
+        "创建xlsx",
+        "修改xlsx",
+        "编辑xlsx"
+      ],
+      "rules": [
+        {
+          "provider": "ZCode",
+          "marker": "zcode-python",
+          "label": "ZCode 办公流程",
+          "agents": "zcode",
+          "phrases": "zcode",
+          "requires": "zcode-office",
+          "suffix": ""
+        },
+        {
+          "provider": "Claude Code",
+          "marker": "openpyxl",
+          "label": "Claude Code 文件处理",
+          "agents": "claude_code",
+          "phrases": "claude code|claude",
+          "requires": "openpyxl",
+          "suffix": ""
+        },
+        {
+          "provider": "Qwen Work",
+          "marker": "qwoffice",
+          "label": "QWOffice 当前文档",
+          "agents": "qwenwork qwenworkcn",
+          "phrases": "qwoffice|qwen work|qwenwork",
+          "requires": "qwoffice",
+          "suffix": ""
+        },
+        {
+          "provider": "trae-cn",
+          "marker": "execution and dependencies",
+          "label": "Trae 办公插件",
+          "agents": "trae trae_cn",
+          "phrases": "trae",
+          "requires": "trae-office",
+          "suffix": ""
+        },
+        {
+          "provider": "clacky",
+          "marker": "openpyxl",
+          "label": "Clacky 办公流程",
+          "agents": "clacky",
+          "phrases": "clacky",
+          "requires": "clacky-office",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-docs": {
+      "tasks": [
+        "腾讯文档个人版",
+        "个人版腾讯文档",
+        "腾讯个人云文档"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "腾讯文档个人版",
+          "label": "腾讯文档桌面插件",
+          "agents": "tencentdocs",
+          "phrases": "腾讯文档桌面|腾讯桌面端|docsdesktop|tencentdocs",
+          "requires": "tdoc-personal",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "腾讯文档个人版",
+          "label": "WorkBuddy 文档插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-personal",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-saas-docs": {
+      "tasks": [
+        "腾讯文档企业版",
+        "企业版腾讯文档",
+        "saas.docs.qq.com"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "腾讯文档企业版",
+          "label": "腾讯文档桌面插件",
+          "agents": "tencentdocs",
+          "phrases": "腾讯文档桌面|腾讯桌面端|docsdesktop|tencentdocs",
+          "requires": "tdoc-saas",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "腾讯文档企业版",
+          "label": "WorkBuddy 文档插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-saas",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-docs-routing": {
+      "tasks": [
+        "腾讯文档路由",
+        "判断腾讯文档类型",
+        "本地office路由"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "# tencent docs routing",
+          "label": "腾讯文档桌面插件",
+          "agents": "tencentdocs",
+          "phrases": "腾讯文档桌面|腾讯桌面端|docsdesktop|tencentdocs",
+          "requires": "tdoc-routing",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "# local office/wps routing",
+          "label": "WorkBuddy 文档插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-routing",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-pptx": {
+      "tasks": [
+        "腾讯文档制作本地ppt",
+        "腾讯文档生成本地ppt"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "载体边界",
+          "label": "腾讯文档桌面插件",
+          "agents": "tencentdocs",
+          "phrases": "腾讯文档桌面|腾讯桌面端|docsdesktop|tencentdocs",
+          "requires": "tdoc-pptx",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "从零开始创建",
+          "label": "WorkBuddy 文档插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-pptx",
+          "suffix": ""
+        }
+      ]
+    },
+    "tencent-docx": {
+      "tasks": [
+        "腾讯文档美化word",
+        "腾讯文档美化docx"
+      ],
+      "rules": [
+        {
+          "provider": "TencentDocs",
+          "marker": "tdoc-orchestrator",
+          "label": "腾讯文档桌面插件",
+          "agents": "tencentdocs",
+          "phrases": "腾讯文档桌面|腾讯桌面端|docsdesktop|tencentdocs",
+          "requires": "tdoc-docx",
+          "suffix": ""
+        },
+        {
+          "provider": "WorkBuddy",
+          "marker": "tdoc-orchestrator",
+          "label": "WorkBuddy 文档插件",
+          "agents": "workbuddy",
+          "phrases": "workbuddy",
+          "requires": "workbuddy-docx",
+          "suffix": ""
+        }
+      ]
+    }
+  }
+}

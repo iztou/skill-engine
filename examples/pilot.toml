@@ -1,0 +1,11 @@
+# Optional, explicit opt-in to reading only the three pilot references
+# when Codex hides them from its resident catalog. Never changes Codex.
+[agents.codex]
+using-git-worktrees = "on_demand"
+modeldial = "on_demand"
+fact-checker = "on_demand"
+
+[agents.demo]
+using-git-worktrees = "resident"
+modeldial = "on_demand"
+fact-checker = "disabled"

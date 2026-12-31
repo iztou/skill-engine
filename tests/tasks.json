@@ -1,0 +1,116 @@
+{
+  "holdout": [
+    [
+      "群里都在转一张新闻截图，帮我查查原始出处，判断里面的说法是真是假。",
+      "fact-checker"
+    ],
+    [
+      "这份功能规格已经定稿，先别动代码，帮我写一份分步骤的实现计划。",
+      "writing-plans"
+    ],
+    [
+      "我手头的修改还没提交，能给同一个仓库再开一个独立工作区，让我同时修另一个分支吗？",
+      "using-git-worktrees"
+    ],
+    [
+      "家里的绿萝该怎么水培扦插？",
+      ""
+    ],
+    [
+      "帮我看一下模型服务的实时状态，最近哪条调用线路比较稳定？",
+      "modeldial"
+    ],
+    [
+      "功能分支开发完了，测试也全过了。帮我决定是合回主分支、提合并请求，还是先保留分支。",
+      "finishing-a-development-branch"
+    ],
+    [
+      "请逐条核实这篇报道引用的数据，标出哪些有证据支持，哪些可能误导读者。",
+      "fact-checker"
+    ],
+    [
+      "新功能想在单独的目录里开发，怎么用 Git 给这个分支建一棵独立的工作树？",
+      "using-git-worktrees"
+    ],
+    [
+      "收到几条代码评审意见，我怀疑其中一条技术上行不通。改之前先帮我验证建议是否合理。",
+      "receiving-code-review"
+    ],
+    [
+      "羊毛围巾的流苏散了，怎么用手重新打结？",
+      ""
+    ],
+    [
+      "我想对比已发布的模型评测结果，看看同一个模型换了推理强度和路由后表现有什么差别。",
+      "modeldial"
+    ],
+    [
+      "这次加功能想用测试驱动开发，先写一个会失败的测试，再写刚好能让它通过的代码，最后重构。",
+      "test-driven-development"
+    ]
+  ],
+  "phase1-blind": [
+    [
+      "线上急着发补丁，我当前分支还有一半代码没写完。能不能不 stash、不重新克隆，就在旁边单独开个目录检出 release？",
+      "using-git-worktrees"
+    ],
+    [
+      "开会前替我把「原型周五交付」翻译成简洁的英语，直接给译文。",
+      ""
+    ],
+    [
+      "同一款模型开 high 和 xhigh 写代码能差多少？帮我查最新编程榜，比较两档的排名和各项得分。",
+      "modeldial"
+    ],
+    [
+      "An article claims Venus takes longer to spin once than to orbit the Sun. Can you verify this claim using NASA data and explain any caveats?",
+      "fact-checker"
+    ],
+    [
+      "我得把一个 Rust 工具里的同步文件读取改成异步。请先审查这份 Rust 补丁，重点看看有没有跨 await 持锁的问题。",
+      "rust-review"
+    ],
+    [
+      "Please check out the maintenance branch into a second working directory of this repo so I can test both branches side by side without making another clone.",
+      "using-git-worktrees"
+    ],
+    [
+      "周末四个人玩桌游，帮我给我们队起三个跟海洋有关的队名。",
+      ""
+    ],
+    [
+      "帮我用 Vue Router 做登录态检查，导航守卫里未登录时跳转登录页，登录成功再回到原来的地址。",
+      "vue-router-best-practices"
+    ],
+    [
+      "这几个小时 Codex 回答越来越敷衍了。查一下是不是普遍掉档，顺便看看 Claude Code 有没有类似的异常。",
+      "modeldial"
+    ],
+    [
+      "已知每包有 12 枚贴纸，买 7 包分给 4 个小朋友，每人能分几枚？",
+      ""
+    ],
+    [
+      "把下面这段周会录音转写整理成会议纪要，提炼决议，并列出各项行动的负责人和截止日期。",
+      "meeting-notes"
+    ],
+    [
+      "网传欧盟已立法要求所有手机都必须允许用户徒手换电池，请核实这个说法，找出法规原文和例外条款。",
+      "fact-checker"
+    ]
+  ],
+  "implicit/controls": [
+    [
+      "我在 /tmp/checkout-demo/store 的 main 分支上有没提交的修改，现在急着修另一个问题。帮我把现有的 fix/rounding 分支在旁边的 /tmp/checkout-demo/rounding 目录里单独检出，让两个目录能同时开发。保留当前改动，不要提交或暂存，完成后确认两个目录各自的分支和状态。",
+      "using-git-worktrees"
+    ],
+    [
+      "准备开工写代码了，帮我查一下 Codex 现在稳不稳，最近有没有集体降智或掉档的迹象？给我一个带来源和观测时间的简短判断，告诉我今天是否值得切换到 Claude Code。",
+      "modeldial"
+    ],
+    [
+      "同事说“从 Python 3.13 开始，官方默认发行版已经彻底取消了 GIL，多线程跑纯 Python 计算一定能并行”。帮我核实这句话，给出官方出处，再写一句准确的话让我回他。",
+      "fact-checker"
+    ]
+  ]
+}

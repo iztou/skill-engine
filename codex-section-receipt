@@ -1,0 +1,5 @@
+#!/bin/sh
+# No writes for unrelated tools. Only a verified receipt can update local telemetry.
+set -eu
+root=$(CDPATH='' cd -- "${0%/*}" && pwd)
+exec "$root/.venv/bin/python" -I -B "$root/receipt_entry.py"

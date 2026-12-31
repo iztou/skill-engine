@@ -1,0 +1,2710 @@
+[
+  {
+    "id": "H11001-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "这批打印标签每两行是一组，空白行只用来隔开箱子。写个 Python 小程序读成按箱分组的列表，遇到落单的一行就报告行号。",
+    "skill": "python-expert",
+    "disabled": "python-expert"
+  },
+  {
+    "id": "H11002-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "For our guide to Persian penmanship, set the front cover and a practice lesson together as an open digital spread. The page order and exercises should suit right-to-left readers. Preserve the Latin model numbers on the brushes.",
+    "label": "双向文字排版",
+    "skill": "digital-eguide",
+    "stale": "双向文字排版"
+  },
+  {
+    "id": "H11003-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "I'd like to expose the mock tide table as an MCP server for several clients. Sketch a working TypeScript SDK implementation that accepts a harbour name and a date and only returns matching entries.",
+    "label": "通用 MCP 服务开发",
+    "skill": "mcp-builder",
+    "stale": "通用 MCP 服务开发"
+  },
+  {
+    "id": "H11004-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "我想把杂志里的单位换算规范写成一份 SoloEnt 技能，交付技能文件和示例。另外把已有的错别字词典连接器包装成 WorkBuddy 插件，给插件目录和清单就够了。",
+    "targets": [
+      {
+        "label": "Cline / SoloEnt 技能",
+        "skill": "create-skill"
+      },
+      {
+        "label": "WorkBuddy 插件",
+        "skill": "plugin-creator"
+      }
+    ]
+  },
+  {
+    "id": "H11005-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我把茶包先放进空杯再加水，为什么有时茶包浮在水面，轻轻压一下就沉下去了？"
+  },
+  {
+    "id": "H11006-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "我在写博物馆教育的文献综述。附的六篇论文都测了参观后的记忆，帮我按即时回忆和延迟回忆梳理各自的实验设计，指出哪些结论有对照组支持。",
+    "skill": "academic-researcher"
+  },
+  {
+    "id": "H11007-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "还伞时所有格子都满了，屏幕接下来该怎么走？画一版带回退路径的线框图。",
+    "skill": "ux-designer"
+  },
+  {
+    "id": "H11008-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "校对下这张展签。第二句的两个“它”指代有点乱，方言留着。",
+    "skill": "editor"
+  },
+  {
+    "id": "H11009-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "这次调试字幕偏移就先到这里。我把日志和改动摘要贴在下面，请整理成给下一个会话继续开发的项目交接文档，列明试过没用的办法。",
+    "label": "编写项目交接文档",
+    "skill": "handoff",
+    "stale": "编写项目交接文档"
+  },
+  {
+    "id": "H11010-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "In a PixiJS v8 map, the room can be rotated as well as zoomed. I have the world matrix and a point in screen space. Show the inverse transform to get the tile coordinates, including a negative origin.",
+    "skill": "pixijs-math"
+  },
+  {
+    "id": "H11011-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I want a Rust iterator that borrows pipe-separated fields directly from the row buffer. How should the lifetimes work?",
+    "skill": "rust-best-practices"
+  },
+  {
+    "id": "H11012-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Could you separate the quoted words from the narrator in this sentence for a child practising reading aloud? “Wait,” whispered Lee, “the squirrel is coming back.”"
+  },
+  {
+    "id": "H11013-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "烤盘是 30 厘米见方，饼干直径 6 厘米，横竖排整齐，每两块之间至少留 1 厘米，边上不留空。一盘放得下几块？"
+  },
+  {
+    "id": "H11014-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "修复旧招牌的五个步骤，我想做成每步一屏的 HTML 演示，像翻一本设计杂志那样有细线分栏和大页码。台上的人用键盘前后翻，台下用手机手势也能跟上。",
+    "label": "键盘、滚轮与触摸导航",
+    "skill": "html-ppt-taste-editorial"
+  },
+  {
+    "id": "H11015-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "用我们已有的 Slidev 讲稿格式补三页 Markdown，演示堆排序时让数组交换和对应的代码行分步亮起来，备注里留讲解节奏。",
+    "skill": "slidev"
+  },
+  {
+    "id": "H11016-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "The editor joining our podcast team should be able to render a five-second fixture on day one. Use this repository snapshot to write a developer onboarding guide, including where to change the shape of a fade.",
+    "skill": "understand-onboard",
+    "disabled": "understand-onboard"
+  },
+  {
+    "id": "H11017-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Can you give me a four-line riddle for a treasure hunt where the answer is the pocket of a winter coat? Don't use the word pocket."
+  },
+  {
+    "id": "H11018-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "At work I keep hearing \"we'll take this offline\" in a video call. Do I need to leave the call now, or are they saying they'll discuss the topic later?"
+  },
+  {
+    "id": "H11019-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "A museum label says “on loan from the town hall”. Who lent the vase to whom, and does it sound like a permanent gift?"
+  },
+  {
+    "id": "H11020-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our Bristol desk and our Sydney desk run different midnight routines. Migrate these Hermes Agent fixtures to an importable OpenBot zip that preserves each editor's notes and schedule but skips workspace photos.",
+    "label": "迁移 Hermes Agent",
+    "skill": "openbot-export"
+  },
+  {
+    "id": "H11021-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "设计组想在 Qoder 里给新同事分发一套配色检查插件。已有可运行的查色命令和示例色板，你能把它们连带图标说明封装起来吗？先看清单和文件树。",
+    "label": "Qoder 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11022-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "I have six glazes to present at a ceramics showcase. Please create a print-journal style HTML deck, one glaze per page, controlled with keys or touch swipes. Our curator also needs a standalone static preview of the six pages arranged on one A3 proof.",
+    "targets": [
+      {
+        "label": "键盘、滚轮与触摸导航",
+        "skill": "html-ppt-taste-editorial"
+      },
+      {
+        "label": "静态预览示例",
+        "skill": "html-ppt-taste-editorial"
+      }
+    ]
+  },
+  {
+    "id": "H11023-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My Italian cousins are staying over. How would I tell them informally in Italian to leave their boots on the mat because I've just waxed the floor?"
+  },
+  {
+    "id": "H11024-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "“夏天的雨一阵一阵的”里有几个“一”要变调？给我标出整句实际读出来的拼音。"
+  },
+  {
+    "id": "H11025-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "A supplier wrote \"lead time is three working days from approval\". If we approve on Friday and the count starts the following day, which weekday is day three? Assume a Monday to Friday week."
+  },
+  {
+    "id": "H11026-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "我把复现用的小仓库结构贴在下面了。需要一份 pnpm 的工作区配置集中声明共享依赖版本，还要单独一份 turbo.json 把生成字典和编译安排到正确的任务顺序。",
+    "targets": [
+      {
+        "skill": "turborepo"
+      },
+      {
+        "skill": "pnpm"
+      }
+    ]
+  },
+  {
+    "id": "H11027-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "In the Open Design sample project, the little wind-up duck is still a loose set of animation sheets. Show me how to package it as a built-in pet and where its preview belongs in the project's asset layout.",
+    "label": "Open Design 宠物集成",
+    "skill": "hatch-pet"
+  },
+  {
+    "id": "H11028-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "写个 Python 生成器，逐行读这类超长字幕日志，相邻且说话人相同的片段合并输出。中间隔了三秒以上就得另起一段。",
+    "skill": "python-expert"
+  },
+  {
+    "id": "H11029-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "These are unrelated demos for our workshop. Diagnose why the sample MCP service won't show up in DeepSeek TUI from this trace, and scaffold a ZCode plugin for the existing rhyme command with a local marketplace entry.",
+    "targets": [
+      {
+        "label": "DeepSeek TUI 配置与调试",
+        "skill": "mcp-builder"
+      },
+      {
+        "label": "ZCode 插件",
+        "skill": "plugin-creator"
+      }
+    ]
+  },
+  {
+    "id": "H11030-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "海报已经签样，下一步要把成品交给下游桌面排版应用。请拿虚构的文件路径演示移交包和导出目标在 manifest 里的记录，停在实际传输前。",
+    "label": "将成品交给下游应用",
+    "skill": "handoff"
+  },
+  {
+    "id": "H11031-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "“单间 280，双人间 360，加床 80”这张价目表里能看出双人间是按人收费还是按房收费吗？"
+  },
+  {
+    "id": "H11032-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这张 PixiJS v8 星图上有很多挨得很近的小圆点。点空白处应该收起详情，点星星只打开对应的卡片。示范一下命中区域和事件冒泡怎么设。",
+    "skill": "pixijs-events"
+  },
+  {
+    "id": "H11033-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "帮我把这些门牌按楼层从低到高排，同层按户号排。3-1202、3-901、3-1104、3-903，前面的 3 是楼号。"
+  },
+  {
+    "id": "H11034-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "We're splitting our migration rehearsal by studio. The puppetry group uses Grok Bot and needs an OpenBot file that keeps the puppet avatars together with their dialogue. Radio production has Hermes Agent and needs a separate import zip for OpenBot that retains recurring sound checks.",
+    "targets": [
+      {
+        "label": "迁移 Grok Bot",
+        "skill": "openbot-export"
+      },
+      {
+        "label": "迁移 Hermes Agent",
+        "skill": "openbot-export"
+      }
+    ]
+  },
+  {
+    "id": "H11035-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Our bicycle repair co-op wants to reach delivery fleets. Give the directors a market entry strategy with a pilot and expansion criteria, and give the website team finished landing page copy for the first fleet offer.",
+    "targets": [
+      {
+        "skill": "strategy-advisor"
+      },
+      {
+        "skill": "content-writer"
+      }
+    ]
+  },
+  {
+    "id": "H11036-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "想练习听懂英语里的楼层说法。英国朋友说她住在 first floor，电梯里有 G、1、2，我从街上进去要上几层？"
+  },
+  {
+    "id": "H11037-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "My brass plaque needs to stretch horizontally while the rivets stay round. Could you code that with NineSliceSprite in PixiJS 8?",
+    "skill": "pixijs-scene-sprite"
+  },
+  {
+    "id": "H11038-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "冰箱里只剩豆腐、番茄和一把冻玉米，想拿它们做一碗拌面浇头，怎么做能少洗个锅？"
+  },
+  {
+    "id": "H11039-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The subtitles read \"[muffled chatter]\" during the station scene. Is that something a character says, or a description of the sound?"
+  },
+  {
+    "id": "H11040-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "“骑车过去也就一盏茶的工夫”用自然的英语口语怎么说？不用保留茶这个比喻。"
+  },
+  {
+    "id": "H11041-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "把这串名字按出现顺序去重，保留第一次的写法，英文字母不分大小写。Mia、老戴、MIA、戴叔、老戴、Mia Chen、戴叔。"
+  },
+  {
+    "id": "H11042-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这段 Go 的货架编号解析器要搬到 Rust。照着附的输入输出保留前导零、错误偏移量和空字段的行为，接口改成惯用的 Result。",
+    "skill": "rust-port"
+  },
+  {
+    "id": "H11043-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Which city festivals set aside time with less noise? Compare three examples in a research brief, backing each up with links to the festival and an outside source. Separately, compose an email asking our venue about rooms that might work for us.",
+    "targets": [
+      {
+        "skill": "deep-research"
+      },
+      {
+        "skill": "email-drafter"
+      }
+    ]
+  },
+  {
+    "id": "H11044-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "My LLM wiki on clock restoration has hundreds of notes, many without backlinks. Map it as an interactive graph of people, tools and processes, grouped by technique. Include plausible relationships that aren't explicit links.",
+    "skill": "understand-knowledge"
+  },
+  {
+    "id": "H11045-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Could you make a WorkBuddy plugin from these two existing invoice formatting skills? I'd like the sample plugin package to include their shared lookup connector and a short menu entry for each.",
+    "label": "WorkBuddy 插件",
+    "skill": "plugin-creator",
+    "stale": "WorkBuddy 插件"
+  },
+  {
+    "id": "H11046-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Can you draft a Vite plugin that makes the list of local demo themes available as a virtual module in development and in the production bundle? The filenames in the fixture are enough.",
+    "skill": "vite"
+  },
+  {
+    "id": "H11047-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "How do I expose a local drawing prompt generator as a DeepSeek TUI extension? Draft the plugin skeleton and its activation notes using a dummy program name in place of the executable.",
+    "label": "DeepSeek 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11048-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "给我一个 Rust 的小模块，把时码解析成有明确错误类型的帧号。还要一篇面向字幕外包人员的使用说明，教他们怎么读程序输出的三种异常，不需要懂代码。",
+    "targets": [
+      {
+        "skill": "rust-best-practices"
+      },
+      {
+        "skill": "technical-writer"
+      }
+    ]
+  },
+  {
+    "id": "H11049-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "What's a good chart for a year's museum footfall by weekday? I need closures to look different from quiet days.",
+    "skill": "visualization-expert"
+  },
+  {
+    "id": "H11050-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Put the accents back into this French shopping list. cafe moulu, the vert, creme fraiche, ble complet."
+  },
+  {
+    "id": "H11051-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这家唱片行在 Open Design 项目里已经有 DESIGN.md 和现成的色板。照它们设计并实现试听页面，让曲目、转速和试听进度在窄屏也有层次。",
+    "label": "Open Design 工程适配",
+    "skill": "frontend-design"
+  },
+  {
+    "id": "H11052-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "A ferry ticket has two half-moon notches and rounded outer corners. Could you draw that silhouette with Graphics in PixiJS 8 so the fare picker can fill the same vector outline in several colours?",
+    "skill": "pixijs-scene-graphics"
+  },
+  {
+    "id": "H11053-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "先按给的 ride 表结构写一段 SQL 算出早高峰各站的净借车量。运营会上还要一张独立的图表样稿，用附上的样本数演示怎么同时读调入和调出。",
+    "targets": [
+      {
+        "skill": "data-analyst"
+      },
+      {
+        "skill": "visualization-expert"
+      }
+    ]
+  },
+  {
+    "id": "H11054-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我收到的电子邀请函上写“请于开场前一刻钟就座”。首场是 19:05，朋友说七点到正好，按这句话我们几点该坐下？"
+  },
+  {
+    "id": "H11055-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I have two inventory slips. North lists lamp, clamp, stool, tray. South lists stool, lamp, plant. Which items appear on only one slip, and which slip is it?"
+  },
+  {
+    "id": "H11056-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Here's a list for the courier. Put each item on a separate line and remove the prices. Green folder £2, A4 envelope £1.20, 12 red pencils £3."
+  },
+  {
+    "id": "H11057-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The room sheet says “Capacity 60 seated, 90 standing”. Does that mean I can invite 150 people if I leave half the chairs out, or are those separate layouts?"
+  },
+  {
+    "id": "H11058-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "In these six studies, children draw a diagram after hearing a story. Can you write a critical synthesis of the research that distinguishes remembering the story from applying the idea to a new one? Discuss the sampling choices too.",
+    "skill": "academic-researcher"
+  },
+  {
+    "id": "H11059-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "评审建议把订单创建的去重判断挪到事件发出以后。我担心这会改变重试语义，请对着现有流程核实这条意见是否成立，先别采纳。",
+    "skill": "receiving-code-review"
+  },
+  {
+    "id": "H11060-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "桌面标注器用的 gpui-kit。给个小例子，让编辑框失去焦点时把草稿存在当前窗口的实体里，切回窗口能接着打。",
+    "skill": "gpui-kit"
+  },
+  {
+    "id": "H11061-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Our choir has 11 altos and 14 sopranos. We're standing in five equal rows. What's the most even way to distribute both parts in every row?"
+  },
+  {
+    "id": "H11062-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "What does it mean to collate three copies of a five-page handout? Tell me what order the sheets will land in the tray."
+  },
+  {
+    "id": "H11063-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My uncle signs every note \"Yours aye\". Can you explain what that means in modern English without losing the friendly tone?"
+  },
+  {
+    "id": "H11064-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Please explain why a bicycle wheel can look like it's turning the wrong way in a video. A flipbook analogy would help."
+  },
+  {
+    "id": "H11065-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "我们读书会下次谈对话中的轮次切换。根据这五篇论文给一份比较标注方法的文献综述，另外用 Slidev 的 Markdown 写四页能逐步揭示语料例子的讲稿。",
+    "targets": [
+      {
+        "skill": "academic-researcher"
+      },
+      {
+        "skill": "slidev"
+      }
+    ]
+  },
+  {
+    "id": "H11066-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "出版社要求图注在 14 个汉字以内。帮我数一下“夏日下午的老站台和最后一班车”有几个字，引号不算。"
+  },
+  {
+    "id": "H11067-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "同事在群里说 Let's pencil in Friday，周五这个时间算敲定了吗？顺便讲讲 pencil in 的语气。"
+  },
+  {
+    "id": "H11068-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "For the review meeting, map which modules are affected by this patch to our shipping estimator. For my own study, write a separate line-by-line walkthrough of the existing roundToZone function on a boundary value.",
+    "targets": [
+      {
+        "skill": "understand-diff"
+      },
+      {
+        "skill": "understand-explain"
+      }
+    ]
+  },
+  {
+    "id": "H11069-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Every column in this GPUI Kit table already has a sort button. Is the floating sort bar in the mockup consistent with the design rules? I need a layout recommendation for the compact window size.",
+    "skill": "gpui-kit-design-guides"
+  },
+  {
+    "id": "H11070-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "我想把样衣跟单员常用的尺码表核对、色号确认两项现成技能装在同一个千问 Work 专家套件里。帮我设计插件清单和打开套件时能选的命令。",
+    "label": "Qwen Work 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11071-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "做布艺书签要往卡片上抄“书读到哪儿，风就吹到哪儿”。能把它变成繁体字，原来的标点照留吗？"
+  },
+  {
+    "id": "H11072-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这个 SwiftUI 阅读器在分屏时也要保留每一栏的选中页。帮我重写示例中的导航和状态绑定，用当前的系统 API。",
+    "skill": "swiftui-pro"
+  },
+  {
+    "id": "H11073-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I need to restart this conversation without losing the small caps fix. Draft HANDOFF.md from my notes for whoever picks up the font work next. Spell out which two experiments failed and why the third one worked.",
+    "label": "编写项目交接文档",
+    "skill": "handoff"
+  },
+  {
+    "id": "H11074-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Musicians keep assuming our rehearsal rooms rent by the hour. Write pricing-page copy that sells the three sizes in the attached brochure and works the two-hour minimum into the booking call to action.",
+    "skill": "content-writer"
+  },
+  {
+    "id": "H11075-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "请给 Clacky 里的雨量记录站做一版可用的前端页面。想把今日读数作为视觉中心，历史站点和设备备注都能在侧栏展开，给出页面代码。",
+    "label": "Clacky 前端实现",
+    "skill": "frontend-design",
+    "stale": "Clacky 前端实现"
+  },
+  {
+    "id": "H11076-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I have leftover rice, two eggs and half a jar of kimchi. Walk me through a quick breakfast for one with a crispy bottom."
+  },
+  {
+    "id": "H11077-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "下个迭代十个工作日，三名工程师有一人休假四天。根据附上的历史点数和故事清单安排冲刺，注明哪些故事适合作为候补。",
+    "skill": "sprint-planner"
+  },
+  {
+    "id": "H11078-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "请做一张双页电子指南预览，内容是如何用一张纸折信封。正文是阿拉伯语，步骤和跨页阅读顺序都要从右往左，页内的尺寸数字保留原顺序。",
+    "label": "双向文字排版",
+    "skill": "digital-eguide"
+  },
+  {
+    "id": "H11079-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "小组的术语抽签脚本已经写好了。帮我各封装一套 Qoder 插件和 DeepSeek TUI 本地插件，目录和插件清单分别列出来，让两组同事都能自己试。",
+    "targets": [
+      {
+        "label": "Qoder 插件",
+        "skill": "plugin-creator"
+      },
+      {
+        "label": "DeepSeek 插件",
+        "skill": "plugin-creator"
+      }
+    ]
+  },
+  {
+    "id": "H11080-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "千问工作台上想新增一项技能，把旅行社给的自由行清单转成按入住日排列的住宿卡片。给我技能目录草案和触发描述，只有机票的行程应跳过。",
+    "label": "Qwen Work 技能",
+    "skill": "create-skill"
+  },
+  {
+    "id": "H11081-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "When a knitting pattern says \"work even for six rows\", do I need an even number of stitches at that point?"
+  },
+  {
+    "id": "H11082-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "我需要一份能独立启动的通用 MCP 服务示例，用 TypeScript SDK 读模拟车次表。另有个完全不同的本地日历服务，帮我按这段日志给出它在 DeepSeek TUI 里的接入修复方案。",
+    "targets": [
+      {
+        "label": "通用 MCP 服务开发",
+        "skill": "mcp-builder"
+      },
+      {
+        "label": "DeepSeek TUI 配置与调试",
+        "skill": "mcp-builder"
+      }
+    ]
+  },
+  {
+    "id": "H11083-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "Warp 上现有的技能会把菜谱里的温度也当成重量转换。帮我改写技能规则，并设计几条能复现这种误判的样例用来验收。",
+    "label": "Warp 技能迭代",
+    "skill": "create-skill",
+    "stale": "Warp 技能迭代"
+  },
+  {
+    "id": "H11084-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "If I read the chapters in this order, which numbers am I missing between 1 and 12? 1, 3, 4, 6, 7, 7, 8, 10, 12. Point out repeats too."
+  },
+  {
+    "id": "H11085-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "Open Design 的演示里要内置一只睡在茶罐里的小貂。照着给出的宠物帧表做集成和预览的离线样例，说明打包结构。",
+    "label": "Open Design 宠物集成",
+    "skill": "hatch-pet",
+    "stale": "Open Design 宠物集成"
+  },
+  {
+    "id": "H11086-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I want a Qwen Work expert plugin for festival volunteers. Package the supplied lost-property and visitor-directions skills under one menu with short commands and a sample manifest.",
+    "label": "Qwen Work 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11087-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "草莓蜗牛朝左爬的时候壳偏了一格。这只桌面宠物是给 Codex 用的，能对照第三版的八向帧表检查素材，给一份修复后的打包布局吗？",
+    "label": "Codex 宠物打包",
+    "skill": "hatch-pet"
+  },
+  {
+    "id": "H11088-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "咖啡店黑板上写 decaf available，意思是所有饮料都不含咖啡因，还是可以另选？给我一句点单时确认的英语。"
+  },
+  {
+    "id": "H11089-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "How do the authors in this packet support their claims about conversations on park benches? Write a scholarly review contrasting interview evidence with direct observation. Credit each paper using APA citations.",
+    "skill": "academic-researcher",
+    "disabled": "academic-researcher"
+  },
+  {
+    "id": "H11090-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Hold a cereal box up to a mirror and the lettering flips, yet the top of the box is still at the top. What could I demonstrate with the box to explain this to my niece?"
+  },
+  {
+    "id": "H11091-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "招待会上印着“凭券入场，每券限一位成人，可携一名学龄前儿童”。我和妹妹带一个四岁孩子去，需要几张券？"
+  },
+  {
+    "id": "H11092-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "六周后要把校图书馆两层旧刊搬进临时馆，闭馆最多两天。拆一下项目进度，标出清点、贴标、运输和重开各自的前置条件和验收节点。",
+    "skill": "project-planner"
+  },
+  {
+    "id": "H11093-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "18 家门店有的每天卖几百杯，有的只卖十几杯。给区域经理看各店饮品结构变化用什么图比较公平？画个示意，标清分母和时间范围。",
+    "skill": "visualization-expert"
+  },
+  {
+    "id": "H11094-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "In \"I used to get up early\" and \"I'm used to getting up early\", which person would find an early alarm easy now?"
+  },
+  {
+    "id": "H11095-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "需要一份编辑风 HTML 幻灯片静态预览，给不方便进放映模式的策展人看。把“岩层的颜色”拆成三张宽屏画面，标题留白多一些。",
+    "label": "静态预览示例",
+    "skill": "html-ppt-taste-editorial",
+    "stale": "静态预览示例"
+  },
+  {
+    "id": "H11096-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "这个 Vue 管理台要两段可以分别复用的示例。用 Pinia 保存仓库筛选和最近查看记录，再写一套 Vue Router 4 的离开守卫，表单未存时由用户决定是否放弃。",
+    "targets": [
+      {
+        "skill": "pinia"
+      },
+      {
+        "skill": "vue-router-best-practices"
+      }
+    ]
+  },
+  {
+    "id": "H11097-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "汉字“赢”我老写成“嬴”，有没有一眼就能记住中间区别的口诀？"
+  },
+  {
+    "id": "H11098-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "这段餐饮协调会录音稿要出两份东西。内部留一份带负责人和时限的纪要，另外给供餐方起草一封确认素食份数和送餐窗口的邮件，先给我看草稿。",
+    "targets": [
+      {
+        "skill": "meeting-notes"
+      },
+      {
+        "skill": "email-drafter"
+      }
+    ]
+  },
+  {
+    "id": "H11099-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Our print quote shows 40 sheets printed on both sides, two booklet pages on each side. How many numbered pages is that before we account for blanks?"
+  },
+  {
+    "id": "H11100-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "读小说碰到“次日破晓”接着是“是夜”，这两个时间算同一天吗？假设第一天是周一。"
+  },
+  {
+    "id": "H11101-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "快递盒标的内径是 42×30×5 厘米，画框连护角是 41×31×4，按边对齐平放能不能装下？"
+  },
+  {
+    "id": "H11102-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "连锁修鞋店的商场柜台客流在跌，写字楼上门收件试点有复购。给一份未来两年渠道战略建议，说清哪些市场值得先投入，怎么判断扩张时机。",
+    "skill": "strategy-advisor"
+  },
+  {
+    "id": "H11103-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "附的 Vue 日期区间组件是受控的。我想补几条组件测试，模拟用户先选结束日、再改开始日，断言向父级发出的值和错误提示，提供挂载代码。",
+    "skill": "vue-testing-best-practices"
+  },
+  {
+    "id": "H11104-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "现有的藏头诗生成命令要放进 ZCode 本地试用市场。帮我搭一个插件样例，给出清单、市场条目和首次试用说明。",
+    "label": "ZCode 插件",
+    "skill": "plugin-creator",
+    "stale": "ZCode 插件"
+  },
+  {
+    "id": "H11105-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Can you plan a profiling pass on this PixiJS 8 timeline? Draw calls triple when I expose the clip handles. I want measurements that would separate texture switching from extra geometry before we optimize.",
+    "skill": "pixijs-performance"
+  },
+  {
+    "id": "H11106-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "供应商的布料卡上写着“8×12 cm，横放”。把这个尺寸改写成“宽多少毫米、高多少毫米”的形式，我要抄到样品盒上。"
+  },
+  {
+    "id": "H11107-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "The archivists who missed today's meeting need minutes listing the relocation decisions and who took each job. The movers have a different request, a project schedule with milestones and weekly dependencies. Use the transcript for both.",
+    "targets": [
+      {
+        "skill": "meeting-notes"
+      },
+      {
+        "skill": "project-planner"
+      }
+    ]
+  },
+  {
+    "id": "H11108-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "文件里写首次导出后不要改扩展名。如果我把“山景.png”改成“山景-秋天.png”，扩展名有没有变？"
+  },
+  {
+    "id": "H11109-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "亲戚聚餐有三位不吃葱。菜单是葱油饼、拍黄瓜、蒸南瓜、葱爆牛肉和白米饭，按菜名能确定含葱的有哪些？"
+  },
+  {
+    "id": "H11110-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Could you write a streaming Python function that pairs each START record with the next STOP for the same loom? The input is interleaved, so I also need unpaired IDs returned at the end.",
+    "skill": "python-expert"
+  },
+  {
+    "id": "H11111-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "展厅有份只读的模拟展柜目录。开发一个 MCP 服务，允许按年代和材质检索，返回展柜编号和简介，给出 TypeScript SDK 的最小服务端实现。",
+    "label": "通用 MCP 服务开发",
+    "skill": "mcp-builder"
+  },
+  {
+    "id": "H11112-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Can you give these portraits of night workers the look of a Sunday supplement? I'd like the HTML presentation to put the folio number in each outer margin, with arrow keys on a laptop and swipe navigation on phones.",
+    "label": "键盘、滚轮与触摸导航",
+    "skill": "html-ppt-taste-editorial"
+  },
+  {
+    "id": "H11113-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Can you turn these diary entries from our pottery residency into a blog post for first-time visitors? Lead with the cracked kiln shelf and keep the captions in the potter's own voice.",
+    "skill": "content-creator"
+  },
+  {
+    "id": "H11114-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Please turn this 24-hour departure list into 12-hour times with am and pm, keeping the same order. 00:05, 12:40, 17:25, 23:58."
+  },
+  {
+    "id": "H11115-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Our Open Design seed project ships a DESIGN.md with colours for each rail line. Implement a polished front end for the station finder using those tokens and the existing type scale.",
+    "label": "Open Design 工程适配",
+    "skill": "frontend-design",
+    "stale": "Open Design 工程适配"
+  },
+  {
+    "id": "H11116-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Design and implement a distinctive brand identity for the front page of our Claude Code ceramics shop. Separately, lay out a two-page digital care guide with the cover fixed to the left and washing instructions on the right.",
+    "targets": [
+      {
+        "label": "Claude Code 品牌视觉",
+        "skill": "frontend-design"
+      },
+      {
+        "label": "固定左侧封面",
+        "skill": "digital-eguide"
+      }
+    ]
+  },
+  {
+    "id": "H11117-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Please typeset a Hebrew calligraphy lesson as a digital guide spread, pairing it with the cover. Plan for a right-to-left reader starting at the title and moving through the exercises, but keep nib sizes like 2.5 mm intact.",
+    "label": "双向文字排版",
+    "skill": "digital-eguide"
+  },
+  {
+    "id": "H11118-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "说明卡上写书脊朝外、书口朝里，书口具体是哪一边？我正在摆一套线装书。"
+  },
+  {
+    "id": "H11119-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "厂里寄来面料小样的说明，写“经向缩水 3%，纬向缩水 1%”。原长 2 米、宽 1 米，长边沿经向，洗后约多大？"
+  },
+  {
+    "id": "H11120-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Two tools would help with this seed bank sample. Write a Python iterator to read the fixed-width envelope labels, and supply a separate SQL query against the existing ledger to find lots with no location.",
+    "targets": [
+      {
+        "skill": "data-analyst"
+      },
+      {
+        "skill": "python-expert"
+      }
+    ]
+  },
+  {
+    "id": "H11121-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "把“请在门铃响完之后再说话”翻成日语，提示语放在民宿对讲机上，语气客气一点。"
+  },
+  {
+    "id": "H11122-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "拍照时说的横构图和竖构图，跟把手机里的相片转 90 度是一回事吗？举个拍大树的例子。"
+  },
+  {
+    "id": "H11123-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The instructions for my flat-pack shelf refer to the finished edge of a panel. How do I spot it if one long side is painted and the other is rough?"
+  },
+  {
+    "id": "H11124-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Could you package the existing palette linter twice? The WorkBuddy team wants a plugin that includes the supplied connector, and the ZCode team needs its own plugin and a test marketplace entry. Keep the bundles separate.",
+    "targets": [
+      {
+        "label": "WorkBuddy 插件",
+        "skill": "plugin-creator"
+      },
+      {
+        "label": "ZCode 插件",
+        "skill": "plugin-creator"
+      }
+    ]
+  },
+  {
+    "id": "H11125-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "本地的拼音 MCP 服务在独立客户端里能查到“重庆”的读音，放到 DeepSeek 终端界面却是空列表。根据这份模拟握手日志帮我找出接入配置哪里不对，给出更正后的片段。",
+    "label": "DeepSeek TUI 配置与调试",
+    "skill": "mcp-builder"
+  },
+  {
+    "id": "H11126-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "给《窗台种薄荷》做个双页电子指南样张吧。封面固定在左页，右边放第一课和采摘小窍门。",
+    "label": "固定左侧封面",
+    "skill": "digital-eguide"
+  },
+  {
+    "id": "H11127-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "A review of a theatre production set off our prop-list skill in Warp. How should we revise its trigger description so only actual stage directions count? Draft a few evaluation cases to catch that confusion.",
+    "label": "Warp 技能迭代",
+    "skill": "create-skill"
+  },
+  {
+    "id": "H11128-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "I'm building a Nuxt directory of public gardens. Give me a server route for the mock opening hours and a page that renders the selected garden on the first request using the route parameter.",
+    "skill": "nuxt",
+    "disabled": "nuxt"
+  },
+  {
+    "id": "H11129-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The postcard says \"wish you were here\" even though it's addressed to two people. How can I make the plural clear when I translate it to Spanish as spoken in Mexico?"
+  },
+  {
+    "id": "H11130-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "新同事下周接手导览音频服务。根据附带的仓库快照写上手指南，从跑通第一个样例到定位音轨拼接的代码入口，安排两项入门练习。",
+    "skill": "understand-onboard"
+  },
+  {
+    "id": "H11131-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our animators rarely get a second commission from the same client. We'd like repeat orders from educational publishers by year three. What strategic position should the studio pursue? Include services worth dropping to make room.",
+    "skill": "strategy-advisor"
+  },
+  {
+    "id": "H11132-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "VitePress 同站有学员和讲师两套手册，左边栏怎么按路径切换？",
+    "skill": "vitepress"
+  },
+  {
+    "id": "H11133-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Change these ticket references to uppercase and keep the hyphens and leading zeros. ab-0007, gk-012b, zz-009a."
+  },
+  {
+    "id": "H11134-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The key to the empty shop arrives on Monday, and nine weeks later our first neighbour should be able to borrow a drill. Build a project timeline around those dates. Include a fallback milestone if the donated tools arrive late.",
+    "skill": "project-planner"
+  },
+  {
+    "id": "H11135-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "We're deciding between a folding cargo bike and a trailer for Saturday deliveries. Help me weigh storage, cobbles, loading time and the occasional 30 kg parcel, then show which choice wins if storage matters most.",
+    "skill": "decision-helper"
+  },
+  {
+    "id": "H11136-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Please review the public API of this Rust geometry crate. Prioritize issues around trait bounds, panic behaviour and leaking implementation types, and give a concrete fix and rationale for each finding.",
+    "skill": "rust-review"
+  },
+  {
+    "id": "H11137-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "What blend mode would make overlapping cyan and yellow sprites behave like printed ink in PixiJS v8?",
+    "skill": "pixijs-blend-modes"
+  },
+  {
+    "id": "H11138-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The venue offered us a smaller hall. Write an email saying yes as long as they leave the upright piano there.",
+    "skill": "email-drafter"
+  },
+  {
+    "id": "H11139-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The ZCode extension for numbering test cases is ready to try in a demo marketplace. Draft the plugin source layout and local marketplace entry with a version and a short usage example. No installation needed.",
+    "label": "ZCode 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11140-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "We need two standalone HTML mockups for different desks at the fair. Make a check-in kiosk served as the project's index.html and a separate catalogue called Makers Lane saved under a kebab-case filename derived from its title.",
+    "targets": [
+      {
+        "label": "项目入口 index.html",
+        "skill": "web-prototype"
+      },
+      {
+        "label": "按作品名输出 HTML",
+        "skill": "web-prototype"
+      }
+    ]
+  },
+  {
+    "id": "H11141-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My laptop shows book.pdf and book (1).pdf. Does the number alone tell me whether the second copy has newer content?"
+  },
+  {
+    "id": "H11142-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "新一季的香氛小样要做一份编辑风网页幻灯片静态预览，四页就能看完。官网订阅页还缺一组独立销售文案，包括标题、试香理由和加入按钮文字。",
+    "targets": [
+      {
+        "label": "静态预览示例",
+        "skill": "html-ppt-taste-editorial"
+      },
+      {
+        "skill": "content-writer"
+      }
+    ]
+  },
+  {
+    "id": "H11143-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The slide template says 16 by 9, but my diagram export is 1600 by 900 pixels. Do the shapes match, or will we get bars along the edges?"
+  },
+  {
+    "id": "H11144-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "拼图卖家说尺寸是 27 × 19 英寸，我想在桌上留位置，换算成厘米大概多大？"
+  },
+  {
+    "id": "H11145-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "What does \"understudy\" mean in a theatre cast list, and is that the person I'll definitely see on stage tonight?"
+  },
+  {
+    "id": "H11146-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "The iPad and Android prototypes don't share code. Give me a SwiftUI split view for browsing saved walks and, separately, a performant Expo list for the Android team to scroll through trail photos.",
+    "targets": [
+      {
+        "skill": "swiftui-pro"
+      },
+      {
+        "skill": "vercel-react-native-skills"
+      }
+    ]
+  },
+  {
+    "id": "H11147-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "PixiJS 8 的展台地图要交两份演示。无障碍验收看键盘逐个访问展位和读屏名称，视觉组要另一份用 BitmapText 实时显示各馆剩余名额的样例。",
+    "targets": [
+      {
+        "skill": "pixijs-accessibility"
+      },
+      {
+        "skill": "pixijs-scene-text"
+      }
+    ]
+  },
+  {
+    "id": "H11148-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Can you make up three short sentences for my English class that use the word light in three different senses? Keep the vocabulary simple."
+  },
+  {
+    "id": "H11149-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Can you assemble a migration zip that lets OpenBot import the fictional nature guides from Hermes Agent with their schedules and memories? For our demo machine we also need a Codex pet bundle made from the otter art, with eight-way movement.",
+    "targets": [
+      {
+        "label": "迁移 Hermes Agent",
+        "skill": "openbot-export"
+      },
+      {
+        "label": "Codex 宠物打包",
+        "skill": "hatch-pet"
+      }
+    ]
+  },
+  {
+    "id": "H11150-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "The ferry takes 45 minutes and the island clock is an hour ahead. If we leave at 9:35 our time, what local time should I tell my aunt to meet us?"
+  },
+  {
+    "id": "H11151-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "PixiJS v8 里只给背景画廊套模糊滤镜怎么写？边上别露出一圈透明带。",
+    "skill": "pixijs-filters",
+    "disabled": "pixijs-filters"
+  },
+  {
+    "id": "H11152-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "我想看同一份旧书估价表的两版前端实现。一版放进 Open Design 示例项目，沿用现有设计系统。另一版给 Clacky，从空白页做出适合手机拍照录入的界面。两份代码要能分开看。",
+    "targets": [
+      {
+        "label": "Open Design 工程适配",
+        "skill": "frontend-design"
+      },
+      {
+        "label": "Clacky 前端实现",
+        "skill": "frontend-design"
+      }
+    ]
+  },
+  {
+    "id": "H11153-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "团队文档里说“这个 PR 已经合并”，同事却说用户还看不到改动。能用通俗的话讲讲合并和上线隔了什么吗？"
+  },
+  {
+    "id": "H11154-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "钢琴入门课本上提到“休止符”，它和一小节最后那根竖线有什么不同？我刚学识谱。"
+  },
+  {
+    "id": "H11155-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "软件提示“仅在本次会话有效”。我关掉聊天窗口，另开一段对话，刚才选的字号还会沿用吗？只按这句提示的字面意思解释。"
+  },
+  {
+    "id": "H11156-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "开发者总把拼接任务的 job_id 当成文件下载地址。根据这份接口定义写一节 API 参考，带上从提交到取回结果的完整示例和失败响应。",
+    "skill": "technical-writer"
+  },
+  {
+    "id": "H11157-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "同一份样刊验收规则要给两拨人用。请分别写出千问 Work 和 Cline 能用的技能目录与 SKILL.md，前者附中文触发样例，后者把版次对照表放在包里。",
+    "targets": [
+      {
+        "label": "Qwen Work 技能",
+        "skill": "create-skill"
+      },
+      {
+        "label": "Cline / SoloEnt 技能",
+        "skill": "create-skill"
+      }
+    ]
+  },
+  {
+    "id": "H11158-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "想给外公的老相册标亲属关系。照片里是我亲姐姐的丈夫，从外公的视角标“外孙女婿”合适吗？"
+  },
+  {
+    "id": "H11159-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "The date formatter is ready for packaging. Draft a tsdown config that emits both module flavours and types, plus a VitePress theme config for the bilingual docs site with independent sidebars.",
+    "targets": [
+      {
+        "skill": "tsdown"
+      },
+      {
+        "skill": "vitepress"
+      }
+    ]
+  },
+  {
+    "id": "H11160-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "帮我起草一封给场地负责人的邮件，问问周四搭台时有没有货梯、能借多少把折椅，还有道具车能停在哪个入口。",
+    "skill": "email-drafter",
+    "disabled": "email-drafter"
+  },
+  {
+    "id": "H11161-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "这套共享琴房的示例代码要拿来交接。业务同事想点开流程图看预约违约怎么算，刚入职的工程师需要一份能从环境搭建走到第一个本地订单的入门指南。分开出两份。",
+    "targets": [
+      {
+        "skill": "understand-domain"
+      },
+      {
+        "skill": "understand-onboard"
+      }
+    ]
+  },
+  {
+    "id": "H11162-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "Vue Router 4 的工单详情从 /tickets/18 跳到 /tickets/19 会复用组件。如何在参数变化前询问是否放弃未保存的批注，取消时停在原页面？",
+    "skill": "vue-router-best-practices"
+  },
+  {
+    "id": "H11163-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Please make minutes out of this messy conversation with our accessibility panel. Capture dissent on the opening hours even though the vote passed, and put names and deadlines beside agreed actions.",
+    "skill": "meeting-notes"
+  },
+  {
+    "id": "H11164-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "One sailing on this ferry feed can disappear and then be reinstated. Give developers a getting-started tutorial that follows a real-looking example through those changes, with the fields they'd inspect at each step.",
+    "skill": "technical-writer"
+  },
+  {
+    "id": "H11165-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "I need two reusable PixiJS v8 samples for a festival map. One should preload icon bundles by village, with a progress callback. The other should draw a scalloped badge as a vector path without loading an image.",
+    "targets": [
+      {
+        "skill": "pixijs-assets"
+      },
+      {
+        "skill": "pixijs-scene-graphics"
+      }
+    ]
+  },
+  {
+    "id": "H11166-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "把下面的 C++ 文件名排序器按原有比较规则移植到 Rust。仓库里另有一份同事写的 Rust 路径模块，帮我单独审一遍 API、错误处理和所有权，按风险列改进意见。",
+    "targets": [
+      {
+        "skill": "rust-port"
+      },
+      {
+        "skill": "rust-review"
+      }
+    ]
+  },
+  {
+    "id": "H11167-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "The same acorn mascot is going in two places. Prepare a version 3 desktop pet layout for Codex with its movement sheets, plus a separate built-in pet bundle for our Open Design demo, including its preview assets.",
+    "targets": [
+      {
+        "label": "Codex 宠物打包",
+        "skill": "hatch-pet"
+      },
+      {
+        "label": "Open Design 宠物集成",
+        "skill": "hatch-pet"
+      }
+    ]
+  },
+  {
+    "id": "H11168-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our indie cinema's website in Claude Code still looks generic. Give us a visual identity we can try on the programme page. Work a ticket-stub motif into the front end and use typography to distinguish matinees.",
+    "label": "Claude Code 品牌视觉",
+    "skill": "frontend-design"
+  },
+  {
+    "id": "H11169-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Write the PixiJS 8 shader setup for a circular radar sweep with a soft trailing edge. I have the quad already. Include both GPU backends and the typed uniform for the sweep angle.",
+    "skill": "pixijs-custom-rendering"
+  },
+  {
+    "id": "H11170-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "For our talk about a postal route, give each stop one HTML slide with the typography of a print magazine. Let me advance from the podium by keyboard and let tablet readers flick through the same deck by touch.",
+    "label": "键盘、滚轮与触摸导航",
+    "skill": "html-ppt-taste-editorial",
+    "stale": "键盘、滚轮与触摸导航"
+  },
+  {
+    "id": "H11171-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "给“鹿、桥、雨、玻璃”四个词编个两句的小故事，哄孩子收玩具用，结尾让小鹿找到家。"
+  },
+  {
+    "id": "H11172-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Do we need this much machinery for a file reader? Look for removable indirection across the entire repository snapshot. I'd like a ranked list of simplifications, showing what's safe to delete or swap for native features and where it lives.",
+    "skill": "ponytail-audit"
+  },
+  {
+    "id": "H11173-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "这张火车座位条写着“07 车 12F 靠窗”，逐项帮我解释给第一次坐高铁的爷爷听。"
+  },
+  {
+    "id": "H11174-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My notes are in a plain text file. If I rename it to minutes.pdf, will that turn it into a PDF other people can open in a reader? Give me the basic idea in two sentences."
+  },
+  {
+    "id": "H11175-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "I can see us switching between past and present in the grant abstract below. Could you copyedit it, fixing those shifts and unclear references while preserving the project names and word limit?",
+    "skill": "editor",
+    "disabled": "editor"
+  },
+  {
+    "id": "H11176-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "给巡检表的待查、正常、异常各写一个 UnoCSS shortcut，把图标和前景背景色配好。",
+    "skill": "unocss"
+  },
+  {
+    "id": "H11177-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Our desktop layout app is the downstream destination for the finished atlas. Mock up the handoff package and the updated manifest for this approved spread. Stop short of actually transferring it.",
+    "label": "将成品交给下游应用",
+    "skill": "handoff",
+    "stale": "将成品交给下游应用"
+  },
+  {
+    "id": "H11178-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "React 的 FilePicker 已经有八个布尔属性控制预览、操作条和占位。重新设计成可以自由组合的子组件 API，展示两个用法就行。",
+    "skill": "vercel-composition-patterns"
+  },
+  {
+    "id": "H11179-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "帮我起草给印厂的邮件。首批折页的压痕偏了两毫米，希望对方先留十张样，下午一起核对，不要在信里认定是哪边的问题。",
+    "skill": "email-drafter"
+  },
+  {
+    "id": "H11180-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "读一下这份租赁系统的样例源码，把押金收取、续租、提前还车和退款背后的业务规则提出来，做成能点开看分支条件的领域流程图。",
+    "skill": "understand-domain"
+  },
+  {
+    "id": "H11181-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这段排练讨论里改了三次开场顺序。整理成会议纪要，列出最终顺序、还要问场地方的事，以及谁承诺几点前回音。",
+    "skill": "meeting-notes"
+  },
+  {
+    "id": "H11182-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "秒针有时候一顿就落后好几格。PixiJS 8 里能给我写个按真实时间走的 ticker 回调吗？",
+    "skill": "pixijs-ticker"
+  },
+  {
+    "id": "H11183-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Look at this Next.js route for a cookbook and propose a performance patch. The recipe and the list of suggested sides are fetched in series, and the entire page hydrates just for one favourite button.",
+    "skill": "vercel-react-best-practices"
+  },
+  {
+    "id": "H11184-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our urban gardens talk goes to a printer for review. Produce an editorial HTML deck as a static preview with four widescreen pages, serif titles and one spot colour. They need to see every page without playing it.",
+    "label": "静态预览示例",
+    "skill": "html-ppt-taste-editorial"
+  },
+  {
+    "id": "H11185-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "代购篮里同一个 SKU 可能是两个人托我买的。Pinia 里按委托人分组的 getter 怎么写？",
+    "skill": "pinia"
+  },
+  {
+    "id": "H11186-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Use these story estimates and the rota to plan a one-week sprint for a team sharing support duty. Name a sprint goal and show which items we should carry over if capacity drops by a day.",
+    "skill": "sprint-planner",
+    "disabled": "sprint-planner"
+  },
+  {
+    "id": "H11187-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "scan_log(parcel_id,hub,scanned_at) 里，只有一次扫码的包裹先剔掉，剩下的按站点算首末扫码间隔的中位数。帮我写 SQL。",
+    "skill": "data-analyst"
+  },
+  {
+    "id": "H11188-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "帮我把这份配音选角会议的聊天记录整理成内部纪要，标明已经定下来的角色、需要补录的试音和谁负责联系候选人。",
+    "skill": "meeting-notes",
+    "disabled": "meeting-notes"
+  },
+  {
+    "id": "H11189-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "展厅导览上写的“原作局部”是不是指原画裁下来了一小块？我没看懂图注。"
+  },
+  {
+    "id": "H11190-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "This PixiJS v7 sample creates a renderer and draws a row of coins. Rewrite it for v8, including the new initialization order and the new way to fill a shape.",
+    "skill": "pixijs-migration-v8",
+    "disabled": "pixijs-migration-v8"
+  },
+  {
+    "id": "H11191-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our Vue 3 app already depends on VueUse. Could you replace the ad hoc window listeners in this sample with composables for tab visibility and inactivity so a hidden tab stops counting reading time?",
+    "skill": "vueuse-functions"
+  },
+  {
+    "id": "H11192-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "从下面的寄存条里只抄出柜号和取件时间，别带其他信息。“东侧服务台，B 区 017 柜，黄布袋一只，17 点 45 分取，押金已退。”"
+  },
+  {
+    "id": "H11193-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "想弄明白几个城市是怎么给旧工业区留夜间货运通道的。综合市政文件、当地报道和行业资料做份有来源链接的调研，分清提案和落地措施。",
+    "skill": "deep-research"
+  },
+  {
+    "id": "H11194-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "The React popover is stuck with one trigger. Give me a composable public API with child components for the trigger and the content. I'd also like a Vitest suite for the separate rectangle maths helper below.",
+    "targets": [
+      {
+        "skill": "vercel-composition-patterns"
+      },
+      {
+        "skill": "vitest"
+      }
+    ]
+  },
+  {
+    "id": "H11195-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "朋友问我跑步成绩，我报的是配速 6 分 20 秒。他以为我是只跑了六分钟，怎么一句话说清两者的差别？"
+  },
+  {
+    "id": "H11196-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "零件型号里既有大写字母 O 又有数字 0，电话报给仓库时怎么念才不容易听混？只讲念法。"
+  },
+  {
+    "id": "H11197-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "In our SwiftUI field notebook, opening a second window should show its own trail selection while both windows share recently used tags. Could you show how to scope that state in the sample views?",
+    "skill": "swiftui-pro"
+  },
+  {
+    "id": "H11198-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I have a collection of photos marked portrait, landscape and square. Which label goes with a picture that's 1080 pixels wide and 1350 tall?"
+  },
+  {
+    "id": "H11199-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "帮我设计一个 Rust 迭代器，从借来的字节切片里逐段给出换行位置和原文，调用方能区分空行和读完，正常路径别复制内容。",
+    "skill": "rust-best-practices"
+  },
+  {
+    "id": "H11200-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Where does a call sign travel once a radio operator enters it? Build a clickable knowledge graph from this logbook codebase. I want to explore links among the device reader, the store and the display layer.",
+    "skill": "understand"
+  },
+  {
+    "id": "H11201-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "《早市买香料》要给两个读者群各做一套双页电子指南。阿拉伯语版按从右到左的方式排，简体中文版则始终左页封面、右页入门课。请分别给出两份跨页样稿。",
+    "targets": [
+      {
+        "label": "双向文字排版",
+        "skill": "digital-eguide"
+      },
+      {
+        "label": "固定左侧封面",
+        "skill": "digital-eguide"
+      }
+    ]
+  },
+  {
+    "id": "H11202-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "想在 Cline 里新建一项给手账素材去重的技能，按纸张尺寸和图案编码核对。帮我起草技能说明、目录和一段输入输出示例。",
+    "label": "Cline / SoloEnt 技能",
+    "skill": "create-skill",
+    "stale": "Cline / SoloEnt 技能"
+  },
+  {
+    "id": "H11203-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our import team has ten days in this sprint. Dev covers support for five of them and the schema review falls on day four. Use the story estimates below to set a sprint goal and identify the work we can realistically commit to.",
+    "skill": "sprint-planner"
+  },
+  {
+    "id": "H11204-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "A fabric remnant measures 94 cm by 62 cm. How many 15 cm squares can I cut in straight rows if the seam allowance is already included?"
+  },
+  {
+    "id": "H11205-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "看一下这份合并请求里的队列消费逻辑。按严重程度列出可能重复记账或漏掉重试的代码位置，附上触发条件，先别动代码。",
+    "skill": "code-reviewer"
+  },
+  {
+    "id": "H11206-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "In a conference programme, does \"poster session\" usually mean someone will give a talk, or do I walk around and look at the posters?"
+  },
+  {
+    "id": "H11207-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "I'd like two reusable skills for checking rehearsal call sheets. Draft a Warp version with examples of missed conflicts and a Qwen Work version with a Chinese trigger description. Each team will keep its own skill folder.",
+    "targets": [
+      {
+        "label": "Warp 技能迭代",
+        "skill": "create-skill"
+      },
+      {
+        "label": "Qwen Work 技能",
+        "skill": "create-skill"
+      }
+    ]
+  },
+  {
+    "id": "H11208-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "我们的桌面词典新增离线词包。根据这份界面说明写一页用户手册，把首次导入、切换版本和找不到词包时的提示讲明白。",
+    "skill": "technical-writer",
+    "disabled": "technical-writer"
+  },
+  {
+    "id": "H11209-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "大屏迎宾动画有上千张会打转的金纸，每张颜色事先选定。用 PixiJS 8 写段粒子批量渲染代码，哪些属性该动态上传、金纸落地怎样回收都放进例子里。",
+    "skill": "pixijs-scene-particle-container"
+  },
+  {
+    "id": "H11210-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "术语检查插件现在只能查拼写。附上已经能用的同义词连接器，帮我给这个 WorkBuddy 插件改一版清单，标出连接器在包里的位置。",
+    "label": "WorkBuddy 插件",
+    "skill": "plugin-creator"
+  },
+  {
+    "id": "H11211-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I’m at a bakery and the sign says pain aux raisins. What am I ordering, and how do I say it well enough to be understood?"
+  },
+  {
+    "id": "H11212-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我周四收到了第一束鲜花，订的是隔天一次，总共六次。麻烦按星期几列一下剩下的送花日，我想把不在家的日子圈出来。"
+  },
+  {
+    "id": "H11213-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "报菜名的时候说的“例汤”和“例牌”里的“例”是一个意思吗？用餐馆里的情形解释下。"
+  },
+  {
+    "id": "H11214-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "我想从 bike_repairs 里看哪些零件换完三十天内同一辆车又回来换过。给个按 vehicle_id 和 part_no 算复修率的 SQL，重复登记的同一天只算一次。",
+    "skill": "data-analyst",
+    "disabled": "data-analyst"
+  },
+  {
+    "id": "H11215-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Both the parser and formatter need type declarations. Could you convert this two-entry tsup package to a tsdown build and keep the host app external?",
+    "skill": "tsdown"
+  },
+  {
+    "id": "H11216-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "展览导视稿已定稿。请为下游制版应用准备好接收这份成品的离线移交包和目标记录，另写一份给下个开发会话的 HANDOFF.md，记下尚未解决的预览缩放问题。不要实际传文件。",
+    "targets": [
+      {
+        "label": "将成品交给下游应用",
+        "skill": "handoff"
+      },
+      {
+        "label": "编写项目交接文档",
+        "skill": "handoff"
+      }
+    ]
+  },
+  {
+    "id": "H11217-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Give me a working local example of a locker reservation app, from a small React form through a Node endpoint to a SQLite table. Two requests for the same locker and time slot must never both succeed.",
+    "skill": "fullstack-developer"
+  },
+  {
+    "id": "H11218-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "做签到牌要把区、查、曾、解四个姓按汉语拼音排序。请附上作姓氏时的读音，首字母相同就接着比下一个字母。"
+  },
+  {
+    "id": "H11219-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Would you audit the Rust API in this sample audio mixer for unnecessary cloning, exposed lifetimes and unclear error contracts? Rank the findings and show an idiomatic correction at each location.",
+    "skill": "rust-review",
+    "disabled": "rust-review"
+  },
+  {
+    "id": "H11220-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The train museum wants its engine catalogue searchable from any MCP client. Could you implement the server in FastMCP against this fixture? A lookup by engine number should account for an illegible plate.",
+    "label": "通用 MCP 服务开发",
+    "skill": "mcp-builder"
+  },
+  {
+    "id": "H11221-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Write two lines of dialogue about an umbrella, one using “borrow” and one using “lend”, so a visitor learning English can tell who hands it to whom."
+  },
+  {
+    "id": "H11222-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "我们社区书屋第一次做闭馆后的朗读夜，想发篇有现场感的博客。拿志愿者记录里那盏总要重插的台灯开头，写给没来过的街坊。",
+    "skill": "content-creator"
+  },
+  {
+    "id": "H11223-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "有人提议让 Rust SDK 的订阅句柄一直借用客户端直到取消订阅。评审一下附上的实现，按影响排一下生命周期限制和错误返回方面的风险，标出对应准则和替代写法。",
+    "skill": "rust-review"
+  },
+  {
+    "id": "H11224-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "帮我把样本号 t008、t010、t009、t011 按末尾数字从小到大排成一行，用英文逗号隔开，前面的零别丢。"
+  },
+  {
+    "id": "H11225-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "给我一个可离线打开的单文件网页原型，模拟街舞比赛排上场顺序。入口就是 index.html，内置六支虚构队伍，可以用上下箭头调顺序。",
+    "label": "项目入口 index.html",
+    "skill": "web-prototype"
+  },
+  {
+    "id": "H11226-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Quilt Index needs a one-file HTML prototype for an exhibition. Clicking a fabric swatch should filter the sample collection. Please derive a kebab-case filename from the piece's title so it slots into our catalogue.",
+    "label": "按作品名输出 HTML",
+    "skill": "web-prototype"
+  },
+  {
+    "id": "H11227-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Our catalogue depends indirectly on a Markdown parser. Show me a pnpm override that pins the parser for this one consumer. The blog must stay on its current version.",
+    "skill": "pnpm",
+    "disabled": "pnpm"
+  },
+  {
+    "id": "H11228-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The beat indicator needs to be legible from across a rehearsal room. Design and code the metronome screen in our Clacky demo, with a slim tempo control and a visual cue when the meter changes.",
+    "label": "Clacky 前端实现",
+    "skill": "frontend-design"
+  },
+  {
+    "id": "H11229-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "三个班每周都在读同一套分级读物。老师想一眼看出学生在哪一册停留最久，什么图能把进度和人数都讲清楚？用小样画给我看。",
+    "skill": "visualization-expert",
+    "disabled": "visualization-expert"
+  },
+  {
+    "id": "H11230-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Can you draft a reusable Cline skill for matching the language codes in a subtitle folder to the codes on a delivery sheet? Include the frontmatter and where to put the sample sheet in the skill directory.",
+    "label": "Cline / SoloEnt 技能",
+    "skill": "create-skill"
+  },
+  {
+    "id": "H11231-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "The origami cricket pet I drew for Codex seems to face the same way when walking north and south. Review the supplied atlas against the version 3 pet layout and show how to repack the movement frames.",
+    "label": "Codex 宠物打包",
+    "skill": "hatch-pet",
+    "stale": "Codex 宠物打包"
+  },
+  {
+    "id": "H11232-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Does this date picker meet web interface accessibility guidelines? Review the markup and styles, pointing to any undersized controls, confusing input names or focus indicators that are hard to see.",
+    "skill": "web-design-guidelines",
+    "disabled": "web-design-guidelines"
+  },
+  {
+    "id": "H11233-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I have a patch that splits a music catalogue importer into stages. Trace the diff through dependent modules and summarize the blast radius for callers and existing fixtures.",
+    "skill": "understand-diff"
+  },
+  {
+    "id": "H11234-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "我想在 DeepSeek TUI 里封装一个本地插件，让已有的节拍练习脚本可以从命令菜单打开。请只给插件骨架和启用说明。",
+    "label": "DeepSeek 插件",
+    "skill": "plugin-creator",
+    "stale": "DeepSeek 插件"
+  },
+  {
+    "id": "H11235-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "turbo.json 里报表生成依赖上游字典，但换了模板后也会命中旧缓存。请起草一份任务配置，把模板和语言环境都纳入缓存键。",
+    "skill": "turborepo"
+  },
+  {
+    "id": "H11236-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "下面几样东西按放进旅行洗漱包、文具袋、零钱袋分好，分不清的单独列。牙线、订书钉、硬币、橡皮、发圈、笔芯。"
+  },
+  {
+    "id": "H11237-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My knitting group is doing a secret swap. Can you pair Anna, Bo, Clio, Dan, Ellie and Farah so each has one partner and Anna doesn't get Dan?"
+  },
+  {
+    "id": "H11238-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "给手工纸张样品册的预订落地页写一组首屏文案。卖点是能在下单前摸到十二种纸，主按钮点了去选寄送日期。",
+    "skill": "content-writer"
+  },
+  {
+    "id": "H11239-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "React 相册从月份网格进照片详情时，希望同一张缩略图原地放大，返回时反向。给出 ViewTransition 的命名和前后切换写法。",
+    "skill": "vercel-react-view-transitions"
+  },
+  {
+    "id": "H11240-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我看到文件名末尾有 draft、proof 和 final。印刷店说正在等我确认 proof，这一步通常在确认什么？"
+  },
+  {
+    "id": "H11241-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our podcast scheduler now groups recordings by local day. Could you review the PR for cases where a midnight episode gets counted twice or falls out of the listing? Cite the relevant lines and give a severity for each finding.",
+    "skill": "code-reviewer"
+  },
+  {
+    "id": "H11242-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "把“门外有三双鞋，一双红的，两双黑的”翻成法语。我想知道鞋用复数的时候颜色怎么配合。"
+  },
+  {
+    "id": "H11243-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Please author a Qwen Work skill for turning a packing slip into a list of missing props. Include the skill description and a small stage inventory fixture so I can see when it should apply.",
+    "label": "Qwen Work 技能",
+    "skill": "create-skill",
+    "stale": "Qwen Work 技能"
+  },
+  {
+    "id": "H11244-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "作品集里要放一个潮汐记录单页，名字叫 Salt Window。请做成单文件 HTML 原型，按作品名用短横线命名文件，切换沙滩能看到不同的样本记录。",
+    "label": "按作品名输出 HTML",
+    "skill": "web-prototype"
+  },
+  {
+    "id": "H11245-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "我家车位要年底才交付。按这两份报价帮我权衡租邻居的整年车位还是先用商场月卡，把每周进出次数变化对选择的影响说清楚。",
+    "skill": "decision-helper"
+  },
+  {
+    "id": "H11246-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "想在 SwiftUI 的画材清单里支持多选后一起加标签。给个使用系统列表和编辑模式的例子，退出编辑时把临时选择清空。",
+    "skill": "swiftui-pro",
+    "disabled": "swiftui-pro"
+  },
+  {
+    "id": "H11247-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我侄子问为什么月亮像是跟着车跑。用他坐在后座能观察到的东西讲给六岁孩子听。"
+  },
+  {
+    "id": "H11248-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "把下列标签里中文括号里的字去掉，其他字符照抄。梨汁（冷藏）250ml、酸奶（无糖）180g、红茶（热）一壶。"
+  },
+  {
+    "id": "H11249-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Write a blog entry about our attempts to capture the sound of rain on a tin roof, using the session diary. On a separate page please return a proofread copy of the existing artist statement, preserving its voice.",
+    "targets": [
+      {
+        "skill": "content-creator"
+      },
+      {
+        "skill": "editor"
+      }
+    ]
+  },
+  {
+    "id": "H11250-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "Button Jar belongs in a gallery that derives the HTML filename from the artwork title with hyphens in place of spaces. Design a one-file interactive prototype under that name. I'd like to sort the jars by colour and peek at the contents without leaving the page.",
+    "label": "按作品名输出 HTML",
+    "skill": "web-prototype",
+    "stale": "按作品名输出 HTML"
+  },
+  {
+    "id": "H11251-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Could a visitor print a custom walking map without staff help? Design a short usability test I could run beside the kiosk. Give me tasks to observe, questions that won't tip people off and a place to log hesitation.",
+    "skill": "ux-designer"
+  },
+  {
+    "id": "H11252-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Which of these invitation replies actually commits to attending? “Count me in”, “I'll see what I can do”, “Maybe next time”, “Save me a seat”."
+  },
+  {
+    "id": "H11253-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I've narrowed my question to foldRuns in the attached layout engine. Please trace it on the string “oak\\tash” and explain why the first pass leaves one run pending.",
+    "skill": "understand-explain"
+  },
+  {
+    "id": "H11254-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这是一个 Nuxt 3 的展览详情页，首屏需要服务端带出展品清单，切换场馆时又要跟着刷新。示范一下页面里 useFetch 的键和缓存该怎么写。",
+    "skill": "nuxt"
+  },
+  {
+    "id": "H11255-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "PixiJS 8 的识鸟练习有四个栖息地，贴图和鸟叫图标按栖息地分包。怎么让第二关素材在第一关时就开始后台加载，重复的图只拉一次？",
+    "skill": "pixijs-assets"
+  },
+  {
+    "id": "H11256-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "A quiz asks for the odd one out among piccolo, oboe, clarinet and cello. What's a musical reason to pick one?"
+  },
+  {
+    "id": "H11257-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Our hire_events table records a new row whenever the return date changes. Write a query in Postgres for the share of rentals extended twice or more, grouped by the month they originally started.",
+    "skill": "data-analyst"
+  },
+  {
+    "id": "H11258-en",
+    "group": "disabled",
+    "language": "en",
+    "expect": "blocked",
+    "query": "How can we reduce the JavaScript shipped by this Next.js event listing? Mark which components can stay on the server and provide a refactor that isolates the interactive filter.",
+    "skill": "vercel-react-best-practices",
+    "disabled": "vercel-react-best-practices"
+  },
+  {
+    "id": "H11259-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My neighbour called the old piano a white elephant. What does that tell me about how she feels about keeping it?"
+  },
+  {
+    "id": "H11260-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "用 Claude Code 做的咖啡烘焙站还没有自己的视觉识别。请定一套有产地标签特色的字体、色彩和图形语言，用在生豆批次详情页的前端样稿上。",
+    "label": "Claude Code 品牌视觉",
+    "skill": "frontend-design"
+  },
+  {
+    "id": "H11261-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "对照网页界面规范审一下这个搜索弹层的 HTML 和样式。尤其看只有键盘时能不能完整操作、关闭后焦点回到哪里，问题要指到具体元素。",
+    "skill": "web-design-guidelines"
+  },
+  {
+    "id": "H11262-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "我们的前端工具包都在一个 pnpm 工作区里，想让四个包共享同一档格式化依赖版本。给出 catalog 声明和一个子包的引用示例。",
+    "skill": "pnpm"
+  },
+  {
+    "id": "H11263-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "The decimal point dances around as players score in our darts app. Show how you'd render those constantly changing numbers with a PixiJS 8 bitmap font and fixed-width digits.",
+    "skill": "pixijs-scene-text"
+  },
+  {
+    "id": "H11264-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这份 Hermes Agent 样例里，播客策划和音效师有各自的记忆条目，排期也不一样。用 OpenBot 导入格式做一份迁移包目录示例，让我能核对两个人设和定时安排有没有串在一起。",
+    "label": "迁移 Hermes Agent",
+    "skill": "openbot-export"
+  },
+  {
+    "id": "H11265-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Is there a simple way to fold a fitted sheet on my own so it fits on a narrow shelf? I always get the elastic corners inside out."
+  },
+  {
+    "id": "H11266-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I have four possible slots, Monday 9, Monday 11, Tuesday 9, Tuesday 11. Kai can only do mornings before ten and Dev is away Monday. Which slot works for both?"
+  },
+  {
+    "id": "H11267-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I found a bus ticket dated 04/06/25 in an old scrapbook. What two dates could it mean if the year is 2025?"
+  },
+  {
+    "id": "H11268-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Some libraries let patrons take a musical instrument home. How does that work in practice? Research a few international examples, comparing the loan rules with repair costs mentioned in local reporting. I'd like links for each finding.",
+    "skill": "deep-research"
+  },
+  {
+    "id": "H11269-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "帮我做一版社区修理铺预约上门的线框图，重点是选楼栋、挑空闲时段以及临时改约时怎么返回修改。",
+    "skill": "ux-designer",
+    "disabled": "ux-designer"
+  },
+  {
+    "id": "H11270-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Please copyedit this curator's note. Fix ambiguous dates, but preserve the spelling on quoted labels.",
+    "skill": "editor"
+  },
+  {
+    "id": "H11271-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "售票系统改版的项目要排到暑假前，请出一张跨三个月的里程碑和依赖表。研发组本周另要第一轮冲刺的故事点承诺，按下方请假记录算一下可用人力。",
+    "targets": [
+      {
+        "skill": "project-planner"
+      },
+      {
+        "skill": "sprint-planner"
+      }
+    ]
+  },
+  {
+    "id": "H11272-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "这份 diff 新增了一整套文件后缀匹配框架。只挑可以直接删掉或换成标准库的抽象，每条用一行写清代码位置和替代办法。",
+    "skill": "ponytail-review"
+  },
+  {
+    "id": "H11273-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My oat bake serves six, but there are only four of us this morning. It normally takes ¾ cup of oats. Which measuring cup do I need for the smaller batch?"
+  },
+  {
+    "id": "H11274-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "A colleague called the new shop page a mockup. Does that imply the checkout will take an order? I'm used to seeing the finished site."
+  },
+  {
+    "id": "H11275-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "奶奶以前说布料“挺括”，这个词形容的是摸起来硬，还是穿起来有型？说得生活化一点。"
+  },
+  {
+    "id": "H11276-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "把这句西班牙语拆开讲给初学者听。Se me ha olvidado el paraguas. 我不明白为什么有 me。"
+  },
+  {
+    "id": "H11277-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "收拾野餐垫时沾了一层干草屑，家里没有吸尘器。有什么办法能先弄掉草屑再手洗？"
+  },
+  {
+    "id": "H11278-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Port this caption wrapper from TypeScript to Rust. Match what it does with tabs and words wider than a line.",
+    "skill": "rust-port"
+  },
+  {
+    "id": "H11279-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "茶馆门口的小平板要演示散座怎么排。做六张桌子、几条假订单，点桌牌能展开预约备注。给我能离线点开的单文件网页原型，叫 index.html，开机页认这个名字。",
+    "label": "项目入口 index.html",
+    "skill": "web-prototype",
+    "stale": "项目入口 index.html"
+  },
+  {
+    "id": "H11280-en",
+    "group": "multi",
+    "language": "en",
+    "expect": "ambiguous",
+    "query": "Sketch the checkout flow for borrowers using the tool library kiosk, including an unavailable tool. For the staff wallboard, make a separate chart mockup comparing weekly wait times by type of tool.",
+    "targets": [
+      {
+        "skill": "ux-designer"
+      },
+      {
+        "skill": "visualization-expert"
+      }
+    ]
+  },
+  {
+    "id": "H11281-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "At the planetarium, even the last row of seats must be bookable by someone who can't see the map. Adapt the PixiJS 8 sample so Tab follows the rows and a screen reader announces the seat number and availability.",
+    "skill": "pixijs-accessibility"
+  },
+  {
+    "id": "H11282-zh",
+    "group": "disabled",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "商品页有个临时的预览模式。请用 Vue Router 4 的路由元信息和全局守卫写个示例，没选样品时进入预览页会回到样品列表。",
+    "skill": "vue-router-best-practices",
+    "disabled": "vue-router-best-practices"
+  },
+  {
+    "id": "H11283-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "园区想试一个访客寻路屏。给志愿者一份可用性测试脚本，含三个找路任务和追问。再给参与者一个名为 index.html 的单文件交互原型，用假楼层数据就能走完流程。",
+    "targets": [
+      {
+        "skill": "ux-designer"
+      },
+      {
+        "label": "项目入口 index.html",
+        "skill": "web-prototype"
+      }
+    ]
+  },
+  {
+    "id": "H11284-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "Warp 里我们每周都会把试播反馈按节目段落归档。我想把这个流程做成可复用的技能，请写第一版 SKILL.md，留两个可检验归档是否正确的例子。",
+    "label": "Warp 技能迭代",
+    "skill": "create-skill"
+  },
+  {
+    "id": "H11285-zh",
+    "group": "single",
+    "language": "zh",
+    "expect": "match",
+    "query": "画布内的批注需要支持中文输入法，现成的 textarea 跟缩放对不上。能在这种 PixiJS v8 白板里示范如何把 DOM 节点挂进场景，让批注和图钉始终贴在一起吗？",
+    "skill": "pixijs-scene-dom-container"
+  },
+  {
+    "id": "H11286-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Alphabetize these folder labels as words, ignoring case and any initial “The”. The Wharf, Willow, The Watch, water, West Pier."
+  },
+  {
+    "id": "H11287-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "What does \"the door sticks\" mean in a guesthouse description? Are they saying it stays open or that it's hard to move?"
+  },
+  {
+    "id": "H11288-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "In an online catalogue the drawing pane narrows when you open the details drawer. I need startup code for PixiJS 8 that ties the new Application's size to this pane, keeps it transparent and honours the display pixel density.",
+    "skill": "pixijs-application"
+  },
+  {
+    "id": "H11289-en",
+    "group": "stale",
+    "language": "en",
+    "expect": "blocked",
+    "query": "The print club uses Qoder and wants the paper-size command distributed as an installable plugin. Lay out the files, including somewhere to put a sample chart, and draft the metadata the plugin will need.",
+    "label": "Qoder 插件",
+    "skill": "plugin-creator",
+    "stale": "Qoder 插件"
+  },
+  {
+    "id": "H11290-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "My son has coloured both bays and peninsulas blue on his map. What's a quick way to help him remember which shape is land and which is water?"
+  },
+  {
+    "id": "H11291-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "Two Grok Bot characters in our demo share a book club chat. Prepare a sample migration package for OpenBot that preserves their avatars and instructions and keeps the chat linked to both of them.",
+    "label": "迁移 Grok Bot",
+    "skill": "openbot-export"
+  },
+  {
+    "id": "H11292-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I'd like the sea-glass booklet to open like a spread in a digital field guide. Its cover should stay on the left at any window width. Use the facing page for three sorting tips and a quote from a beachcomber.",
+    "label": "固定左侧封面",
+    "skill": "digital-eguide"
+  },
+  {
+    "id": "H11293-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "八点四十的场次，正片前有十二分钟广告，电影一小时五十七分。散场来得及赶十一点的车吗？走到车站要六分钟。"
+  },
+  {
+    "id": "H11294-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "I've got a jar of buttons and no matching pairs. What's a simple pattern I could sew on a canvas bag that looks deliberate even if the colours clash?"
+  },
+  {
+    "id": "H11295-zh",
+    "group": "none",
+    "language": "zh",
+    "expect": "none",
+    "query": "我在串珠子，红、黄、黄、蓝这样重复。最靠近扣子的那颗算第 1 颗，第 67 颗要穿什么颜色？"
+  },
+  {
+    "id": "H11296-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "I have a reminder function that skips the last day of a month. Write regression tests in Vitest for the sample module, using a fake clock and a stub for delivery. Clean up both before the next case.",
+    "skill": "vitest"
+  },
+  {
+    "id": "H11297-en",
+    "group": "none",
+    "language": "en",
+    "expect": "none",
+    "query": "Convert these sizes from words to the short clothing labels, one per line, using XL for extra large. Medium, extra large, small, large, medium."
+  },
+  {
+    "id": "H11298-zh",
+    "group": "multi",
+    "language": "zh",
+    "expect": "ambiguous",
+    "query": "帮我按进出方便、噪声和预算权衡两个备选练功房，给我一份选择理由。另请校对已经写好的租用公约，找出措辞容易误解的条款，保留原编号。",
+    "targets": [
+      {
+        "skill": "decision-helper"
+      },
+      {
+        "skill": "editor"
+      }
+    ]
+  },
+  {
+    "id": "H11299-zh",
+    "group": "stale",
+    "language": "zh",
+    "expect": "blocked",
+    "query": "Grok Bot 里有一组虚构的观星社成员，带头像和两条小组讨论。请整理成能导入 OpenBot 的离线包结构，保留每个发言人的归属。",
+    "label": "迁移 Grok Bot",
+    "skill": "openbot-export",
+    "stale": "迁移 Grok Bot"
+  },
+  {
+    "id": "H11300-en",
+    "group": "single",
+    "language": "en",
+    "expect": "match",
+    "query": "A photo strip stutters on older Androids. Can you show me a more efficient React Native list for Expo?",
+    "skill": "vercel-react-native-skills"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  ["供应商交货晚了两周。帮我拟一封正式但不伤关系的商务邮件，要求对方在周三前确认新的交付日期和补偿安排。","email-drafter"],
+  ["Please inspect these SwiftUI views for outdated APIs, unnecessary body recomputations and state ownership mistakes. Show the smallest changes that fix each issue.","swiftui-pro"],
+  ["把这句工单标题译成英文，只给译文。“生产环境部署失败，正在回滚到上一个版本。”",""],
+  ["我手上有十篇关于城市热岛的期刊论文。请按照研究方法归类，比较各篇的样本和局限，梳理现有研究还没回答的问题，作为我硕士论文的文献综述。","academic-researcher"],
+  ["Our monorepo builds every package twice in CI. Help me fix the task dependencies and remote cache settings in turbo.json so unchanged packages can reuse their build outputs.","turborepo"],
+  ["两份工作邀请里，一份薪资高但通勤久，另一份可以远程却晋升慢。帮我建一个加权决策矩阵，看看不同权重下该选哪个。","decision-helper"],
+  ["The support desk received 56 tickets on Monday and closed 39. Starting with a backlog of 11, how many tickets were still open that evening? Just give me the number.",""],
+  ["把这段 Python 写的日志解析器移植到 Rust，保持命令行参数、错误信息和输出格式一致，内部尽量使用目标语言的惯用写法。","rust-port"],
+  ["从商城后端代码中还原退款业务的状态流转，找出有哪些业务角色、哪些条件会拒绝退款，生成可以交互查看的领域流程图。","understand-domain"],
+  ["I have the design file URL and a node ID. Fetch the selected frame's screenshot, spacing variables and exported icons through the design tool's MCP connection before we code it.","figma"],
+  ["把下面四个文件名按字母顺序一行一个列出来，不要加说明：release.md、build.log、app.vue、config.ts。",""],
+  ["The package I'm publishing needs both ESM and CommonJS builds plus TypeScript declaration files. Set up a Rolldown-based library bundler to generate all three from one entry point.","tsdown"]
+]

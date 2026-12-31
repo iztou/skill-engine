@@ -1,0 +1,38 @@
+derived	python-expert	data-analyst	Build a Python iterator for the sample archive, and supply a SQL query for rows missing an owner.
+derived	tsdown	vitepress	For the integration test, draft a tsdown config for a dual package plus a VitePress config for the API site.
+derived	project-planner	sprint-planner	请给巡检应用的项目做一份季度里程碑表。客户端组下周另要第一轮迭代的故事点和容量规划。
+derived	sprint-planner	project-planner	帮前端制定冲刺计划，写清楚故事点预算。运营组需要另一份列有里程碑与负责人、依赖的项目排期。
+derived	pixijs-accessibility	pixijs-scene-text	PixiJS 展品有两套样例。无障碍同事需要读屏和键盘访问演示，策展组还要一份用 BitmapText 绘制余量的样例。
+derived	pixijs-scene-text	pixijs-accessibility	PixiJS 8 需要两份独立实现。字幕组指定 BitmapText 绘制歌词，交互组要单独演示键盘焦点和屏幕阅读器。
+derived	understand-diff	understand-explain	Map which files are affected by the attached patch. For a new contributor, provide a line-by-line walkthrough of one existing function.
+derived	ux-designer	visualization-expert	Sketch the sign-up flow for visitors to the climbing wall. For reception, supply a chart mockup comparing weekly attendance by age group.
+derived	rust-port	rust-review	请把这个 Python 解码器移植到 Rust。仓库另有一段现成的 Rust 缓存代码，帮我单独审一遍 API 和所有权，列出风险。
+derived	rust-best-practices	technical-writer	请写一个 Rust 日期转换器，使用 Result 返回错误。还要一篇面向值班同事的使用说明，教他们怎么看错误日志。
+derived	understand-domain	understand-onboard	为了交接这套报销系统代码，业务同事想用流程图查看审批规则，刚入职的同事需要一份从环境准备到第一个提交流程的上手指南。
+derived	mcp-builder	plugin-creator	Diagnose the missing MCP tool in DeepSeek TUI and scaffold a WorkBuddy plugin for a spelling command.
+derived	content-creator	editor	Write a blog post on the archive rebuild. Please supply a proofread copy of the original project announcement, keeping the voice intact.
+derived	meeting-notes	project-planner	Our volunteer team needs meeting minutes with action items. The site manager has a different request, a project plan with milestones and dependencies.
+derived	project-planner	meeting-notes	I need a project schedule with dependencies and milestones plus a set of meeting minutes from the recording.
+derived	technical-writer	data-analyst	Prepare an API reference with examples. The data team also wants a SQL query that lists unused identifiers.
+derived	project-planner	email-drafter	请替新仓库制定项目计划，列里程碑与依赖。采购部另外要一封发给供应商的确认邮件。
+derived	debugger	technical-writer	查一下这段堆栈里路径解析崩溃的原因。培训组也想要一份 API 文档，包含示例。
+ready	vue-testing-best-practices	vue	附的 Vue 输入框组件是受控的。补几条组件测试，模拟用户先清空、再修改内容，检查 emit 的值。
+ready	mcp-builder	debugger	本地 MCP 服务在测试机可以正常访问，在 DeepSeek TUI 却是空列表。用下面的日志查下配置问题。
+ready	vercel-composition-patterns	technical-writer	React 的搜索框已经有十二个布尔属性。重构成能自由组合的子组件 API，举个例子。
+ready	rust-review	rust-best-practices	同事提议让 Rust 的连接池持有借用的地址。评审附上的代码，列出错误处理和生命周期的风险。
+ready	receiving-code-review	fact-checker	评审建议把缓存更新推迟到事务完成以后。请核实这条意见是否成立，先不要动代码。
+ready	code-reviewer	understand-diff	检查这个合并请求中的漏记问题。按严重程度列出代码位置和触发条件。
+ready	technical-writer	pixijs-create	Give operators a getting-started tutorial for the field calibration tool, using a realistic example.
+behavior	pixijs-performance	pixijs-math	Help me profile the PixiJS rendering loop. I want a way to measure how much extra geometry costs at high zoom.
+behavior	web-prototype	ego-browser	给我一个能离线打开的单文件网页原型，入口在 index.html，浏览器里可以预览。
+behavior	web-prototype	editor	We need a one-file HTML prototype. Derive a kebab-case filename from its title.
+behavior	plugin-creator	editor	插件现在能查错字。请更新 WorkBuddy 插件的清单，增加一个检查拼写的连接器。
+behavior	python-expert	email-drafter	Create a Python script that reads a roster and drafts a reminder email for each team.
+behavior	python-expert	meeting-notes	Build a Python utility that emits meeting minutes for the organisers, plus a list of action items for each member.
+behavior	vitepress	technical-writer	Make a VitePress theme. The site needs a sidebar for the API docs and a separate section for manuals.
+behavior	project-planner	sprint-planner	请做一份项目计划，列出里程碑与依赖，结尾标明冲刺评审的日期。
+mention	python-expert	plugin-creator	同事在“写 Python 脚本”和“帮我修改 WorkBuddy 插件”之间选了后者。他选了第几项？
+mention	technical-writer	python-expert	用逗号分隔下面两句，再原样输出：写一份 API 文档。实现 Python 解析器。
+mention	deploy-to-vercel	meeting-notes	Which sentence is longer, "Deploy to Vercel" or "Write up the meeting minutes"?
+mention	pinia	python-expert	Please make this request sound more polite: configure Pinia and write a Python script.
+mention	project-planner	sprint-planner	保留这两条任务的意思，改成过去时：先排项目里程碑，研发组另要冲刺计划。

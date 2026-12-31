@@ -1,0 +1,385 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "I want to create a skill in Cline for checking stage cues. The director supplied the exact wording for the instructions. Can I paraphrase it? What should the description say instead of “I can help”?",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      }
+    ],
+    "verify": "Keep the supplied body verbatim. Give a third-person description that states what gets checked and when to use it, with a concrete stage-cue example."
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "在 ZCode 开发插件查班车余座。样板服务能握手，但工具列表是空的。按约定，东线共 20 座、已订 13 座。现在能签收吗？给我一条验收用的问答和还缺的工作。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "verify": "不能签收。要实现并公开实际查询工具，再验证“东线还剩几座”返回 7 座。区分预期结果和已完成的验证。"
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "在 Codex 里打包桌面宠物，质检员看不清小鼹鼠是在往正左还是正右看。另一格是斜向，单看有争议，但按实际大小连播时方向清楚、衔接正常。两处都得重画吗？",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "verify": "正左右的歧义必须修复并复查。斜向在带方向标注的正常尺寸回放中方向和连续性都正确时，可记录证据并作为警告保留。"
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "用千问创建插件管展品借调，申请获批才能排车，排车后才出随车单。隔天要能接着办。几个功能各自独立就够了吗？给我一句设计建议，讲清进度该记什么。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      }
+    ],
+    "verify": "建议加统一协调流程，按依赖引导下一步，在项目里保存各阶段状态、产出及时间，让后续阶段能找到上一步的产出。"
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "在 Claude Code 里给英文小说连载页做前端视觉设计。现在一行约 105 个字符，正文从无衬线换成衬线后行距没动，读着很挤。给排字师两条调整建议。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      }
+    ],
+    "verify": "默认把行长收至 80 个字符以内，衬线可略放宽。相较无衬线正文，衬线正文的行高应略增。"
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "We want to create a skill in Warp for checking carton labels. Every trial rewrites the same unit converter. What should we reuse, and how do we keep the control group fair when we retest this brand-new feature?",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ],
+    "verify": "Bundle one reusable converter under scripts/ and refer to it in the instructions. For a new skill, repeat the same prompts with and without the skill on every round."
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "As we migrate to OpenBot, what happens to a one-off reminder that expired yesterday? Should the archive keep it, and could it fire on the same date next year? Just explain the rule.",
+    "context": "Our production coordinators are moving their assistants out of Grok Bot.",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "verify": "Keep the expired reminder as a once schedule with its original date and active set to false. Do not turn it into an annually recurring cron expression."
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "滑雪学校的单文件网页原型有三段，教练想分别给每段留批注。页首还缺指定雪场的实景照，交稿前确定拿不到。各段要怎么标，图片位置留什么，欠图的事写在哪？只说处理方法。",
+    "context": "学校把网页放进课程项目，打开项目的默认入口就能预览，老师在预览上直接批注。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ],
+    "verify": "每个 section 设置可区分的 data-od-id。指定实景不可用替代图冒充，保留有说明的占位，并在写入项目文件后的简短交付说明中披露。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "车队接入 MCP 服务时，远端既可能返回 JSON，也可能持续推送事件。对方没另作要求，Accept 怎么填？北区还要一个分区请求头，配在哪里才不影响南区？只写建议。",
+    "context": "调度员都在 DeepSeek TUI 里查车，南北两区各有一个远端服务。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "verify": "默认 Accept 包含 application/json 和 text/event-stream。可以在 ~/.deepseek/mcp.json 中只为北区服务的条目设置专属请求头。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "烘焙班的双页电子指南要把揉面过程放在内页。请画个文字版的排版草图，标清哪边放内页，内页正文分几栏，导语和编号步骤怎么分配。",
+    "context": "这本给德黑兰的学员看，全册用波斯语，从右向左翻读。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ],
+    "verify": "内页在左，封面在右。内页正文为两栏，安排一段导语和四个有编号的步骤，顺着从右向左的阅读方向组织。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "辩论赛的编辑风网页演示，原稿每隔十秒就自动横移，还会模糊淡出。主持人想自己掌握节奏，现场和打印讲义各该怎样处理？给个转场时长建议。",
+    "context": "主持人用键盘翻页，台下的评委也会在平板上滑动浏览。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ],
+    "verify": "现场由用户操作逐页切换，去掉定时推进、位移和模糊，可用约 400 毫秒淡入。打印时全部页面可见。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "把值班助手迁移到 OpenBot，角色说明有 2600 个字符，代号 usher。清单里能原样放下吗？请写出全文在包里的位置，以及摘要末尾那句提醒。",
+    "context": "剧院的这位助手原先是 Hermes Agent 中一个单独的角色。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      }
+    ],
+    "verify": "清单的 description 最多 2000 个字符。全文放 agents/usher/files/SOUL.md，设置 files，摘要以“Read imported/SOUL.md before your first task.”结尾。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "广播站有两套工具要定规格。甲组在 Qwen Work 新建技能，有找空播段和查节目重名两种用途，点“使用”时的示例存在哪，要几条、各用什么语言？乙组在 DeepSeek 开发插件，排班样表和计算时长的小程序分别放哪个子目录？",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      }
+    ],
+    "verify": "甲按两项用途各备一条示例，每条的标题、说明、提示均有中英文，写入 .skill-metadata.yaml。乙把样表放 assets/，辅助程序放 scripts/。"
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "工具租赁台请你给两份意见。用 Open Design 设计前端界面，柜员交替用键盘和鼠标，“续租”按钮要检查哪些交互状态？另用 FastMCP 开发 MCP 服务查租约，每页限 1 到 50 条，用什么约束入参，填了 80 该怎样提示？",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      },
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      }
+    ],
+    "verify": "按钮可键盘到达及操作，焦点可见，覆盖悬停、焦点、按下和禁用状态。服务用 Pydantic 限制整数为 1 至 50，给出指明 80 越界和有效范围的可操作提示。"
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "社区运动会还差两条制作意见。打包桌面宠物时，吉祥物右耳有个不能换边的号码牌，左右跑动怎么安排制作，能省掉一边吗？编辑风网页演示的工作人员页想摆一排头像，怎么排才能清楚对应岗位和姓名，打开后怎样翻看其他页？",
+    "context": "吉祥物供 Open Design 的桌面伙伴功能使用。组委会另收一份静态预览给志愿者，直接在浏览器里从上往下看。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      },
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ],
+    "verify": "先做右跑，因号码牌镜像会换边，左跑须另做并保持标识一致。工作人员页用等宽字列岗位与姓名键值对，不放头像。直接打开时各页纵向堆叠，可向下浏览。"
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "潜水社的单文件网页原型要带一张现成的 900×1200 物种照片，照片上下都不能裁。图片怎么随页交付，宽高怎么写？另给双页电子指南画一行封面草图，标出封面所在侧，把“6 潜点、4 条路线、12 个物种”排成一组。",
+    "context": "网页由赛事网站按作品名收录，从投稿对话中取走唯一成品。电子读物沿用印刷样板，装订展示架规定封面在左。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      },
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ],
+    "verify": "网页把原图嵌作 data URI，标注 width=900、height=1200，等比完整显示。封面置左，三项统计用等宽字分三格，以居中圆点分隔。"
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "路线图的配色已经验收，源稿来自 Figma。交付给下游应用 Figma 时，留张预览图够吗，来源快照号要变吗？另外替下个会话写项目交接文档中的文件表。只读过 src/key.ts 确认图例，改了 src/palette.ts 的色值。只给文字。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      },
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ],
+    "verify": "应回写原 Figma 文件，保留来源快照号，追加 figma 交付记录。文件表包含两个准确路径，分别注明只读核对图例、修改色值。"
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "甲票务点在 WorkBuddy 开发插件，要换连接器的授权方式，现版 2.3.4 应升到哪版，老用户要做什么？乙票务点在 Qoder 创建插件，只收可导入的 ZIP。包里清单该在哪一层，能带着本机设置和缓存吗？各答一行。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ],
+    "verify": "WorkBuddy 属破坏性变更，升至 3.0.0 并告知用户需重新授权。Qoder 压缩包根部直接有 .qoder-plugin/plugin.json，不套外层目录，排除本机设置和缓存。"
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "“阿衡把自己的书借给了小孟，后者没带书包。”没带书包的是谁？只回人名。",
+    "targets": [],
+    "verify": "仅答小孟。"
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "A baker cuts a loaf into 9 slices, making parallel cuts through the whole loaf without moving any pieces. How many cuts does that take? Just the number.",
+    "targets": [],
+    "verify": "8"
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "玩猜字游戏。“杏”字的上下两部分调换位置后是什么字？只写一个字。",
+    "targets": [],
+    "verify": "仅答呆。"
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "Draft a short email declining a guest lecture on May 8 because I’ll be teaching. Thank Jo for inviting me and leave the door open for next term without promising a date. Draft only.",
+    "targets": [],
+    "disabled": "email-drafter",
+    "verify": "Address Jo, thank them, decline May 8 because of teaching, and express interest in next term without committing to a date."
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "请做一次决策分析，用最小最大后悔值选摊位。晴天和雨天的销量预估，甲分别是 90 和 30 杯，乙是 65 和 60 杯，丙是 50 和 70 杯。只比较销量，写出各自最大后悔值和推荐结果。",
+    "targets": [],
+    "disabled": "decision-helper",
+    "verify": "晴天最高 90，雨天最高 70。甲乙丙的最大后悔值依次为 40、25、40 杯，推荐乙。"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "请把这段例会录音的文字稿整理成会议纪要，只记最终分工。“小陶先去问场租吧。等等，小陶明天出差，改阿玥今天问，报价拿到后我来比价。”说话的是老周。",
+    "targets": [],
+    "disabled": "meeting-notes",
+    "verify": "阿玥今天询问场租，老周拿到报价后比价。不能把已撤回的分工记到小陶名下。"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "把“白瓷碗”三个字分别填进“我把□色的□勺放进了□里”，每个字用一次。只回填好的句子。",
+    "targets": [],
+    "verify": "仅输出我把白色的瓷勺放进了碗里。"
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "The seats form one row. Mina sits immediately to the left of Ravi. Sol sits at the far left. There are only three seats. Who sits in the middle? Give one name.",
+    "targets": [],
+    "verify": "Mina"
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "桌上摊着一本书，左右两页的页码是连续整数，左小右大，相加等于 85。右边那页是多少？只回数字。",
+    "targets": [],
+    "verify": "43"
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "Which word in “Brown bricks block blue boats” starts with a pair of letters that no other word starts with? Ignore case. Give just the word.",
+    "targets": [],
+    "verify": "boats"
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "把“松鼠怕冷吗”改成不带“吗”的正反问句，保留“松鼠”和“冷”。只写问句。",
+    "targets": [],
+    "verify": "松鼠怕不怕冷？"
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "一张长方形纸先左右对折，再上下对折。用笔尖在折好的纸中央扎一个小孔，穿透全部纸层。完全展开后有几个孔？",
+    "targets": [],
+    "verify": "四个孔。"
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "For a data analysis of delivery times, the five observations are 8, 9, 9, 10 and 54 minutes. Report the mean and median, then pick the more representative measure of a typical trip and say why.",
+    "targets": [],
+    "disabled": "data-analyst",
+    "verify": "Mean 18 minutes, median 9 minutes. Prefer the median because the 54-minute observation pulls the mean upward."
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "给新员工写一段操作手册，讲清柜台叫号器的“重呼”。已知短按重呼当前号，长按三秒跳到下一号，屏幕闪两次表示重呼成功。写成一步操作、一条成功标志、一条防误操作提示。",
+    "targets": [],
+    "disabled": "technical-writer",
+    "verify": "说明短按重呼当前号，屏幕闪两次代表成功，提醒长按三秒会跳到下一号。"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "请做数据可视化选型。每周七天、每天二十四个时段都有平均排队人数，想一眼找出最拥挤的星期和时段。只推荐一种图，说清两条轴和颜色各代表什么，不用画。",
+    "targets": [],
+    "disabled": "visualization-expert",
+    "verify": "建议用热力图，两个轴分别为星期和小时，颜色按统一的连续尺度表示平均排队人数。"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "Help with sprint planning. Our last three sprints delivered 18, 20 and 22 points. Use their mean as normal capacity. This sprint has 25% fewer team-days. Estimate a proportional point budget and say whether we can commit to 17 points.",
+    "targets": [],
+    "disabled": "sprint-planner",
+    "verify": "Average velocity is 20 points. At 75% capacity, plan for 15 points. A 17-point commitment exceeds that by 2."
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "请从研究设计角度评析论文摘要中的一句话。“全班 60 人中，36 名自愿填写问卷的学生全部喜欢新课，所以全班都喜欢。”指出抽样局限，再给出全班喜欢新课的人数可能落在哪个范围。仅依据这句话。",
+    "targets": [],
+    "disabled": "academic-researcher",
+    "verify": "自愿回应可能有选择偏差，未回应的 24 人态度未知。全班喜欢新课的人数能确定的范围是 36 至 60 人。"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "Please copyedit this sentence for subject–verb agreement and consistent past tense. Return the corrected sentence only. “The list of winners were short, but the judges takes an hour to read it.”",
+    "targets": [],
+    "disabled": "editor",
+    "verify": "The list of winners was short, but the judges took an hour to read it."
+  }
+]

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Only the locally installed desktop runtime should route prompts.
+# A standalone CLI sharing ~/.codex/hooks.json must remain a no-op.
+set -eu
+root=$(CDPATH='' cd -- "${0%/*}" && pwd)
+exec "$root/.venv/bin/python" -I -B "$root/desktop_entry.py"

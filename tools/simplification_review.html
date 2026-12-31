@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aT03scY88bYdExoPAWVivlzASk82yOLvjiJoKMCdS58='; style-src 'sha256-v/jzp7hOxUe5rigt7HgXmD5sZ02ssXIwnr31TNs7niA='; base-uri 'none'; form-action 'none'">
+<title>技能精简复核 · Skill Engine</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#192f30;--muted:#556d67;--line:#dae5de;--accent:#006b57;--tint:#e5f4ec;--warm:#8b4414;--alert:#fff1df}
+body{background:#f5f7f4;color:var(--ink);margin:auto;max-width:1220px;padding:0 28px;font:14px/1.6 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,h4,p,ul{margin:0}
+h1{font-size:clamp(25px,3vw,34px);letter-spacing:-.03em;line-height:1.3;margin:25px 0 6px}
+h2{font-size:23px;line-height:1.3;letter-spacing:-.02em}
+h3{font-size:16px;font-weight:650}
+small,footer,#lead,.source,summary{color:var(--muted)}
+small{font-size:12px}
+code{font:12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+button,input,select{font:inherit;max-width:100%;color:inherit;background:white;border-radius:8px;border:1px solid #cad9d1;padding:7px 11px;min-width:0}
+button,select,summary{cursor:pointer}
+button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #65b8aa;outline-offset:2px}
+header,.heading,.toolbar,#tabs,.status,.question,.row,footer{display:flex;align-items:center;gap:10px}
+header{padding:22px 0 17px;border-bottom:1px solid var(--line);font-weight:680}
+header svg{width:25px;fill:var(--accent)}
+header small{margin-left:auto}
+#lead{font-size:15px}
+#tabs{margin:22px 0 14px;flex-wrap:wrap;gap:7px}
+#tabs button{padding:6px 12px;border-radius:22px;font-size:13px}
+#tabs span{margin-left:7px;font-variant-numeric:tabular-nums;opacity:.82}
+#tabs button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.toolbar{gap:8px;margin-bottom:14px}
+#find{flex:1;min-height:38px}
+#total{margin-left:auto;white-space:nowrap;min-width:95px;text-align:right}
+.layout{display:grid;grid-template-columns:minmax(245px,27%) minmax(0,1fr);gap:16px;align-items:start}
+aside,article{background:white;border:1px solid var(--line);border-radius:15px;min-width:0}
+aside{position:sticky;top:12px;padding:5px 4px}
+#library{max-height:min(80vh,850px);overflow:auto;scrollbar-width:thin;overscroll-behavior-y:contain;padding:5px}
+#library h3{font-size:12px;font-weight:600;color:var(--muted);padding:10px 11px 4px}
+#library h3:not(:first-child){border-top:1px solid var(--line);margin-top:8px}
+#library button{display:block;background:none;width:100%;text-align:left;border:0;line-height:1.35;font-size:14px;padding:10px 11px}
+#library button:hover{background:#f5f8f6}
+#library button[aria-current=true]{color:var(--accent);background:var(--tint);font-weight:650}
+#library button:focus-visible{outline-offset:-3px}
+#pick{display:none}
+article{padding:23px 27px}
+.heading,.row,footer{justify-content:space-between}
+.heading{align-items:flex-start}
+.heading>div:first-child{min-width:0}
+.heading .row{flex-shrink:0;gap:5px}
+.heading button{font-size:14px;padding:4px 10px}
+.source{font-size:13px;margin-top:3px}
+.status{margin-top:13px;gap:7px;flex-wrap:wrap;font-size:13px}
+.change{display:inline-flex;gap:7px;align-items:baseline;flex-wrap:wrap;color:var(--muted)}
+.change strong{color:var(--ink)}
+.tag{border-radius:6px;padding:3px 8px;background:var(--tint);color:var(--accent);font-size:12px;font-weight:600;display:inline-block}
+.warn{color:var(--warm);background:var(--alert)}
+.dim{color:#50645e;background:#edf2ef}
+article section{border-top:1px solid var(--line);margin-top:17px;padding-top:15px}
+.question{flex-wrap:wrap;gap:8px}
+.question:before{content:"";display:block;width:3px;height:16px;border-radius:2px;background:var(--accent)}
+section p{margin-top:7px}
+button.jump{color:var(--accent);font-weight:550;border:0;background:var(--tint);font-size:13px;padding:4px 8px;margin:8px 6px 0 0}
+ul{padding:0;list-style:none}
+.losses li{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,28%);gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid #e9efeb}
+.losses li:last-child{border:none}
+.losses code{color:#386057;text-align:right}
+.assets{background:#fdf7ef;color:#673e21;border-radius:9px;padding:1px 12px;margin-top:10px}
+.assets code{color:var(--warm)}
+.assets li{border-color:#ecdcc8}
+.notes{margin-top:9px;color:var(--muted);font-size:13px}
+.notes li{margin:4px 0;padding-left:14px;position:relative}
+.notes li:before{content:"";position:absolute;top:.65em;left:1px;width:4px;height:4px;background:#7f968a;border-radius:50%}
+.transfer{background:#f5f8f6;border-radius:8px;padding:9px 12px;font-size:13px}
+.transfer code,details code{display:block;margin-top:3px}
+details{margin-top:14px;font-size:13px}
+summary{font-weight:570}
+footer{padding:20px 0 32px;gap:14px;font-size:12px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:810px){
+ body{padding-inline:16px}
+ .layout{display:block}
+ aside{display:none}
+ #pick{display:block;width:100%;margin:0 0 12px}
+ article{padding:18px}
+ .toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+ #find{grid-column:1/-1;width:100%}
+ #total{min-width:0}
+ #tabs button{font-size:13px;padding-inline:10px}
+}
+@media(max-width:570px){
+ header{padding:15px 0}
+ h1{margin-top:18px}
+ h2{font-size:20px}
+ #lead{font-size:14px}
+ #tabs{margin:16px 0 10px;gap:6px}
+ input,select{font-size:16px}
+ .toolbar{margin-bottom:10px}
+ article{padding:16px}
+ .losses li{display:block}
+ .losses code{display:block;text-align:left;font-size:12px;margin-top:2px}
+ .status{gap:5px}
+ footer{display:block}
+ footer span{display:block;margin:5px 0}
+}
+@media print{
+ body{padding:0;background:white}
+ aside,.toolbar,#tabs,#pick,.heading .row{display:none}
+ .layout{display:block}
+ article{border:none;padding:15px 0}
+ li,.question{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 0 33 9 17 18 1 9Z M1 15 17 24 33 15V20L17 29 1 20Z M1 23 17 32 33 23V26L17 35 1 26Z"/></svg>Skill Engine<small>备份验收　/　离线只读</small></header>
+<main>
+<h1>技能精简复核</h1>
+<p id="lead"></p>
+<nav id="tabs" aria-label="按精简方向筛选"></nav>
+<div class="toolbar">
+<input type="search" id="find" aria-label="查找技能、仓库或证据" placeholder="查找技能、仓库、文件名或正文">
+<select id="filter" aria-label="按核对重点筛选"></select>
+<button id="reset">重置</button>
+<small id="total" role="status"></small>
+</div>
+<div class="layout">
+<aside aria-label="候选技能清单"><div id="library"></div></aside>
+<select id="pick" aria-label="选择技能"></select>
+<article id="body" aria-label="逐项复核"></article>
+</div>
+<noscript>请启用浏览器的本地脚本以浏览这份离线报告。</noscript>
+</main>
+<footer><span id="method"></span><span>仅供复核，未改动任何技能或部署。</span></footer>
+<script type="application/json" id="data">__REVIEW_DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('data').textContent);
+function el(tag,text,cls){
+ const node=document.createElement(tag);
+ if(text!=null)node.textContent=text;
+ if(cls)node.className=cls;
+ return node;
+}
+function button(label,handler,cls){
+ const b=el('button',label,cls);
+ b.onclick=handler;
+ return b;
+}
+const tag=(label,kind='')=>el('span',label,'tag '+kind);
+const labels={review:'待复核',archive:'归档候选',remove:'移除候选',combine:'联合入口',on_demand:'按需启用',restore:'恢复来源',replace:'主技能承接',keep:'保留'};
+const status={none:'未确认承接方',partial:'仅部分相近',conditional:'有条件承接',duplicate:'完整副本',joint:'共同处理'};
+const transfer={identical:'与旧指南一致',changed:'与旧指南内容不同',empty:'资料为空',missing:'未找到资料',unknown:'内容待核实'};
+const groups=[
+ ['paused','暂缓归档',r=>r.intent==='archive'&&r.asset_review&&r.action==='review'],
+ ['replace','主技能承接',r=>r.intent==='replace'],
+ ['archive','归档候选',r=>r.intent==='archive'],
+ ['combine','联合入口',r=>r.intent==='combine'],
+ ['optional','速查入口',r=>r.intent==='optional'],
+ ['remove','移除候选',r=>r.intent==='remove'],
+ ['other','其他',()=>true]
+];
+const category=r=>groups.find(([, ,match])=>match(r))[0];
+const rows=groups.flatMap(([id])=>data.rows.filter(r=>category(r)===id).sort((a,b)=>Number(b.asset_review)-Number(a.asset_review)));
+const compare=data.changed!=null;
+const changed=r=>compare&&((r.before&&r.before!==r.action)||(r.before_retention&&r.before_retention!==r.retention));
+const checks=[
+ ['','全部核对重点',()=>true],
+ ['assets','附件待核',r=>r.asset_review],
+ ['group','整组承接',r=>r.group_only],
+ ['none','未确认承接方',r=>r.successor.status==='none'],
+ ['partial','部分相近',r=>r.successor.status==='partial']
+];
+if(compare)checks.splice(1,0,['changed','建议有变',changed]);
+for(const [id,label,test] of checks){
+ const total=rows.filter(test).length;
+ if(!id||total)$('filter').add(new Option(label+(id?' · '+total:''),id));
+}
+const paused=rows.filter(r=>category(r)==='paused').length;
+$('lead').textContent=(paused?'先核对 '+paused+' 项暂缓归档的技能，确认附件里的约定是否仍需保留。':'先确认承接条件，再核对原有约定与调用方式。')+
+ (rows.some(r=>r.intent==='remove')?'归档保留原件，移除候选需单独核实。':'归档保留原件，本次没有直接移除建议。');
+$('method').textContent='已为备份中的 '+data.answered+' / '+data.total+' 项技能回答三问，核实 '+data.checked_lines+' 条带行号的证据。此处按技能列出 '+rows.length+' 项精简候选。';
+let group='',visible=[],current;
+const index=new Map(rows.map(r=>[r,[
+ r.name,r.repo,r.commit,r.reference,r.why,r.successor.answer,
+ ...r.successor.targets.flatMap(t=>[t.name,t.reference]),
+ ...r.losses.flatMap(l=>[l.path,l.text]),
+ ...['identical','changed','missing','unknown'].flatMap(k=>r.transfer?.[k]||[])
+].join(' ').toLowerCase()]));
+for(const [id,label] of [['','全部'],...groups]){
+ const n=id?rows.filter(r=>category(r)===id).length:rows.length;
+ if(id&&!n)continue;
+ const b=button(label,()=>{group=id;draw()});
+ b.dataset.group=id;
+ b.append(el('span',n));
+ $('tabs').append(b);
+}
+function draw(){
+ const query=$('find').value.trim().toLowerCase();
+ const test=checks.find(([id])=>id===$('filter').value)[2];
+ visible=rows.filter(r=>(!group||category(r)===group)&&test(r)&&index.get(r).includes(query));
+ $('total').textContent='显示 '+visible.length+' / '+rows.length+' 项';
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(b.dataset.group===group));
+ $('library').replaceChildren();
+ $('pick').replaceChildren();
+ let last='';
+ visible.forEach((r,i)=>{
+  const key=category(r);
+  if(key!==last)$('library').append(el('h3',groups.find(([id])=>id===key)[1]));
+  last=key;
+  $('library').append(button(r.name,()=>show(i)));
+  $('pick').add(new Option(r.name,i));
+ });
+ $('library').scrollTop=0;
+ $('pick').hidden=!visible.length;
+ show(0);
+}
+function question(title,text,badge){
+ const section=el('section'),heading=el('div',null,'question');
+ heading.append(el('h3',title));
+ if(badge)heading.append(badge);
+ section.append(heading);
+ if(text)section.append(el('p',text));
+ $('body').append(section);
+ return section;
+}
+function recommendation(action,retention){
+ const values=[action,retention].filter(Boolean).map(k=>labels[k]||k);
+ return [...new Set(values)].join(' · ');
+}
+function heading(r,i){
+ const header=el('div',null,'heading'),who=el('div'),nav=el('div',null,'row');
+ const name=el('h2',r.name);
+ name.setAttribute('aria-live','polite');
+ who.append(name);
+ if(r.repo)who.append(el('p',r.repo,'source'));
+ for(const [symbol,step,title] of [['←',-1,'上一项'],['→',1,'下一项']]){
+  const b=button(symbol,()=>{show(i+step);$('body').scrollIntoView({block:'nearest'})});
+  b.setAttribute('aria-label',title);
+  b.disabled=!visible[i+step];
+  nav.append(b);
+ }
+ header.append(who,nav);
+ const line=el('div',null,'status'),key=category(r);
+ const label=key==='paused'?'暂缓归档 · 先复核附件':r.group_only?'整组承接':groups.find(([id])=>id===key)[1];
+ line.append(tag(label,key==='paused'?'warn':''));
+ if(r.asset_review&&key!=='paused')line.append(tag('复核附件','warn'));
+ const change=el('span',null,'change');
+ if(compare&&(r.before||r.before_retention))change.append(el('span','旧版 '+recommendation(r.before,r.before_retention)));
+ change.append(el('strong',(change.childElementCount?'→ 本次 ':'本次 ')+recommendation(r.action,r.retention)));
+ line.append(change);
+ $('body').append(header,line);
+}
+function successor(r){
+ const s=r.successor;
+ const section=question('由谁承接',s.answer,tag(status[s.status]||'待核实',s.status==='conditional'&&!r.ready?'warn':'dim'));
+ for(const t of s.targets){
+  const matches=visible.filter(x=>x!==r&&x.name===t.name);
+  if(matches.length===1)section.append(button('查看 '+t.name,()=>show(visible.indexOf(matches[0])),'jump'));
+ }
+ const t=r.transfer;
+ if(!t)return;
+ const evidence=el('p','承接资料'+(transfer[t.reference_status]||transfer.unknown)+'。','transfer');
+ if(r.reference)evidence.append(el('code',r.reference));
+ for(const [key,label] of [['changed','附件有变化'],['missing','未找到附件'],['unknown','附件待核实'],['identical','附件一致']]){
+  if(t[key]?.length)evidence.append(el('code',label+' · '+t[key].join('、')));
+ }
+ section.append(evidence);
+}
+function losses(r){
+ const section=question('可能失去什么');
+ const assets=el('ul',null,'losses assets'),guide=el('ul',null,'losses'),notes=el('ul',null,'notes');
+ for(const loss of r.losses){
+  const item=el('li');
+  item.append(el('span',loss.text));
+  if(loss.path)item.append(el('code',loss.path+(loss.line>0?':'+loss.line:'')));
+  const list=loss.kind==='attachment'||(loss.kind==='transfer'&&loss.path&&loss.path!=='SKILL.md')?assets:loss.path?guide:notes;
+  list.append(item);
+ }
+ for(const list of [assets,guide,notes])if(list.childElementCount)section.append(list);
+ if(!r.losses.length)section.append(el('p','没有足够的证据判断具体损失。'));
+ if(r.commit){
+  const detail=el('details');
+  detail.append(el('summary','查看上游变更提交'),el('code',r.commit));
+  section.append(detail);
+ }
+}
+function show(i){
+ const r=visible[i];
+ const body=$('body');
+ body.replaceChildren();
+ if(!r){
+  body.append(el('h2','没有匹配的候选'),el('p','请修改关键词或重置筛选。','source'));
+  return;
+ }
+ current?.removeAttribute('aria-current');
+ current=$('library').querySelectorAll('button')[i];
+ current.setAttribute('aria-current','true');
+ const pane=$('library'),y=current.getBoundingClientRect().top-pane.getBoundingClientRect().top;
+ if(y<0||y+current.offsetHeight>pane.clientHeight)pane.scrollTop+=y-pane.clientHeight/2;
+ $('pick').selectedIndex=i;
+ heading(r,i);
+ question('为什么这样建议',r.why);
+ successor(r);
+ losses(r);
+}
+$('find').oninput=draw;
+$('filter').onchange=draw;
+$('pick').onchange=e=>show(e.target.selectedIndex);
+$('reset').onclick=()=>{group='';$('find').value='';$('filter').value='';draw()};
+draw();
+</script>
+</body>
+</html>

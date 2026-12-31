@@ -1,0 +1,72 @@
+flow	zh01	meeting-notes+email-drafter	把今天接驳车协调会的逐字稿整理成会议纪要，标明各站的发车时间。再按这份纪要里的时间给司机们起草一封确认邮件。
+supplied	zh01	email-drafter	今天接驳车协调会的会议纪要我已经整理好了，见附件。只要按纪要里的发车时间给司机们起草一封确认邮件。
+upstream	zh01	meeting-notes	把今天接驳车协调会的逐字稿整理成会议纪要，标明各站的发车时间。调度员会按这份纪要给司机们起草确认邮件。
+native	zh01	-	请把这段话翻译成日语，只交译文：“把今天接驳车协调会的逐字稿整理成会议纪要，标明各站的发车时间。再按这份纪要里的时间给司机们起草一封确认邮件。”
+flow	zh02	data-analyst+visualization-expert	用 SQL 统计各个借车点每小时的还车量，给我一张汇总表。这张表里的早晚高峰用哪种图表对比最直观？请给出图表设计和选它的理由。
+supplied	zh02	visualization-expert	我已用 SQL 统计好各个借车点每小时的还车量，汇总表在附件里。只想请你推荐一种图表来对比表里的早晚高峰，解释一下怎么画。
+upstream	zh02	data-analyst	用 SQL 统计各个借车点每小时的还车量，给我一张汇总表。至于用什么图表对比早晚高峰，运营组会拿这张表自己定。
+native	zh02	-	只摘录下面这段话中的问句：“用 SQL 统计各个借车点每小时的还车量，给我一张汇总表。这张表里的早晚高峰用哪种图表对比最直观？请给出图表设计和选它的理由。”
+flow	zh03	academic-researcher+slidev	请综合这六篇关于字幕阅读速度的论文，写一篇有引用的文献综述。把综述里分歧最大的两项发现做成一套 Slidev 研讨课幻灯片，留一页给学生讨论。
+supplied	zh03	slidev	关于字幕阅读速度的文献综述我写好了，全文在附件里。请只把综述里分歧最大的两项发现做成一套 Slidev 研讨课幻灯片，留一页给学生讨论。
+upstream	zh03	academic-researcher	请综合这六篇关于字幕阅读速度的论文，写一篇有引用的文献综述。助教下周会把综述里争议最大的发现做成 Slidev 幻灯片。
+native	zh03	-	把引号中的两条指令改写成两个以“能否”开头的问句：“请综合这六篇关于字幕阅读速度的论文，写一篇有引用的文献综述。把综述里分歧最大的两项发现做成一套 Slidev 研讨课幻灯片，留一页给学生讨论。”
+flow	zh04	pinia+vue-router-best-practices	用 Pinia 实现一个保存报名进度的 store，提供判断资料是否齐全的 getter。再给 Vue Router 写个导航守卫，读取这个 getter，把资料不全的人引回填写页。
+supplied	zh04	vue-router-best-practices	附件是我写好的 Pinia 报名进度 store，里面有判断资料是否齐全的 getter。你只需给 Vue Router 写个导航守卫，读取这个 getter，把资料不全的人引回填写页。
+upstream	zh04	pinia	用 Pinia 实现一个保存报名进度的 store，提供判断资料是否齐全的 getter。另一位同事会在 Vue Router 的导航守卫里读取这个 getter。
+native	zh04	-	从下面这段需求里逐字提取第二句：“用 Pinia 实现一个保存报名进度的 store，提供判断资料是否齐全的 getter。再给 Vue Router 写个导航守卫，读取这个 getter，把资料不全的人引回填写页。”
+flow	zh05	python-expert+mcp-builder	先用 Python 写个带类型标注的函数，按站名和日期查渡轮时刻表。再用 FastMCP 搭一个 MCP 服务器，把这个函数封装成客户端能调用的查询工具。
+supplied	zh05	mcp-builder	我把按站名和日期查渡轮时刻表的 Python 函数贴在下面了。只要用 FastMCP 搭一个 MCP 服务器，把这个函数封装成客户端能调用的查询工具。
+upstream	zh05	python-expert	工单末尾还写着“用 FastMCP 搭一个 MCP 服务器，把这个函数封装成查询工具”。这次只做前半段，用 Python 写个带类型标注的函数，按站名和日期查渡轮时刻表。
+native	zh05	-	只把下列两句话译成英文，技术名词原样保留：“先用 Python 写个带类型标注的函数，按站名和日期查渡轮时刻表。再用 FastMCP 搭一个 MCP 服务器，把这个函数封装成客户端能调用的查询工具。”
+flow	zh06	decision-helper+project-planner	用加权决策矩阵比较这两套冷库搬迁方案，兼顾停工时间和费用，替我选一套。就你选中的方案排一份项目计划，标出里程碑和任务依赖。
+supplied	zh06	project-planner	我已用加权决策矩阵选定了附件中的分批搬迁方案。请只为这个冷库搬迁方案排一份项目计划，标出里程碑和任务依赖。
+upstream	zh06	decision-helper	用加权决策矩阵比较这两套冷库搬迁方案，兼顾停工时间和费用，替我选一套。选定之后的项目计划由仓管部来排，这次不用列里程碑。
+native	zh06	-	请将下面的指令改成以“负责人要求我们”开头的间接引语：“用加权决策矩阵比较这两套冷库搬迁方案，兼顾停工时间和费用，替我选一套。就你选中的方案排一份项目计划，标出里程碑和任务依赖。”
+flow	zh07	technical-writer+vitepress	给录音师写一份多轨导出工具的入门教程，按章节交付 Markdown 文件。接着用这些文件搭一个 VitePress 文档站，侧边栏按教程的章节导航。
+supplied	zh07	vitepress	多轨导出工具的入门教程已经写完，我把各章的 Markdown 文件都附上了。只需要用这些文件搭一个 VitePress 文档站，侧边栏按章节导航。
+upstream	zh07	technical-writer	给录音师写一份多轨导出工具的入门教程，按章节交付 Markdown 文件。网站组稍后会用这些文件搭 VitePress 文档站。
+native	zh07	-	把下面这段话译成法语，只给译文：“给录音师写一份多轨导出工具的入门教程，按章节交付 Markdown 文件。接着用这些文件搭一个 VitePress 文档站，侧边栏按教程的章节导航。”
+flow	zh08	code-reviewer+vitest	请审查这份 TypeScript 购物车 PR，列出可能算错折扣的边界条件。针对评审清单里的每一项，用 Vitest 写一组单元测试，单独交付测试文件。
+supplied	zh08	vitest	附件是我审查 TypeScript 购物车 PR 后列的折扣边界条件清单。你只需针对清单里的每一项用 Vitest 写一组单元测试，单独交付测试文件。
+upstream	zh08	code-reviewer	请审查这份 TypeScript 购物车 PR，列出可能算错折扣的边界条件。这次只交评审清单，不用按清单写 Vitest 单元测试。
+native	zh08	-	请从这条工单里提取“针对”后面的文字，原样返回：“请审查这份 TypeScript 购物车 PR，列出可能算错折扣的边界条件。针对评审清单里的每一项，用 Vitest 写一组单元测试，单独交付测试文件。”
+flow	zh09	web-prototype+technical-writer	给自助寄存柜做一个可点击的网页原型，入口用 index.html，能选柜和取件。照原型里实际的按钮和提示语，给第一次来的游客写一份取件操作指南。
+supplied	zh09	technical-writer	自助寄存柜的可点击网页原型我已做好，入口文件 index.html 在附件里。请只照原型里的按钮和提示语给游客写一份取件操作指南。
+upstream	zh09	web-prototype	给自助寄存柜做一个可点击的网页原型，入口用 index.html，能选柜和取件。游客中心之后会照这个原型写取件操作指南。
+native	zh09	-	将下面这段话中的命令句改为礼貌的请求句，保留文件名：“给自助寄存柜做一个可点击的网页原型，入口用 index.html，能选柜和取件。照原型里实际的按钮和提示语，给第一次来的游客写一份取件操作指南。”
+flow	en01	deep-research+decision-helper	Research how Leeds and York run their park-and-ride services. Synthesize council records and local reporting in a cited brief. Using the costs and ridership figures in that brief, build a weighted decision matrix and recommend one of the two models for our town.
+supplied	en01	decision-helper	I've attached my research brief on the park-and-ride services in Leeds and York. All I need is a weighted decision matrix using the costs and ridership figures in the brief and a recommendation for our town.
+upstream	en01	deep-research	Research how Leeds and York run their park-and-ride services. Synthesize council records and local reporting in a cited brief. Our transport committee will use the figures in your brief to build a weighted decision matrix and pick a model for our town.
+native	en01	-	Translate this assignment into Italian and return just the translation: “Research how Leeds and York run their park-and-ride services. Synthesize council records and local reporting in a cited brief. Using the costs and ridership figures in that brief, build a weighted decision matrix and recommend one of the two models for our town.”
+flow	en02	nuxt+swiftui-pro	Implement a Nuxt server route that returns the departures for a given pier. Build a SwiftUI departures board for the iPhone app that fetches its rows from that new route and groups them by destination.
+supplied	en02	swiftui-pro	I already implemented the Nuxt server route for pier departures and attached its response schema. Just build a SwiftUI departures board for the iPhone app that fetches its rows from that route and groups them by destination.
+upstream	en02	nuxt	Implement a Nuxt server route that returns the departures for a given pier. The iPhone team will use that route to build a SwiftUI departures board grouped by destination.
+native	en02	-	Copy only the sentence that mentions the iPhone from this ticket: “Implement a Nuxt server route that returns the departures for a given pier. Build a SwiftUI departures board for the iPhone app that fetches its rows from that new route and groups them by destination.”
+flow	en03	project-planner+sprint-planner	Draw up a project plan for replacing the parking permit portal, with milestones and task dependencies. Take the stories under the first milestone in your plan and schedule a two-week sprint within our capacity of 18 story points.
+supplied	en03	sprint-planner	The project plan for replacing the parking permit portal is attached, complete with milestones and dependencies. Just schedule a two-week sprint from the stories under its first milestone, within our capacity of 18 story points.
+upstream	en03	project-planner	Draw up a project plan for replacing the parking permit portal, with milestones and task dependencies. Our scrum master will use the stories under your first milestone to schedule a two-week sprint.
+native	en03	-	Rewrite both commands as questions starting with “Could you”: “Draw up a project plan for replacing the parking permit portal, with milestones and task dependencies. Take the stories under the first milestone in your plan and schedule a two-week sprint within our capacity of 18 story points.”
+flow	en04	rust-port+technical-writer	Port our C embroidery pattern reader to Rust, preserving support for the old file format. Write a developer quickstart that uses the public API of your new Rust crate to load a sample pattern and print its stitch count.
+supplied	en04	technical-writer	I've attached the completed Rust port of our C embroidery pattern reader. Only the developer quickstart is missing. Please show how to use the crate's public API to load a sample pattern and print its stitch count.
+upstream	en04	rust-port	Port our C embroidery pattern reader to Rust, preserving support for the old file format. The ticket also says “Write a developer quickstart using the new crate's public API,” but that part is assigned to Sam.
+native	en04	-	Translate the following instructions into Korean, keeping API names intact: “Port our C embroidery pattern reader to Rust, preserving support for the old file format. Write a developer quickstart that uses the public API of your new Rust crate to load a sample pattern and print its stitch count.”
+flow	en05	fact-checker+editor	Fact-check the claim that the first public aquarium opened in London in 1853 and give me a verdict with sources. Use that verdict to edit the attached magazine feature, correcting the opening paragraph and tightening the prose throughout.
+supplied	en05	editor	I've attached a fact-check with sources on the opening of the first public aquarium. Please just edit the magazine feature in light of that verdict, correcting the opening paragraph and tightening the prose throughout.
+upstream	en05	fact-checker	Fact-check the claim that the first public aquarium opened in London in 1853 and give me a verdict with sources. I'll use your verdict to edit the magazine feature and tighten the prose myself.
+native	en05	-	Extract the four-digit year from this note and return only the digits: “Fact-check the claim that the first public aquarium opened in London in 1853 and give me a verdict with sources. Use that verdict to edit the attached magazine feature, correcting the opening paragraph and tightening the prose throughout.”
+flow	en06	visualization-expert+web-prototype	Recommend a chart for comparing ferry delays by route and explain the axes and color scale. Turn that chart design into a clickable web prototype in index.html where commuters can filter by weekday.
+supplied	en06	web-prototype	I've chosen a chart for comparing ferry delays by route and attached the design with axes and color scale. Just turn that design into a clickable web prototype in index.html where commuters can filter by weekday.
+upstream	en06	visualization-expert	Recommend a chart for comparing ferry delays by route and explain the axes and color scale. We're handing your chart design to a contractor to build a clickable web prototype in index.html.
+native	en06	-	Rephrase these commands in the past tense with “we” as the subject: “Recommend a chart for comparing ferry delays by route and explain the axes and color scale. Turn that chart design into a clickable web prototype in index.html where commuters can filter by weekday.”
+flow	en07	pixijs-scene-graphics+pixijs-events	Draw the piano keys as rounded rectangles with PixiJS Graphics and return an array of key objects. Bind PixiJS pointerdown and pointerup events to the keys in that array so each one plays a note for as long as it's held.
+supplied	en07	pixijs-events	I've already drawn the piano keys with PixiJS Graphics and attached the array of key objects. Just bind PixiJS pointerdown and pointerup events to the keys in that array so each note lasts as long as the key is held.
+upstream	en07	pixijs-scene-graphics	Draw the piano keys as rounded rectangles with PixiJS Graphics and return an array of key objects. Leave the PixiJS pointerdown and pointerup event bindings to the teammate who'll be using that array.
+native	en07	-	From this ticket, extract only the two event names: “Draw the piano keys as rounded rectangles with PixiJS Graphics and return an array of key objects. Bind PixiJS pointerdown and pointerup events to the keys in that array so each one plays a note for as long as it's held.”
+flow	en08	debugger+email-drafter	Diagnose the overnight invoice export crash from this stack trace and give me a root cause report. Based on the cause you identify, draft an email explaining the delay to our billing partners in plain English.
+supplied	en08	email-drafter	My root cause report on the overnight invoice export crash is attached. Please just draft an email to our billing partners explaining the delay in plain English based on the cause in that report.
+upstream	en08	debugger	Diagnose the overnight invoice export crash from this stack trace and give me a root cause report. Our account manager will draft an email to the billing partners based on your findings.
+native	en08	-	Translate only the quoted text into Spanish: “Diagnose the overnight invoice export crash from this stack trace and give me a root cause report. Based on the cause you identify, draft an email explaining the delay to our billing partners in plain English.”
+flow	en09	tsdown+vite	Bundle the barcode library as ESM with tsdown and emit type declarations. In the demo app's Vite config, set up an import alias that points to the ESM entry file produced by that build.
+supplied	en09	vite	I've attached the ESM bundle and type declarations that I built with tsdown for the barcode library. All I need is an import alias in the demo app's Vite config that points to the ESM entry file in that bundle.
+upstream	en09	tsdown	Bundle the barcode library as ESM with tsdown and emit type declarations. The demo app's maintainer will set up an import alias in Vite pointing to the entry file you produce.
+native	en09	-	Rewrite the following instructions as a single sentence without changing the tool names: “Bundle the barcode library as ESM with tsdown and emit type declarations. In the demo app's Vite config, set up an import alias that points to the ESM entry file produced by that build.”

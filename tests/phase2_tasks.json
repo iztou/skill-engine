@@ -1,0 +1,18 @@
+[
+  ["下个迭代两周，三位同事各要休两天假。帮我根据团队可用工时和故事点排一下待办，定一个现实的迭代目标。","sprint-planner"],
+  ["I want to compare the distribution of delivery times across six warehouses. Which chart would make skew and outliers easy to see, and how should I label it?","visualization-expert"],
+  ["厨房剩下两颗鸡蛋和半个西红柿，想做一人份的汤，要怎么调味？",""],
+  ["这个 React 组件已经有十几个互斥的布尔属性了。我想拆成可以自由组合的子组件，共享状态由外层提供，帮我重构。","vercel-composition-patterns"],
+  ["We have a CSV of sales orders. Use pandas to group by region and month, calculate repeat purchase rates, and flag unusual changes.","data-analyst"],
+  ["想让视障玩家也能玩这个 PixiJS v8 小游戏。怎样让按钮可以用 Tab 依次聚焦，并让读屏软件念出它们的用途？","pixijs-accessibility"],
+  ["群里转发了一段新闻截图，说某项政策下月生效，帮我核实这个说法，找出原文和生效日期。","fact-checker"],
+  ["Give me three funny names for a sleepy orange kitten. One word each.",""],
+  ["我要给外部开发者写一份 REST 接口参考手册，包含请求示例、字段含义、错误码和认证步骤。","technical-writer"],
+  ["Please go through the entire repository for unnecessary abstractions and homegrown replacements for standard library functions. I only want a list of code we could delete, not a review of the latest diff.","ponytail-audit"],
+  ["我在整理旧相册。把 136 张相片装进每页放 6 张的册子里，至少需要几页？",""],
+  ["Turn my Markdown talk into a browser-based slide deck with live Vue demos, syntax-highlighted code, and presenter notes.","slidev"],
+  ["帮我把这份会议纪要整理成决议、行动项、责任人和截止日期四部分。","meeting-notes"],
+  ["刚招的后端同事下周入职，请根据这个代码仓库写一份新人上手指南，从本地启动到第一笔提交，列出应该先读的模块。","understand-onboard"],
+  ["我们要重做手机端的注册流程。先准备用户访谈问题，再画两套低保真线框图，用来做可用性测试。","ux-designer"],
+  ["What is the difference between a lunar eclipse and a solar eclipse? Explain it to a seven-year-old in two sentences.",""]
+]

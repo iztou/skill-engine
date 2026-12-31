@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "patterns": {
+    "technical-writer": [
+      [
+        "快速开始|快速入门|上手教程|快速上手|开发指南|接口文档|技术文档|文档示例|开发者文档|使用手册|安装指南|\\b(?:quick[ -]?start|getting started|technical documentation|developer guide|api reference|user manual|installation guide)\\b",
+        "撰写|写|做|创建|整理|编制|补充|补一|编写|制作|输出|完善|文档|\\b(?:create|document|draft|put together|write|prepare|generate|build|revise|update)\\b"
+      ],
+      [
+        "\\b(?:sdk|api|readme)\\b",
+        "写|更新|文档|用法|说明|教程|示例|\\b(?:document|docs|guide|tutorial|reference)\\b"
+      ],
+      [
+        "\\breadme(?:\\.md)?\\b",
+        "写|更新|维护|完善|整理|生成|write|update|polish|draft"
+      ]
+    ],
+    "email-drafter": [
+      [
+        "邮件|电邮|信件|回信|邀请函|致歉信|道歉信|感谢信|催款信|商务信|信给|\\b(?:e-?mails?|business letter)\\b",
+        "写|草拟|拟|润色|改写|回复|代发|起草|一封|答复|致歉|通知|邀请|\\b(?:compose|draft|reply|write|prepare|craft|answer|polish|respond|send)\\b"
+      ]
+    ],
+    "meeting-notes": [
+      [
+        "会议纪要|会议记录|例会纪要|例会记录|周会纪要|会后纪要|会议小结|会议要点|周会记录|整理纪要|\\b(?:meeting minutes|minutes of (?:the )?meeting|meeting (?:notes|recap|summary))\\b"
+      ],
+      [
+        "会议|周会|会后|开会|讨论会|例会|\\b(?:meeting|town hall|standup)\\b",
+        "行动项|待办|决议|要点|纪要|决策|责任人|转录|逐字稿|\\b(?:minutes|action items|decisions|summari[sz]e|notes)\\b"
+      ]
+    ],
+    "project-planner": [
+      [
+        "项目规划|项目计划|项目排期|里程碑|工作分解|项目路线图|\\b(?:milestones?|project plan(?:ning)?|project roadmap|work breakdown|project timeline)\\b"
+      ]
+    ],
+    "sprint-planner": [
+      [
+        "迭代计划|迭代规划|冲刺计划|冲刺规划|故事点|\\b(?:sprint planning|sprint backlog|story points|sprint capacity)\\b"
+      ]
+    ],
+    "data-analyst": [
+      [
+        "问卷数据|描述统计|数据分析|分组统计|数据透视表|统计分析|数据清洗|相关性分析|\\b(?:data analysis|descriptive statistics|correlation analysis|pivot table|dataset|dataframe)\\b"
+      ],
+      [
+        "(?<![a-z])(?:sql|pandas)(?![a-z])",
+        "查询|统计|分组|分析|计算|筛选|找出|提取|去重|\\b(?:select|aggregate|query|group|average|find|calculate|compute|count|filter|analy[sz]e|extract|identify)\\b"
+      ],
+      [
+        "数据|表格|csv|dataset",
+        "中位数|平均值|分位数|异常值|缺失值|分布|按.{0,12}分组|median|percentile|outliers?|distribution|missing values"
+      ]
+    ],
+    "visualization-expert": [
+      [
+        "数据可视化|选.{0,6}图表|图表类型|可视化建议|\\b(?:visuali[sz]e (?:this |the )?data|chart type|data visuali[sz]ation)\\b"
+      ]
+    ],
+    "decision-helper": [
+      [
+        "决策矩阵|决策树|利弊分析|优劣势比较|\\b(?:decision matrix|weigh the pros and cons)\\b"
+      ]
+    ],
+    "academic-researcher": [
+      [
+        "文献检索|学术论文|同行评审的论文|\\b(?:literature review|academic research|scholarly papers?|peer.reviewed (?:studies|papers?|research))\\b"
+      ]
+    ],
+    "deep-research": [
+      [
+        "深入调研|深入研究|多来源调研|跨来源调研|\\b(?:deep research|in.depth research|multiple independent sources)\\b"
+      ]
+    ],
+    "fact-checker": [
+      [
+        "核查|核验|核实|求证|查证|考证|查一查|可靠|可信|是真是假|真(?:的|实)吗|\\b(?:verify|corroborate|prove|check|evaluate|validate)\\b",
+        "标题|传言|流传|原始出处|网传|论断|引语|引文|传闻|言论|传说|帖子|传[播开]|谣言|消息|报道|说法|\\b(?:stories|reports?|claims?|headline|quotes?|rumou?rs?|allegations?|assertion|statistics?|viral|truth|accuracy)\\b"
+      ],
+      [
+        "是否有事实依据|查.*(?:是真是假|是否属实)|\\b(?:debunk|true or false|fact.checking|is (?:this |that )?(?:rumou?r|claim|news|quote) (?:true|real|accurate))\\b"
+      ]
+    ],
+    "brainstorming": [
+      [
+        "发散思维|发散一下|点子|创意方向|创意构思|产品构思|想法还不成熟|需求还不明确|\\b(?:brainstorming|ideate|ideation|explore ideas|clarify (?:my |the )?requirements)\\b"
+      ]
+    ],
+    "modeldial": [
+      [
+        "模型|model|codex|gpt|llm|claude|gemini",
+        "服务质量|响应质量|下滑|掉线|变笨|表现如何|健康状况|健康度|服务故障|变差|响应速度|响应慢|波动|可用率|延迟|近期表现|\\b(?:reliability|uptime|benchmark|rankings?|unstable|latency|performance drop|quality (?:drop|decline)|getting worse|service health)\\b"
+      ]
+    ],
+    "using-git-worktrees": [
+      [
+        "(?:git|仓库|分支|改动|代码目录|工作区|branch|repository|repo|checkout)",
+        "不打扰|两处|切来切去|不弄乱|不[去用]?碰|同时改|另[一建开]个?目录|开一个新目录|多开|同时开发|另一个目录|独立目录|额外目录|平行开发|second (?:checkout|working directory|folder)|without (?:losing|touching|disturbing)|parallel checkout|two (?:checkouts|branches)"
+      ]
+    ],
+    "manage-skills": [
+      [
+        "技能|skills?",
+        "启用|禁用|部署|停用|分组|预设|批量管理|\\b(?:presets?|enable|disable|deploy|undeploy)\\b"
+      ]
+    ],
+    "demo-mock-interview": [
+      [
+        "技术面试|模拟.{0,5}面试|扮演面试官|面试模拟|面试演练|面试官.{0,6}提问|\\b(?:practice (?:an? |for an? )?interview|act as (?:an? |my )?interviewer|interview practice)\\b"
+      ]
+    ],
+    "figma": [
+      [
+        "(?<![a-z])figma(?![a-z])",
+        "设计|图层|组件|画板|标注|样式|节点|间距|读取|获取|导出|还原|实现|尺寸|链接|变量|\\b(?:figma\\.com|inspect|components?|spacing|frame|measure|prototype|design|typography|node|file|layout|token|convert|extract|implement|asset|fetch|layer)\\b"
+      ]
+    ],
+    "code-reviewer": [
+      [
+        "审阅代码|代码审阅|评审.{0,6}pr\\b|审查.{0,6}改动|审阅.{0,5}变更|\\breview (?:my |this |the |a )?(?:pull request|diff|changes?|patch|code|pr)\\b"
+      ]
+    ],
+    "receiving-code-review": [
+      [
+        "回应评审|审阅意见|评审反馈|处理.{0,8}review|收到.{0,9}意见|reviewer feedback|review comments?"
+      ]
+    ],
+    "requesting-code-review": [
+      [
+        "请人审查|邀请.{0,6}评审|request (?:a |an )?(?:code |peer )?review"
+      ]
+    ],
+    "rust-review": [
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "审阅|审计|走查|\\b(?:inspect|audit)\\b"
+      ]
+    ],
+    "rust-best-practices": [
+      [
+        "(?<![a-z])rust(?![a-z])",
+        "生命周期|错误处理|所有权|借用|惯用法|范式|最佳实践|\\b(?:idiomatic|ownership|lifetime|borrowing|error handling|best practices|borrow checker)\\b"
+      ]
+    ],
+    "swiftui-pro": [
+      [
+        "(?<![a-z])swiftui(?![a-z])",
+        "布局|视图|导航|动画|界面|适配|性能|构建|状态|\\b(?:view|navigation|layout|animation|accessibility|performance|app|state)\\b"
+      ]
+    ],
+    "systematic-debugging": [
+      [
+        "排查|定位|复现|分析原因|为什么|找出|诊断|\\b(?:debug|diagnose|troubleshoot|investigate|reproduce)\\b",
+        "报错|失败|崩溃|异常|故障|问题|错误|卡死|泄漏|\\b(?:errors?|crash|crashes|failing|failed|failure|bug|regression|exception|leak)\\b"
+      ]
+    ],
+    "test-driven-development": [
+      [
+        "先.{0,5}失败.{0,10}再.{0,5}(?:通过|写实现)|红灯.{0,8}绿灯|\\b(?:test.driven|red.green.refactor|tests? first|failing test (?:first|before))\\b"
+      ]
+    ],
+    "verification-before-completion": [
+      [
+        "完成之前|交付前|提交之前|宣布完成|声称完成|\\bbefore (?:claiming|declaring|marking|reporting|saying)\\b",
+        "证据|验证|核实|检查|验收|verify|verif[yi]|evidence"
+      ]
+    ],
+    "finishing-a-development-branch": [
+      [
+        "\\b(?:wrap up|finish|merge|integrate|finali[sz]e) (?:a |my |the |this )?(?:development |feature )?branch\\b"
+      ]
+    ],
+    "executing-plans": [
+      [
+        "照着.{0,6}计划做|执行这[份个项].{0,5}计划|按.{0,5}计划实施|\\b(?:follow|execute|implement) (?:this |the |our )?(?:approved |existing |implementation )?plan\\b"
+      ]
+    ],
+    "ego-browser": [
+      [
+        "浏览器|网页|网址|页面|https?://|browser|web ?page",
+        "截屏|截个图|截图|点开|点击|按钮|点一下|表单|采集|抓取|提取表格|网页操作|screenshot|take a snapshot|fill (?:in|out)|click|extract the table"
+      ]
+    ],
+    "vite": [
+      [
+        "(?<![a-z0-9])vite(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "vitest": [
+      [
+        "(?<![a-z0-9])vitest(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "vitepress": [
+      [
+        "(?<![a-z0-9])vitepress(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "unocss": [
+      [
+        "(?<![a-z0-9])unocss(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "pinia": [
+      [
+        "(?<![a-z0-9])pinia(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "pnpm": [
+      [
+        "(?<![a-z0-9])pnpm(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "turborepo": [
+      [
+        "(?<![a-z0-9])turborepo(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "tsdown": [
+      [
+        "(?<![a-z0-9])tsdown(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "nuxt": [
+      [
+        "(?<![a-z0-9])nuxt(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "slidev": [
+      [
+        "(?<![a-z0-9])slidev(?![a-z0-9])",
+        "配置|怎么|如何|使用|部署|构建|导入|打包|主题|快捷|状态|选项|启动|改造|开发|测试|写|实现|设置|缓存|工作区|安装|管理|依赖|自定义|接入|优化|规范|搭建|扩展|路由|创建|运行|修改|初始化|样式|编译|加一个|添加|模块|插件|别名|版本|升级|渲染|文档|库|数据|项目|组件|集成|\\b(?:set up|setup|configure|config|settings?|options?|shortcuts?|use|install|integrate|build|create|add|customi[sz]e|change|generate|write|test|tests|mock|plugins?|workspace|store|state|action|theme|app|project|cache|alias|assets?|package|run|dependencies|upgrade|dev server|install|import|export|bundle|resolve|optimi[sz]e)\\b"
+      ]
+    ],
+    "vue-router-best-practices": [
+      [
+        "\\bvue[ -]?router\\b|vue.{0,5}(?:导航|路由|守卫)|(?:导航|路由).{0,6}vue"
+      ]
+    ],
+    "vue-testing-best-practices": [
+      [
+        "vue.{0,16}(?:测试|mock|断言)|(?:测试|mock|断言).{0,12}vue|\\bvue test utils\\b"
+      ]
+    ],
+    "vueuse-functions": [
+      [
+        "vueuse|useeventlistener|uselocalstorage|usemouse|usefetch\\b",
+        "怎么|使用|监听|实现|函数|组合|写|组件|use|implement|add|composable"
+      ]
+    ],
+    "vue": [
+      [
+        "(?<![a-z0-9])vue(?:\\.js|3)?(?![a-z0-9])",
+        "组合式|响应式|组件|计算属性|组件通信|插槽|双向绑定|生命周期|编写|实现|\\b(?:component|composition api|reactivity|computed|props|slot|composable|ref|script setup)\\b"
+      ]
+    ],
+    "vue-best-practices": [
+      [
+        "(?<![a-z0-9])vue(?:\\.js|3)?(?![a-z0-9])",
+        "规范|最佳实践|代码风格|项目结构|\\b(?:best practices|coding style|project structure)\\b"
+      ]
+    ],
+    "gpui-kit": [
+      [
+        "(?<![a-z])gpui[ -]?kit(?![a-z])"
+      ]
+    ],
+    "gpui-kit-design-guides": [
+      [
+        "gpui",
+        "设计指南|设计规范|设计语言|设计系统|design (?:guide|guidelines|system)"
+      ]
+    ],
+    "deploy-to-vercel": [
+      [
+        "(?<![a-z])vercel(?![a-z])",
+        "部署|发布|推到|上线|托管|生产环境|\\b(?:deploy|deploying|deployment|publish|ship|host|launch|production|go live)\\b"
+      ]
+    ],
+    "vercel-cli-with-tokens": [
+      [
+        "(?<![a-z])vercel(?![a-z])",
+        "\\benv\\b|环境变量|自定义域|绑定域|domain|environment variables?|\\blogs?\\b"
+      ]
+    ],
+    "vercel-react-best-practices": [
+      [
+        "(?<![a-z])(?:react|next\\.?js)(?![a-z])",
+        "性能|减少.{0,5}渲染|瀑布流|优化|重渲染|performance|rerender|re-render|waterfalls?|optimi[sz]"
+      ]
+    ],
+    "vercel-react-native-skills": [
+      [
+        "(?<![a-z])react[ -]?native(?![a-z])",
+        "应用|列表|组件|动画|性能|构建|开发|写|实现|优化|调试|app|list|build|component|performance|animation|optimi[sz]"
+      ]
+    ],
+    "vercel-react-view-transitions": [
+      [
+        "react",
+        "视图过渡|页面过渡|view[ -]?transitions?"
+      ]
+    ],
+    "web-design-guidelines": [
+      [
+        "网站|网页|页面|界面|前端|\\b(?:website|web|ui|site|page)\\b",
+        "无障碍|可用性审查|可访问性|可访问性审计|wcag|accessibility|a11y|design guidelines"
+      ]
+    ],
+    "pixijs-events": [
+      [
+        "pixi(?:\\.?js)?",
+        "事件|指针|点击|交互|命中测试|\\b(?:events?|pointer\\w*|click|hit testing|interaction)\\b"
+      ]
+    ],
+    "pixijs-performance": [
+      [
+        "pixi(?:\\.?js)?",
+        "性能|帧率|卡顿|卡帧|优化|掉帧|帧时间|\\b(?:performance|fps|optimi[sz]e|lag|framerate|frame rate)\\b"
+      ]
+    ],
+    "pixijs-assets": [
+      [
+        "pixi(?:\\.?js)?",
+        "资源|纹理加载|图集|预加载|assets?|spritesheet|preload|load.{0,8}textures?"
+      ]
+    ],
+    "pixijs-scene-sprite": [
+      [
+        "pixi(?:\\.?js)?",
+        "精灵|(?<![a-z])sprites?(?![a-z])"
+      ]
+    ],
+    "pixijs-scene-graphics": [
+      [
+        "pixi(?:\\.?js)?",
+        "矢量|绘制|图形|矩形|graphics|draw shapes?"
+      ]
+    ],
+    "pixijs-scene-text": [
+      [
+        "pixi(?:\\.?js)?",
+        "字体|文字|文本|排版|bitmaptext|text rendering|fonts?"
+      ]
+    ],
+    "pixijs-scene-mesh": [
+      [
+        "pixi(?:\\.?js)?",
+        "网格|mesh"
+      ]
+    ],
+    "pixijs-scene-gif": [
+      [
+        "pixi(?:\\.?js)?",
+        "(?<![a-z])gif"
+      ]
+    ],
+    "pixijs-scene-container": [
+      [
+        "pixi(?:\\.?js)?",
+        "场景树|容器|\\bcontainers?\\b"
+      ]
+    ],
+    "pixijs-filters": [
+      [
+        "pixi(?:\\.?js)?",
+        "滤镜|模糊|发光|\\bfilters?\\b|blur|glow"
+      ]
+    ],
+    "pixijs-ticker": [
+      [
+        "pixi(?:\\.?js)?",
+        "帧循环|每帧|定时器|\\bticker\\b|game loop"
+      ]
+    ],
+    "pixijs-accessibility": [
+      [
+        "pixi(?:\\.?js)?",
+        "无障碍|可访问性|accessibility|a11y"
+      ]
+    ],
+    "pixijs-migration-v8": [
+      [
+        "pixi(?:\\.?js)?",
+        "升级|迁移|migrat|upgrade"
+      ]
+    ],
+    "pixijs-blend-modes": [
+      [
+        "pixi(?:\\.?js)?",
+        "混合模式|blend modes?"
+      ]
+    ],
+    "pixijs-application": [
+      [
+        "pixi(?:\\.?js)?",
+        "初始化|创建应用|初始化画布|application\\.init|initiali[sz]e"
+      ]
+    ],
+    "pixijs-custom-rendering": [
+      [
+        "pixi(?:\\.?js)?",
+        "自定义渲染|着色器|custom render|shaders?"
+      ]
+    ],
+    "pixijs-color": [
+      [
+        "pixi(?:\\.?js)?",
+        "颜色转换|色彩转换|color conversion"
+      ]
+    ],
+    "understand-onboard": [
+      [
+        "快速熟悉|新人|上手|入门|新同事|onboard|new to|orientation",
+        "代码库|项目|仓库|repository|repo\\b|codebase"
+      ]
+    ],
+    "understand-dashboard": [
+      [
+        "(?:知识图谱|依赖图).{0,6}(?:仪表盘|交互可视化)|knowledge graph dashboard"
+      ]
+    ],
+    "understand-diff": [
+      [
+        "代码变更|这次改动|变更|修改|改动|提交|\\b(?:diff|change|patch)\\b",
+        "影响|波及|受影响|affected|impact|blast radius"
+      ]
+    ],
+    "openbot-export": [
+      [
+        "openbot",
+        "迁移|转移|导入|导出|搬到|搬进|迁到|搬家|\\b(?:move|migrate|export|import|transfer|bring)\\b"
+      ]
+    ],
+    "mcp-builder": [
+      [
+        "(?<![a-z0-9])mcp(?![a-z0-9])",
+        "创建|编写|开发|构建|搭建|实现|配置|接入|调试|安装|\\b(?:implement|setup|configure|set up|build|create|develop|debug|install|write|integrate)\\b"
+      ]
+    ],
+    "handoff": [
+      [
+        "新会话|下个会话|下一(?:次|个)会话|下游应用|项目交接|会话交接|开发交接|handoff\\.md|fresh session|downstream app|\\bhandoff\\b",
+        "整理|文档|文件|写|转交|移交|接手|交付|交接|移送|推送|交给|传给|继续开发|write|prepare|hand off|transfer|deliver|send|export|create|generate"
+      ]
+    ],
+    "plugin-creator": [
+      [
+        "插件|\\bplug-?in\\b",
+        "(?<![a-z])(?:qoder|qwen ?work|deepseek|dsh|zcode|workbuddy)(?![a-z])|千问",
+        "写|生成|制作|开发|创建|构建|打包|搭建|新建|开发|做|创建|实现|build|create|develop|package|write|make|scaffold"
+      ]
+    ],
+    "create-skill": [
+      [
+        "技能|(?<![a-z])skills?(?![a-z])",
+        "(?<![a-z])(?:warp|cline|soloent|qwen ?work)(?![a-z])|千问",
+        "写|新建|起草|创建|制作|迭代|开发|生成|实现|做|扩展|build|create|develop|write|make|scaffold"
+      ]
+    ],
+    "digital-eguide": [
+      [
+        "导览|导读|电子手册|数字手册|电子指南|指南页|e-?guide|digital guide",
+        "左[边侧]|封面|rtl|从右|阿拉伯|希伯来|波斯语|right.to.left|arabic|cover on the left"
+      ]
+    ],
+    "hatch-pet": [
+      [
+        "宠物|(?<![a-z])pets?(?![a-z])",
+        "孵化|生成|打包|制作|集成|创建|设计|接入|做一|创建|create|make|hatch|integrate|package|generate",
+        "codex|chatgpt|open ?design|八方向|桌面宠物"
+      ]
+    ],
+    "web-prototype": [
+      [
+        "网页原型|页面原型|交互原型|网站原型|web prototype|html prototype|interactive prototype",
+        "入口|作品名|原型|index\\.html|kebab.case|slug|prototype"
+      ]
+    ],
+    "html-ppt-taste-editorial": [
+      [
+        "html|网页",
+        "幻灯片|演示文稿|演示稿|ppt|slide deck|slideshow|slides",
+        "滚轮|键盘|触摸|翻页|静态预览|键盘|keyboard|scroll|swipe|static preview"
+      ]
+    ],
+    "frontend-design": [
+      [
+        "前端|网页|落地页|界面|首页|landing page|frontend|web (?:page|interface)|website",
+        "品牌视觉|视觉识别|clacky|open ?design|现有设计|design\\.md|visual identity|design tokens"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+#!/bin/sh
+# Convenience entry point for this checkout. No dependency installation or downloads.
+set -eu
+root=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+python="$root/.venv/bin/python"
+if [ ! -x "$python" ]; then
+  echo 'Run ./setup.sh first, or use python3 -m skill_engine for lexical mode.' >&2
+  exit 1
+fi
+if [ "${1:-}" = service ]; then
+  shift
+  exec "$python" -I -B "$root/desktop_service.py" "$@"
+fi
+export PYTHONPATH="$root"
+if [ "${1:-}" = console ]; then
+  # Let the CLI prefer an explicit workspace or a standalone installation.
+  shift
+  set -- console --checkout-workspace "$root/.console" "$@"
+fi
+case "${1:-}" in
+  route|offer|search|doctor|mcp|http|load|hook|proxy|console) set -- "$@" --model "$root/.models/mini" --cache "$root/.cache" ;;
+esac
+exec "$python" -B -s -P -m skill_engine "$@"

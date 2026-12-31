@@ -1,0 +1,82 @@
+[
+  [
+    "购物车金额为零时不能再叠加优惠券。请先写一条会失败的测试，再补最少的实现让它通过，最后整理重复代码。",
+    "test-driven-development"
+  ],
+  [
+    "这是昨天合进来的 Git diff。请帮我追踪被改动的方法都有哪些调用方，列出这次变更可能波及的模块和回归风险。",
+    "understand-diff"
+  ],
+  [
+    "把字符串 build-09、build-12、build-03 按末尾数字从大到小排序，用空格分隔即可。",
+    ""
+  ],
+  [
+    "我们这个分支的需求都完成了，检查也全绿了。现在是直接合并、提 PR 还是留着以后再合？帮我梳理收尾的选项和清理步骤。",
+    "finishing-a-development-branch"
+  ],
+  [
+    "Please proofread the attached newsletter for grammar, inconsistent capitalization and wordy sentences. Preserve our conversational tone.",
+    "editor"
+  ],
+  [
+    "PixiJS 项目从 7 升到 8 以后，旧的 Application 构造参数和 beginFill 都出问题了，帮我整体迁移到新版写法。",
+    "pixijs-migration-v8"
+  ],
+  [
+    "Please convert 2.5 GiB to MiB. Give just the number and unit.",
+    ""
+  ],
+  [
+    "用 Vue 3 做的订单表单在请求失败时需要保留输入。帮我给组件补自动化测试，模拟接口超时，并断言重试按钮出现。",
+    "vue-testing-best-practices"
+  ],
+  [
+    "这家初创公司今年面临大厂低价竞争。请从客户细分、产品差异化和渠道投入三个角度制定未来两年的市场战略。",
+    "strategy-advisor"
+  ],
+  [
+    "把“本次提交仅调整登录页的按钮文案”翻译成英文，作为一行提交说明。",
+    ""
+  ],
+  [
+    "Our Rust service now returns a custom error enum. Review the patch for idiomatic error propagation, unnecessary clones and public API compatibility, with fixes ranked by severity.",
+    "rust-review"
+  ],
+  [
+    "订单详情页从 /orders/17 跳到 /orders/18 时仍展示上一个订单。用的是 Vue Router 4，路由参数变了但组件被复用，应该怎样处理参数更新？",
+    "vue-router-best-practices"
+  ],
+  [
+    "这周有三台构建机，每台每小时最多完成 8 次构建。三台都连续跑 5 小时一共能完成多少次？",
+    ""
+  ],
+  [
+    "客户要把线下门店的库存系统换成云端版本，计划五个月完成。请拆解项目阶段，标注任务依赖、预估工期和验收里程碑。",
+    "project-planner"
+  ],
+  [
+    "有人把一张旧照片配上文字称是昨晚的洪水现场。请查证最早发布的时间和地点，判断配文是否属实并附证据。",
+    "fact-checker"
+  ],
+  [
+    "把下面这几行里的重复工单号去掉，按第一次出现的顺序输出。OPS-2、WEB-4、OPS-2、OPS-8、WEB-4。",
+    ""
+  ],
+  [
+    "把我们刚做好的活动页发到 Vercel 的预览环境，给产品经理一个能打开的链接，别替换线上站点。",
+    "deploy-to-vercel"
+  ],
+  [
+    "A client asked us to revise the delivery date. Draft a short professional reply by email confirming the new deadline and asking who will sign off on the final deliverable.",
+    "email-drafter"
+  ],
+  [
+    "下面这段 JSON 只需要用两个空格缩进，别动键名和字段顺序。{\"env\":\"test\",\"ports\":[8000,8080]}",
+    ""
+  ],
+  [
+    "我把今天的跨部门讨论录音转成文字了，帮我整理大家最后拍板的事项、还有分歧的问题，以及每个后续任务由谁在什么时候完成。",
+    "meeting-notes"
+  ]
+]

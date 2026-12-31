@@ -1,0 +1,12 @@
+en	email-drafter	data-analyst	Draft an email to the operations team about last month's returns	used pandas to calculate the weekly return rates	the pandas analysis of weekly return rates	analysis
+en	technical-writer	code-reviewer	Write an API reference for the currency converter	reviewed the pull request for correctness	the review of the pull request	findings
+en	project-planner	meeting-notes	Create a project plan for the museum move with milestones and owners	prepared the meeting minutes from our kickoff call	the kickoff meeting minutes	notes
+en	email-drafter	decision-helper	Write an email to the preferred supplier asking about the warranty	compared the two suppliers using a weighted decision matrix	the weighted decision matrix for the two suppliers	table
+en	visualization-expert	data-analyst	Design a bar chart of our monthly recycling totals	run a SQL query to calculate tons collected by month	the SQL query results for monthly tons collected	results
+en	python-expert	technical-writer	Implement a Python script to sync the weather readings	written an API reference for the weather station	the API reference for the weather station	documentation
+zh	email-drafter	data-analyst	请起草一封邮件向值班组解释出勤情况	用 pandas 分析每月缺勤次数	pandas 月度缺勤分析	分析
+zh	technical-writer	code-reviewer	写一份退款接口的 API 文档	审查这个拉取请求的代码质量	这次拉取请求的代码审查意见	审查报告
+zh	project-planner	meeting-notes	制定修缮食堂的项目计划和里程碑	把协调会的录音整理成会议纪要	协调会的会议纪要	纪要
+zh	email-drafter	decision-helper	给中选的场馆写一封确认档期的邮件	用加权决策矩阵比较三家场馆并选一家	比较三家场馆的加权决策矩阵	对比表
+zh	visualization-expert	data-analyst	绘制各区事故数量的柱状图	用 SQL 按区统计事故总数	各区事故数量的 SQL 汇总结果	统计结果
+zh	python-expert	technical-writer	用 Python 编写一个定时拉取快递状态的脚本	写一份物流接口的 API 文档	物流接口的 API 文档	文档

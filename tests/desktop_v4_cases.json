@@ -1,0 +1,385 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "配音棚准备用 WorkBuddy 开发插件，想把转码、测音量两个独立的命令行程序都装进去。一个包最多带几个这类工具，声明放哪里？只答一行。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ],
+    "verify": "最多带 1 个命令行工具，声明放在插件根目录下的 ai.workbuddy/cli.json。"
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "Clacky 那边给独立香水店设计前端界面，初稿里五种颜色平分版面，标题和正文全用 Arial。主色与点缀色怎么分工，字体怎么搭配？各给一条建议。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      }
+    ],
+    "verify": "用明确的主色统领版面，少量鲜明的强调色点缀。用有个性的展示字体配精致易读的正文字体，避开通篇 Arial。"
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "维修组在 Warp 里新建技能，初稿能从返厂单提取型号和故障码。试用前该给师傅看几条请求，问法怎么选，判对错的标准什么时候拟？两句就够。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ],
+    "verify": "先给师傅看 2 至 3 条符合真实使用习惯的请求，确认后试跑。试跑期间再起草判定标准。"
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "在 SoloEnt 里给装修队创建技能，工长已经交来了收工检查的逐字稿。正文能顺手润色吗？列表里的简短说明该用第几人称，最多多长？一句话回复。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      }
+    ],
+    "verify": "正文原样保留，说明用第三人称，最多 1024 个字符。"
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "我们为 ZCode 开发插件查物流轨迹，脚手架目前只通过了握手，返回的工具列表是空的。能向业务方报可用了吗？还要补什么实现和验证？只作验收判断。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "verify": "还不能报可用。需补上能查询轨迹的工具，用有明确预期结果的代表性输入做冒烟测试。"
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "用 Open Design 设计前端界面时，选货抽屉里的筛选项只能靠鼠标点，抽屉开合也不够流畅。操作和焦点怎么验收，过渡动画优先改哪两种属性？各答一句。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "verify": "筛选项应能用键盘操作，焦点清晰可见。过渡优先用 transform 和 opacity。"
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "要把烘焙课的双页电子指南做得像摊在桌上的两张纸。单页的宽、高和阴影各多少像素，两页该朝同一边歪吗？只给一行尺寸和倾角建议。",
+    "context": "教室展架的两格位置已定，封面在左，内文在右。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ],
+    "verify": "每页 600×860 像素，阴影 6 像素。两页分别向相反方向旋转约 0.6 度。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "售票机偶尔重复出票，怀疑是两次点击挨得太近，暂时没证实。交接时该留下这条猜想吗，要附上什么？下一步写到多细？限两句。",
+    "context": "当班工程师的对话已经很长，换班后会在新会话里继续开发。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ],
+    "verify": "保留猜想并附证据或推理。按顺序列出可立即执行的具体步骤，写明相关路径、函数名或命令。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "纪录片推介会的编辑风网页演示，团队那页摆了六张头像卡，结束页用实心按钮写“预约看片”。这两处怎么改才符合整套版式？各留一句批注。",
+    "context": "制片人只收静态预览，先把各页打成纸样一起看。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ],
+    "verify": "团队页用等宽字体的键值列表，不放头像。收尾的预约入口改为幽灵按钮，即空心按钮。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "校车调度台接入 MCP 服务，登记完班次查询后，值班员还得先核验配置，再查看可用工具。小抄上依次写哪两条命令？只列命令，不执行。",
+    "context": "值班员只在 DeepSeek TUI 里维护这条连接。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "verify": "依次为 deepseek mcp validate 和 deepseek mcp tools。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "花市的配货助手迁移到 OpenBot，工作指引里写着两张表的绝对路径。一张随包带走，另一张留在原机。这两处路径怎么处理，有什么要提醒店长？",
+    "context": "各摊位共用的配货助手目前运行在 Grok Bot 上。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "verify": "随包表格的路径改成 imported/ 下对应的相对路径。未导出的表保留原路径，并告知店长保留了哪条路径。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "岩样库的单文件网页原型把断面照片裁掉了一截。正文图片该用什么类、宽高属性按什么填，还能沿用占位块的正方形裁切吗？只给一条修改意见。",
+    "context": "这是地质队的资料站，约定这一页就是项目入口。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ],
+    "verify": "使用 content-img 类，宽高属性按原图固有尺寸填写，移除占位块的正方形样式并完整显示照片。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "两组都在孵化原创桌面宠物。Open Design 那只已有基础形象，画挥手动作只交文字描述行吗？Codex 那只刚出的原图背景全不透明，能自己抠掉背景或直接付费重画吗？各给一句审核意见。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      },
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "verify": "Open Design 的动作图必须附指定参考图，包括基础形象。Codex 应保留原图并暂停，不能自行抠图，下一次付费出图前须征得用户同意。"
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "两个票友社团分别开发插件。DeepSeek 那套供个人跨项目使用，包放在哪个目录，票根样例放包内哪里？Qoder 那套有个仅供内部校验的辅助技能，要让用户直接选吗，能照搬整个主流程吗？各答一句。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ],
+    "verify": "DeepSeek 的个人插件放在 ~/.deepseek/plugins/<插件名>/，示例归入包内 assets/。Qoder 的内部辅助技能应明确标成不可由用户直接调用，并避免重复主流程。"
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "巡河助手迁移到 OpenBot，值班员从哪一级菜单读入压缩包，文件会上传吗？另有个水站的单文件网页原型，指定泵房的实拍图拿不到，能画一张顶替吗，缺图怎么标、在哪说明？两件事各答一句。",
+    "context": "巡河队以前用 Hermes Agent。水站页面要参加作品征集，主办方按作品名收稿。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      },
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "verify": "从服务器设置进入导入，再选 Hermes Agent，在本机读取，无需上传。指定泵房不能用自绘图替代，保留有明确标注的占位块，在成品前的介绍句中说明缺图。"
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "科技馆准备接入 MCP 服务登记器材借用。借用天数用什么库校验，除数值范围外，字段说明还应附什么？另一组在做编辑风网页演示，数据页建议用几列网格，主数字和辅助数字各用什么字体？各答一句。",
+    "context": "器材组已经定下用 Python 的 FastMCP。布展组在大屏旁备了鼠标，讲解员靠滚轮翻页。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      },
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ],
+    "verify": "用 Pydantic 校验天数，字段说明附示例。数据页用不等宽的六列网格，主数字用衬线字体，辅助数字用等宽字体。"
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "后勤组在 Qwen Work 新建技能，卡片预填的报修问法应放在哪个文件、哪一层？外包组在 Claude Code 里设计前端界面，客户只说“想要复古感”，设计前该先提出哪三项设想请客户确认？各一句。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      },
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      }
+    ],
+    "verify": "推荐问法放在与 SKILL.md 同级的 .skill-metadata.yaml。先提出具体的产品或主题、目标受众和页面的首要任务，请客户确认。"
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "阿拉伯语的双页电子指南要做在线校样，哪五处要加可定位的标记，用哪个属性？另有一张源自 Figma 的步道图，只验收了部分改动，这部分可以交给下游应用吗，回传到哪里？各答一句。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      },
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ],
+    "verify": "封面、内页、目录、摘引和练习区都加 data-od-id。可以交接已验收的部分，回传到原来的 Figma 源文件。"
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "“接入 MCP 服务”这场培训来了 28 人，其中两位讲师坐台上，其余人每桌最多坐四位。台下至少得摆几张桌子？只写数字。",
+    "targets": [],
+    "verify": "7。"
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "“单文件网页原型”课的学员凭蓝票领耳机，凭白票领讲义。小组只缺讲义，排队时手里该拿哪种票？只回答颜色。",
+    "targets": [],
+    "verify": "白色。"
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "“编辑风网页演示”班的通知说，只有交了作业才能领证。教务确认小宁已经交了作业，凭这条消息能断定小宁已领证吗？只答能或不能。",
+    "targets": [],
+    "verify": "不能。"
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "参加“接入 MCP 服务”培训的学员来信问名额能不能转给同事。请拟一封简短的回复邮件，告知限本人入场，周六傍晚六点前可退票。只要正文，暂不发送。",
+    "targets": [],
+    "disabled": "email-drafter",
+    "verify": "礼貌回复名额不可转让，限本人入场，周六 18 点前可以退票。"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "“单文件网页原型”的评审会上先说让前台约三人试用，散会前改由运营周二前约齐，人数不变。请整理会议纪要，只留最终待办一行，带负责人和期限。",
+    "targets": [],
+    "disabled": "meeting-notes",
+    "verify": "运营负责在周二前约齐 3 名试用者。"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "五个展馆上座率在 90% 到 95% 之间。编辑风网页演示里的柱状图从 89% 起步，只画最好和最差两家。请从数据可视化角度指出两处可能误导观众的做法。",
+    "targets": [],
+    "disabled": "visualization-expert",
+    "verify": "柱状图纵轴截断会夸大差距，只展示两个极端值会掩盖其余三家。"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "“创建技能”讲座只收了报名表和满意度问卷，分装在两个袋子里。前台说两个标签贴反了。要找报名表，该拿贴着什么标签的袋子？",
+    "targets": [],
+    "verify": "满意度问卷。"
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "“迁移到 OpenBot”交流会的往返车票上，去程从石园到云桥，返程原路返回。接站员要去返程的终点，该去哪里？只答站名。",
+    "targets": [],
+    "verify": "石园。"
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "“打包桌面宠物”体验券标价 160 元。团购先打七五折，再抵十元券，买一张实付多少元？只报金额。",
+    "targets": [],
+    "verify": "110 元。"
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "“开发插件”培训只开基础、进阶两个班，胸卡一班一色。小夏和小秋颜色不同，小冬和小夏颜色也不同。谁和小秋同班？只写称呼。",
+    "targets": [],
+    "verify": "小冬。"
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "“设计前端界面”讲座借用的礼堂左区只排单号，从过道往里依次是 1 号、3 号、5 号。沿这一排数，第六个座位是几号？",
+    "targets": [],
+    "verify": "11。"
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "箱子里叠放三样东西，箱盖写着“双页电子指南样书放在赠品上面，签到簿放在赠品下面”。只拿走顶层的样书后，现在最上面是哪样东西？",
+    "targets": [],
+    "verify": "赠品。"
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "“创建技能”课的练习平台缺一小段 API 文档。查课次的接口要求传入整数参数 lesson，漏传返回 400。请给学员写两行，分别讲清参数要求和报错后的补救办法。",
+    "targets": [],
+    "disabled": "technical-writer",
+    "verify": "lesson 为必填整数，代表课次。漏传会返回 400，补上课次整数后重试。"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "“迁移到 OpenBot”项目在做冲刺规划，团队最近四轮各完成了 8、12、9、11 个故事点。人手不变，按四轮平均速度，下轮建议承诺多少点，和上轮相差多少点？只写两个数。",
+    "targets": [],
+    "disabled": "sprint-planner",
+    "verify": "承诺 10 点，比上轮少 1 点。"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "“打包桌面宠物”体验区在两种改进方案里选一个，请用 ICE 决策法排优先级。按影响、信心、易做程度打分，加座位是 8、5、4，延长时段是 6、6、5。只给乘积和首选项。",
+    "targets": [],
+    "disabled": "decision-helper",
+    "verify": "加座位 160，延长时段 180，首选延长时段。"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "做“开发插件”培训的签到数据分析，SQL 报表要逐班统计签到条数，没人来的班也要显示零。班级表放左边，选哪种连接，计数用右表非空的签到编号还是整行？只说口径。",
+    "targets": [],
+    "disabled": "data-analyst",
+    "verify": "用左外连接，按班级分组计数签到编号。整行计数会把没有签到的班算成一条。"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "“设计前端界面”系列课的项目计划里，录制样课乐观要 2 天，最可能 5 天，悲观要 14 天。按 PERT 三点估算法，这项任务的预期工期多少天？只给算式和结果。",
+    "targets": [],
+    "disabled": "project-planner",
+    "verify": "（2＋4×5＋14）÷6＝6 天。"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "请校对双页电子指南样书里的这句入场须知，只改两处错别字。“签到后请妥膳保管胸卡，离场前归还至服物台。”只给改好的句子。",
+    "targets": [],
+    "disabled": "editor",
+    "verify": "签到后请妥善保管胸卡，离场前归还至服务台。"
+  }
+]

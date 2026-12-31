@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "skill-engine": {
+      "command": "/absolute/path/to/skill-engine/engine",
+      "args": ["mcp", "--agent", "codex"]
+    }
+  }
+}

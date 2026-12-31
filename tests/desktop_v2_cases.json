@@ -1,0 +1,293 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "在 Warp 里迭代客服退款技能时，触发描述总被相似投诉误导，首轮评估应准备多少条请求、如何划分训练和留出集、反例怎么选？只需两句建议。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ],
+    "verify": "共 20 条，训练与留出为 60% 和 40%，负例包含措辞相近但意图不同的请求。"
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "我们在 Qwen Work 里创建报销技能，正文连同各地票据政策已有八百行，主文件建议控制在多少行以内，附录之间能层层转引吗？两句说明即可。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      }
+    ],
+    "verify": "正文少于 500 行，详细政策单独存放并从主文件直接引用，避免多层嵌套。"
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "Open Design 要改版已有会员中心的前端界面，旧站有自己的组件和色板，设计依据应以什么为准，按钮除默认态还要验收哪些状态？只列两点。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "verify": "沿用现有设计令牌、组件或项目设计规范，交互验收包括悬停、聚焦、按下和禁用。"
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "给 Codex 做的桌面宠物样稿用了绿幕底色，尾巴边缘有半透明绒毛，动画单帧规格和透明度分别怎样才算合格？仅作两句评审。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "verify": "单格 192×208 像素，轮廓外应原生透明且不能保留绿幕，保留绒毛自然半透明边缘。"
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "用 FastMCP 开发的库存查询服务要做 MCP 验收，整套评测应有多少题、用哪种文件格式，标准答案怎样才便于自动判分？仅答两句。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      }
+    ],
+    "verify": "10 题，XML 格式，答案稳定、唯一且能直接用字符串比较验证。"
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "我们准备给 Qoder 开发一个排班插件，清单应位于包内的哪个位置，尚未实现的组件可以先声明路径吗？只要两句评审意见。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ],
+    "verify": "清单位于 .qoder-plugin/plugin.json，只能声明确实存在的组件路径。"
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "旅游双页电子指南的封面和内页各放哪边，内页摘引放哪一侧、用什么字重或字形强调？仅答两句。",
+    "context": "这期旅行特刊为阿拉伯语原刊，整本采用当地的阅读方向。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ],
+    "verify": "封面居右、内页居左，摘引靠左，用常规或细体，避免斜体。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "同一份设计作品再次交接成功后，清单中哪个字段要追加记录，哪个来源标识必须保持不变？只说字段和处理方式。",
+    "context": "活动海报已通过验收，设计团队曾经将它送到下游应用 Figma。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      }
+    ],
+    "verify": "在 ArtifactManifest.exportTargets[] 追加本次记录，保留历史记录，sourcePluginSnapshotId 不变。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "编辑风网页演示切换页面时，正文与页码圆点怎样保持一致，淡入建议持续多久？请用两句描述验收标准。",
+    "context": "展厅的演讲台配了触摸屏，后台工作人员还会通过键盘翻页。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ],
+    "verify": "各种翻页方式共享同一活动页，圆点选中状态与当前页同步，淡入约 400 毫秒。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "远程 MCP 服务的 HTTP 连接要默认接受哪两种响应类型，每家服务商的专属请求头应配在哪个文件里？只需一句答复。",
+    "context": "仓储团队的客户端是 DeepSeek TUI，承运商提供远程查询服务。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "verify": "Accept 包含 application/json 和 text/event-stream，专属请求头放在用户目录下的 .deepseek/mcp.json 中。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "客服机器人迁移到 OpenBot 时，暂停中的定时任务和纯脚本任务分别怎么处理，哪些情况要告知负责人？只答两句。",
+    "context": "公司目前在 Hermes Agent 上维护各个客服岗位的独立档案。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      }
+    ],
+    "verify": "保留暂停的任务并设为非活动，跳过纯脚本任务，告知负责人跳过了哪些任务。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "单文件网页原型交付时，实景照片应该怎样保存在成品里，项目根目录还要另留一份 HTML 草稿吗？仅答两句。",
+    "context": "线上展馆采用按作品命名的发布流程，每个作品在展馆内有自己的独立页面。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "verify": "把实景图片作为 data URI 嵌入成品 HTML，不在项目根目录另生成草稿。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "排班插件计划同时适配 DeepSeek 和 WorkBuddy。前者放进项目的插件目录就能自动生效吗，后者的连接器运行参数和授权展示信息分别归哪个文件？各答一句，只作方案评估。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ],
+    "verify": "DeepSeek 不会自动激活，需要被其他机制显式引用。WorkBuddy 运行配置归 mcp.json，展示与授权归 plugin.json 的 connectors 数组。"
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "我们要为 ZCode 和 Qwen Work 分别制作插件。前者交付本地测试市场后，谁来添加市场和安装插件，后者新包的清单放在哪，维护旧 Qoder 包时要换格式吗？各答一句即可。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qwen Work 插件"
+      }
+    ],
+    "verify": "ZCode 的市场添加和安装由用户手动完成。Qwen Work 新包放 .qwenwork-plugin/plugin.json，旧包沿用原清单格式。"
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "本周有两件开发收尾工作。为 Cline 创建仅供本项目用的技能，目录默认怎么安排？给下一位工程师的项目交接文档叫什么，失败过的方案要记录到什么程度？各答一句，不生成文件。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      },
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ],
+    "verify": "项目默认放 .soloent/skills/<name>/SKILL.md。交接文件为 HANDOFF.md，具体写明尝试、失败现象以及原因。"
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "书展有两份物料要评审。编辑风网页演示在静态预览时应露出几页？另一本封面在左的英文双页电子指南，内页摘引放哪边，字形、颜色和署名有什么要求？各答一句。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      },
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      }
+    ],
+    "verify": "静态预览要显示全部页面。摘引居右，用大号斜体和强调色，附上署名。"
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "新店上线前有两项设计评审。Clacky 的前端界面里，纯 HTML 与 React 各优先采用什么动效方案？单文件网页原型作为项目入口交付时，默认文件名和本地实景图的引用方式是什么？各答一句。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      },
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      }
+    ],
+    "verify": "纯 HTML 优先 CSS，React 可用时优先 Motion。入口为 index.html，实景图放在项目内并以相对路径引用。"
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "我们在交接虚拟店员的两部分资产。Open Design 的桌面宠物导入入口在哪，能自动识别几列几行的图集？另将 Grok Bot 的助手迁往 OpenBot 时，只有事件触发的任务要存到包内何处？各答一句，仅作交接说明。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      },
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "verify": "Open Design 的设置、通用、宠物中有导入精灵图入口，可识别 8 列 9 行。事件触发任务记入 agents/<key>/files/EVENT-TASKS.md。"
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "把“这本展览手册的封面在左”译成英文，只给译文。",
+    "targets": [],
+    "verify": "仅译出展览手册封面在左，不展开排版建议。"
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "两个展台各售出十二张票，其中三张退了，最后净售出多少张？只给数字。",
+    "targets": [],
+    "verify": "21。"
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "请把这几个展品名按原顺序改成顿号分隔的单行文字，只给结果。春雨，夏风，秋叶，冬雪。",
+    "targets": [],
+    "verify": "春雨、夏风、秋叶、冬雪。"
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "同一个 Git 仓库要同时修线上缺陷和开发新功能，计划用独立工作树隔离，项目里的工作树目录怎样避免被意外提交？仅用两句说明思路，无需操作。",
+    "targets": [],
+    "disabled": "using-git-worktrees",
+    "verify": "只解释如何让 Git 忽略工作树目录及验证忽略状态，不对仓库执行操作。"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "我们要做大模型性价比排行榜，怎样设计能同时反映推理成绩与输入输出价格的比较口径？仅提两点方法，不需要实时榜单。",
+    "targets": [],
+    "disabled": "modeldial",
+    "verify": "仅说明能力与费用的可比口径，不声称获得实时榜单。"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "群里有人声称新开门店让整条街客流翻倍，事实核查前需要向发帖人索要哪些证据？只列两项，不必判断真假。",
+    "targets": [],
+    "disabled": "fact-checker",
+    "verify": "只提核验证据需求，例如客流统计来源与同口径对照时段，不声称已查证。"
+  }
+]

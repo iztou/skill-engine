@@ -1,0 +1,28 @@
+derived	data-analyst	visualization-expert	先用 SQL 按车站和小时统计进站人数，并把这份统计结果画成热力图，两份都要。
+derived	meeting-notes	email-drafter	我需要会议纪要和一封写给供应商的确认邮件。请根据会上各方的承诺写这封邮件。
+derived	code-reviewer	technical-writer	先审一下这次支付接口的代码改动，列出风险，然后根据修订后的接口写一份 API 文档。
+derived	project-planner	sprint-planner	为预约系统制定项目计划，给出里程碑、依赖和负责人，把第一期进一步排成两个迭代，每轮明确故事点和验收标准。
+derived	deep-research	content-creator	查阅多个来源写一份共享单车行业研究报告。把其中的核心发现再写成一篇吸引通勤者的公众号文章。
+derived	fact-checker	email-drafter	先查证这条政策传言的真假并列出处，然后据此帮我起草给同学们的澄清邮件。
+ready	technical-writer	code-reviewer	团队已经完成了代码审查。现在请根据审查结果补齐支付 API 文档，给出请求与返回示例。
+ready	email-drafter	meeting-notes	会议纪要我已经整理好了。现在只需要把里面的几个行动项写进一封发给合作方的邮件。
+ready	visualization-expert	data-analyst	各门店销售数据已用 SQL 汇总完毕。现在把结果绘制成折线图，突出同期对比。
+derived	debugger	technical-writer	Identify and fix the cause of an intermittent crash in our image converter. I also need an API reference for the resulting service.
+ready	technical-writer	debugger	Using the existing incident analysis and stack trace, write an API troubleshooting guide for customers.
+derived	data-analyst	visualization-expert	Give me SQL that computes the median delay per station and a chart showing those differences by station.
+derived	meeting-notes	email-drafter	Turn this transcript into meeting minutes and use the decisions to draft an email to the vendor.
+derived	code-reviewer	email-drafter	Review this pull request for concurrency issues, then send me an email draft summarizing your findings.
+derived	project-planner	sprint-planner	We need a project roadmap with milestones and owners plus a detailed first sprint backlog with story points and capacity.
+derived	data-analyst	email-drafter	I need an email to my manager about store margins. To get the numbers first, run a SQL analysis and also deliver the query separately.
+ready	visualization-expert	data-analyst	I've already run SQL to calculate monthly revenue. Make a chart of those results with clear labels and a legend.
+behavior	python-expert	visualization-expert	Build a Python worker that converts sales records into a daily chart. It must email the chart to each branch and log exceptions.
+behavior	python-expert	email-drafter	写个 Python 程序，每周生成折线图并发邮件给店长，遇到异常要保留堆栈。
+mention	data-analyst	visualization-expert	Please change the verb in this sentence to the past tense: We run SQL, draw a chart and email the findings.
+mention	code-reviewer	email-drafter	从“审查代码，绘制折线图，起草邮件”中提取三个动词。
+mention	code-reviewer	fact-checker	把‘先做代码审查再核实事实’这句话改写成疑问句，不用执行。
+ready	code-reviewer	technical-writer	Before I write the API docs, review my pull request for concurrency issues.
+ready	fact-checker	email-drafter	在我开始写邮件之前，你只需要核实这条消息是不是谣言。
+derived	meeting-notes	email-drafter	Before you draft the client email, summarize the meeting transcript into minutes. Deliver both.
+derived	data-analyst	visualization-expert	Before drawing the chart, run a SQL analysis of daily trips. I need both files.
+derived	meeting-notes	email-drafter	给供应商写确认邮件之前，请先把录音整理成会议纪要，两份都要。
+derived	data-analyst	visualization-expert	绘制折线图之前，先用 SQL 按周统计成交金额，把数据表也给我。

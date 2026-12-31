@@ -1,0 +1,385 @@
+[
+  {
+    "id": "D01",
+    "group": "single",
+    "query": "在 Warp 里新建技能，把值班记录归成故障单。初稿有了，第一轮试用怎么安排，才能让值班员同时看到样例效果和量化结果？只讲评审流程。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Warp 技能迭代"
+      }
+    ],
+    "verify": "用少量真实提示跑初稿，等待期间拟出可判定的检查项。说明用 eval-viewer/generate_review.py 汇集结果供人评阅，结合意见及量化表现修改再测。"
+  },
+  {
+    "id": "D02",
+    "group": "single",
+    "query": "团队在 WorkBuddy 里开发插件，查库存走远端连接器，打印标签靠随包的本地程序。能共用一份连接配置吗？给我标明清单和两种配置各放哪。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "WorkBuddy 插件"
+      }
+    ],
+    "verify": "清单为 .codebuddy-plugin/plugin.json，连接器展示与授权放在其中的 connectors，运行配置为根目录 mcp.json，本地程序单列在 ai.workbuddy/cli.json。"
+  },
+  {
+    "id": "D03",
+    "group": "single",
+    "query": "我在 Claude Code 里给香铺做前端视觉设计。初稿把标题里的「雪」染成金色，三种平级香型标了 01 到 03。哪些该改？给个更有品牌辨识度的开场。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Claude Code 品牌视觉"
+      }
+    ],
+    "verify": "指出孤立强调单字容易落入模板，平级内容不宜用顺序编号。首屏以香铺本身的材料、器物或体验为主角，提出具体替代方案。"
+  },
+  {
+    "id": "D04",
+    "group": "single",
+    "query": "在 ZCode 里开发插件给校对员用。第二版只加一条全角标点检查，源目录和版本怎么处理？没装命令行环境的校对员该怎么试新版本？只给交接建议。",
+    "targets": [
+      {
+        "skill": "plugin-creator",
+        "label": "ZCode 插件"
+      }
+    ],
+    "verify": "保留原目录及身份，改实现并递增 .zcode-plugin/plugin.json 的语义版本，不强制重新生成。通过本地开发市场在应用里手动更新试用，给出可观察的标点样例，无需另装开发环境。"
+  },
+  {
+    "id": "D05",
+    "group": "single",
+    "query": "给千问的国际英文版创建技能，中文名叫「巡展日报」。我用中文提需求，日报也要中文。目录、列表里看到的介绍和执行说明该分别用什么语言？",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Qwen Work 技能"
+      }
+    ],
+    "verify": "目录与 name 用 ASCII 小写连字符标识，显示名、描述和参数提示显式中英双语，默认英文。英文版的说明正文用英文，可约定输出中文日报，交流仍用中文。"
+  },
+  {
+    "id": "D06",
+    "group": "single",
+    "query": "在 Open Design 里给夜班补货员重新设计前端界面。原有组件、配色表和 DESIGN.md 都在，库存还没接通。首稿按什么定样式，怎么区分缺货和没拿到数据？",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Open Design 工程适配"
+      }
+    ],
+    "verify": "以仓库已有设计文件、令牌和组件为准。区分真实零库存、加载中、空结果和请求失败，示例或待接数据须明示，不可编造库存。"
+  },
+  {
+    "id": "D07",
+    "group": "choice",
+    "query": "花艺课的双页电子指南想把学生引语放得醒目些。封面和摘引各靠哪边，摘引能不能用大斜体？给排版建议就好。",
+    "context": "这次给开罗校区出阿拉伯语版，整册顺着当地阅读习惯排。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "双向文字排版"
+      }
+    ],
+    "verify": "按阅读方向把封面放右侧，内页在左，摘引靠内页的行末侧即左侧。阿拉伯文引语用常规或较轻字重，不用斜体，保留署名。"
+  },
+  {
+    "id": "D08",
+    "group": "choice",
+    "query": "校报年选用编辑风 HTML 幻灯片呈现。审稿时打开页面，后几页应该怎么露出来？每页占多大，页码搁在哪里？",
+    "context": "编辑部只收静态预览，审稿人直接打开附件，从头往下看。",
+    "targets": [
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "静态预览示例"
+      }
+    ],
+    "verify": "直接打开时所有页都可见，按纵向逐页堆叠，每节占 100vw × 100vh，右下角放等宽字页码。"
+  },
+  {
+    "id": "D09",
+    "group": "choice",
+    "query": "Field Atlas 的单文件网页原型要交稿了。作品标识和最终文件名该怎么对应，还要不要先存一份首页草稿？给我一句交付约定。",
+    "context": "画廊按作品名收录，直接把对话里的成品归档，同一目录会收几十件。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "按作品名输出 HTML"
+      }
+    ],
+    "verify": "用 field-atlas 这类小写连字符标识，交由 artifact 的 identifier 派生唯一 HTML 成品，不额外落地根目录草稿。"
+  },
+  {
+    "id": "D10",
+    "group": "choice",
+    "query": "编辑部的助手准备分批迁到 OpenBot。打包前得向负责人确认什么？以前敲定的选题怎么留作记忆，每处最多能留多少？",
+    "context": "原来用 Grok Bot，选题既在主编的单独对话里讨论，也在联合采编群里讨论。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Grok Bot"
+      }
+    ],
+    "verify": "确认导出成员和群聊范围，报告工作区文件总量并征求是否包含。只从聊天提炼短事实，不复制原消息，每条至多 500 字符，每个助手至多 50 条，每个群至多 32 条。"
+  },
+  {
+    "id": "D11",
+    "group": "choice",
+    "query": "重新打包桌面宠物时想给老刺猬换条围巾。可以沿用原来的制作目录吗？请把旧图的用法和新版的动画规格写给美术，只要文字。",
+    "context": "这只刺猬目前是 Codex 里的 V2 包，改完要用当前格式。",
+    "targets": [
+      {
+        "skill": "hatch-pet",
+        "label": "Codex 宠物打包"
+      }
+    ],
+    "verify": "旧版要重绘须另开制作目录和包目录，保留原宠，旧图只作身份参考。新版为 V3，每个动画四帧，八向跑动和 4×4 视线格。"
+  },
+  {
+    "id": "D12",
+    "group": "choice",
+    "query": "美术馆准备把讲解助手迁入 OpenBot。哪些算一位独立助手，怎么清点才不会漏算或多算？只说筛选规则。",
+    "context": "馆里用 Hermes Agent，夜班机的 HERMES_HOME 指向 profiles/night。除默认身份外还有几个已删除的旧身份。",
+    "targets": [
+      {
+        "skill": "openbot-export",
+        "label": "迁移 Hermes Agent"
+      }
+    ],
+    "verify": "起点若在 profiles/night 就回退两层，根目录本身是默认身份。逐个看 profiles 下的具名目录，跳过 .deleted，用 SOUL.md 或 config.yaml 判定。"
+  },
+  {
+    "id": "D13",
+    "group": "multi",
+    "query": "筛选页只验收了桌面版，交付给下游应用（代码助手）时怎么记账？再给下个会话写三行交接文档。移动端切页仍会丢选项，给 Filter.ts 加缓存没用，因为组件会重建。",
+    "targets": [
+      {
+        "skill": "handoff",
+        "label": "将成品交给下游应用"
+      },
+      {
+        "skill": "handoff",
+        "label": "编写项目交接文档"
+      }
+    ],
+    "verify": "部分验收也可交付已通过的部分，按 code-agent 追加到 ArtifactManifest.exportTargets，保留历史。草稿点明移动端症状、Filter.ts 所试方案及失败原因，给出能立刻验证的下一步，未证实的推断标明为假设。"
+  },
+  {
+    "id": "D14",
+    "group": "multi",
+    "query": "展馆要开发 MCP 服务，分两套。对外馆藏检索用 TypeScript SDK，远程传输和接口命名怎么定？馆内导览只接 DeepSeek 的终端，怎样确认远端配置有效且能力可见？只给建议。",
+    "targets": [
+      {
+        "skill": "mcp-builder",
+        "label": "通用 MCP 服务开发"
+      },
+      {
+        "skill": "mcp-builder",
+        "label": "DeepSeek TUI 配置与调试"
+      }
+    ],
+    "verify": "馆藏检索用无状态 JSON 的 Streamable HTTP，按统一前缀和动作命名并举例。导览端先 deepseek mcp validate 再 deepseek mcp tools，说明分别核验配置与可用能力。"
+  },
+  {
+    "id": "D15",
+    "group": "multi",
+    "query": "茶课有两份教材。双页电子指南的封面、内页和署名引文各放哪，字形怎么处理？编辑风网页演示打开后怎样显示各页，切换时重点验什么？",
+    "context": "英文指南的封面必须一直占左半幅。老师放演示时会轮流用键盘、触控屏和带滚轮的鼠标。",
+    "targets": [
+      {
+        "skill": "digital-eguide",
+        "label": "固定左侧封面"
+      },
+      {
+        "skill": "html-ppt-taste-editorial",
+        "label": "键盘、滚轮与触摸导航"
+      }
+    ],
+    "verify": "封面左、内页右，摘引靠右，用大号斜体、强调色和署名。演示运行时以同一活动页驱动按键、滚动、滑动和圆点，逐页切换且圆点同步，未启动时各页可见。"
+  },
+  {
+    "id": "D16",
+    "group": "multi",
+    "query": "春季体验日要收两个作品。单文件网页原型以哪份 HTML 为准，回复里还要附源码吗？打包桌面宠物后，验收员该选哪个文件，怎样核对图集尺寸？只列验收口径。",
+    "context": "两件都给 Open Design 用。网页在展位机上按项目默认入口预览，角色要放进它的悬浮伙伴栏。",
+    "targets": [
+      {
+        "skill": "web-prototype",
+        "label": "项目入口 index.html"
+      },
+      {
+        "skill": "hatch-pet",
+        "label": "Open Design 宠物集成"
+      }
+    ],
+    "verify": "网页以项目的 index.html 为准，只回简短说明，不重复输出源码。宠物导入选 spritesheet.webp，核对 8 列 9 行、单格 192×208。"
+  },
+  {
+    "id": "D17",
+    "group": "multi",
+    "query": "译名核对流程要给两组复用。甲组在 SoloEnt 新建技能，term-check 放哪、名字怎么填？乙组在 DeepSeek 创建插件，放好目录就能用吗？两边都只限本项目，给目录和启用条件即可。",
+    "targets": [
+      {
+        "skill": "create-skill",
+        "label": "Cline / SoloEnt 技能"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "DeepSeek 插件"
+      }
+    ],
+    "verify": "甲用 .soloent/skills/term-check/SKILL.md，name 与目录严格一致。乙放项目 plugins/term-check/，用 PLUGIN.md 写明启用方式，单放目录不会自动加载，需由技能、钩子或 MCP 服务显式引用。"
+  },
+  {
+    "id": "D18",
+    "group": "multi",
+    "query": "唱片行有两件事。Clacky 里做试听页的前端视觉设计，纯 HTML 首屏动效怎么安排才好记？另在 Qoder 创建插件，清理曲名和导出歌单要能单独点，共用的校验逻辑也该露出来吗？只给建议。",
+    "targets": [
+      {
+        "skill": "frontend-design",
+        "label": "Clacky 前端实现"
+      },
+      {
+        "skill": "plugin-creator",
+        "label": "Qoder 插件"
+      }
+    ],
+    "verify": "试听页给出符合唱片主题的具体开场，优先 CSS，用延迟编排一次有层次的入场。插件按两个独立用户目标拆入口，共用校验如做成辅助技能，应标记为不可由用户直接调用，不重复主流程。"
+  },
+  {
+    "id": "D19",
+    "group": "none",
+    "query": "便签上写着「A4 东门，B7 西门，C2 东门，A4 东门」。只抄东门对应的编号，按第一次出现的顺序去重，用斜杠隔开。",
+    "targets": [],
+    "verify": "仅输出 A4/C2。"
+  },
+  {
+    "id": "D20",
+    "group": "none",
+    "query": "把「配音已录完，字幕还没校准」换成一句自然的英文，放在同事聊天里，别加称呼。",
+    "targets": [],
+    "verify": "英文表达录音完成而字幕尚未对齐，不增加称呼或其他进展。"
+  },
+  {
+    "id": "D21",
+    "group": "none",
+    "query": "拼一块门牌。第一行是河岸，第二行是排练室，两行文字各夹在一对方括号里。只给成品。",
+    "targets": [],
+    "verify": "恰为两行，依次为 [河岸] 和 [排练室]。"
+  },
+  {
+    "id": "D22",
+    "group": "blocked",
+    "query": "帮我草拟封商务邮件给展柜供应商，带主题。样柜门缝比约定宽了 2 毫米，请周四下班前回复能否下周一换货。语气克制，不要发送。",
+    "targets": [],
+    "disabled": "email-drafter",
+    "verify": "主题明确，写清超出约定 2 毫米、确认期限及拟换货日。询问可行性，不声称已同意换货。"
+  },
+  {
+    "id": "D23",
+    "group": "blocked",
+    "query": "下个 Sprint 容量 13 点。离线录入 5 点必做，断网重试 5 点依赖录入，筛选 3 点，换肤 5 点优先级最低。帮排迭代计划，加一句目标和验收条件。",
+    "targets": [],
+    "disabled": "sprint-planner",
+    "verify": "承诺录入、重试和筛选共 13 点，安排录入先于重试，换肤延后。目标可验证，验收覆盖断网恢复。"
+  },
+  {
+    "id": "D24",
+    "group": "blocked",
+    "query": "给份只读 SQL 做到场数据分析。visits(day, hall, guest) 每刷一次卡一行，按天找独立访客最多的展厅，并列的全留。只给查询，不连库。",
+    "targets": [],
+    "disabled": "data-analyst",
+    "verify": "按天和展厅对 guest 去重计数，在天内排名或与当日最大值比较，不丢并列。"
+  },
+  {
+    "id": "D25",
+    "group": "none",
+    "query": "「我把那把伞放在楼下了。」第二个「把」在这里是量词还是动词？只回词性。",
+    "targets": [],
+    "verify": "仅答量词。"
+  },
+  {
+    "id": "D26",
+    "group": "none",
+    "query": "小汪比阿茵早到，老宁在阿茵之后，三人没同时到。把名字按从晚到早排成一行。",
+    "targets": [],
+    "verify": "老宁、阿茵、小汪，顺序正确且仅一行。"
+  },
+  {
+    "id": "D27",
+    "group": "none",
+    "query": "把这行里的全角数字换成半角，别动别的字符。原文是「取件：Ｂ座０５窗／票号００７」，引号不算。",
+    "targets": [],
+    "verify": "仅输出取件：Ｂ座05窗／票号007，保留全角字母、标点及前导零。"
+  },
+  {
+    "id": "D28",
+    "group": "none",
+    "query": "把 read aloud、read alone、read along 三个短语里相同的开头抄出来，要尽可能长，保留大小写和中间的空格。",
+    "targets": [],
+    "verify": "最长公共前缀为 read alo。"
+  },
+  {
+    "id": "D29",
+    "group": "none",
+    "query": "我用「荷叶」「叶舟」「舟桥」玩接龙，下一项限定两个字，从「桥灯、长桥、桥上人」里选一个。只写选中的词。",
+    "targets": [],
+    "verify": "只输出桥灯。"
+  },
+  {
+    "id": "D30",
+    "group": "none",
+    "query": "纸条正面写「左开」，背面写「右合」。把背面文字倒过来，接在正面后面，中间不留空格。",
+    "targets": [],
+    "verify": "只输出左开合右。"
+  },
+  {
+    "id": "D31",
+    "group": "blocked",
+    "query": "只凭这段站内公告做事实核查。原文是「试运营两周，周六晚场暂免预约，其他场次照常」。有人说「从现在起周末都能直接进，永久有效」。逐项判断哪里有证据，哪里说过头了。",
+    "targets": [],
+    "disabled": "fact-checker",
+    "verify": "仅支持试运营期间周六晚场暂免预约，不能推到所有周末、永久有效或无条件入场。"
+  },
+  {
+    "id": "D32",
+    "group": "blocked",
+    "query": "帮我用加权决策矩阵选排练场。隔音占六成，路程便利占四成，分数越高越好。甲两项是 9 和 5，乙是 7 和 9。选哪间，牺牲了什么？",
+    "targets": [],
+    "disabled": "decision-helper",
+    "verify": "甲得 7.4，乙得 7.8，推荐乙并指出隔音得分较低。"
+  },
+  {
+    "id": "D33",
+    "group": "blocked",
+    "query": "把这段口述整理成会议纪要，分清决定、待办和没定的事。「周五先上简体版。岑岑周三前交字库，周四小艾跑验收。繁体排期等发行方回话。」",
+    "targets": [],
+    "disabled": "meeting-notes",
+    "verify": "简体周五上线为决定，字库和验收分别列责任人和期限，繁体时间未定，保留对发行方的依赖。"
+  },
+  {
+    "id": "D34",
+    "group": "blocked",
+    "query": "给接入方写一小段 API 文档。GET /bins/{id} 查货格，id 必填且是整数。找到返回 200 和 {\"free\":true}，找不到只回 404。带一组请求和响应示例，直接贴文字。",
+    "targets": [],
+    "disabled": "technical-writer",
+    "verify": "说明用途、整数路径参数和必填性，展示具体 GET 路径与成功 JSON，明确 404 不附响应体，不添加未给出的协议。"
+  },
+  {
+    "id": "D35",
+    "group": "blocked",
+    "query": "仓库每单都有拣货耗时和件数。想做数据可视化，一眼看出件数和耗时的关系，再检查各班耗时分布。分别选什么图，坐标怎么标？文字说明即可。",
+    "targets": [],
+    "disabled": "visualization-expert",
+    "verify": "关系用散点图，坐标分别为件数、耗时并标单位。分布可用按班次分组的箱线图或统一尺度的分面直方图，说明轴含义。"
+  },
+  {
+    "id": "D36",
+    "group": "blocked",
+    "query": "帮我评析这篇论文的研究方法。摘要说，100 名学生自选纸书或电子书，一周后各测一次，纸书组均分高 6 分，因此纸书提高了理解力。只根据摘要，指出两处局限，给个更稳妥的结论。",
+    "targets": [],
+    "disabled": "academic-researcher",
+    "verify": "指出自选分组带来的选择偏差，以及缺少基线、随机分配或不确定性信息中的另一实质局限。结论限定为样本内一次测验相差 6 分，不能据此断言因果。"
+  }
+]
