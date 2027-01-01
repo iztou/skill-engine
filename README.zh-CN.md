@@ -6,7 +6,34 @@
 
 同一个 `release-notes` 有三份，Pi 到底用了哪份？删掉 `upgrade-guide`，哪些技能会受影响？Skill Engine 把来源、依赖和实际路由记录放在同一个控制台里。你可以先核对证据，再决定保留、按需加载或停用哪些技能。
 
-`1.1.0rc13` 技术预览 · macOS / Linux · [MIT](LICENSE) · [离线体验](#离线体验) · [使用自己的技能库](#使用自己的技能库) · [数据与权限](#数据与权限)
+[v1.1.0rc13 预发布](https://github.com/iztou/skill-engine/releases/tag/v1.1.0rc13) · macOS / Linux · [MIT](LICENSE) · [离线体验](#离线体验) · [使用自己的技能库](#使用自己的技能库) · [数据与权限](#数据与权限)
+
+## 下载安装
+
+**[下载单文件应用 skill-engine.pyz](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill-engine.pyz)** · [下载 wheel](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill_engine_local-1.1.0rc13-py3-none-any.whl) · [SHA-256 校验值](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/SHA256SUMS)
+
+适用于 macOS 和 Linux，需要 Python 3.11 或更高版本。下载后在终端进入文件所在目录，首次安装只需运行以下两行，无需克隆仓库。
+
+```sh
+python3 skill-engine.pyz install --home "$HOME/.local/share/skill-engine"
+python3 "$HOME/.local/share/skill-engine/skill-engine.pyz" console --open
+```
+
+控制台打开后可在右上角切换为简体中文。新技能库默认为空，按[添加第一个技能](PORTABLE.zh-CN.md#刚装好为什么是-0-个技能)操作即可开始使用。按 Ctrl+C 停止服务，下次只需运行第二行。已有安装请先查看[备份与升级指南](PORTABLE.zh-CN.md#备份恢复和迁移)。
+
+<details>
+<summary>使用 Python 虚拟环境安装 wheel</summary>
+
+如需使用虚拟环境，选择此方式即可。下载 [Python wheel](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill_engine_local-1.1.0rc13-py3-none-any.whl)，在下载目录中运行以下命令。
+
+```sh
+python3 -m venv .engine-env
+.engine-env/bin/python -m pip install --no-index --no-deps ./skill_engine_local-1.1.0rc13-py3-none-any.whl
+.engine-env/bin/skill-engine install --home "$HOME/.local/share/skill-engine"
+python3 "$HOME/.local/share/skill-engine/skill-engine.pyz" console --open
+```
+
+</details>
 
 ## 功能导览
 

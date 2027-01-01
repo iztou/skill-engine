@@ -6,7 +6,34 @@
 
 Three sources provide `release-notes`. Which copy does Pi read? You rarely select `upgrade-guide` directly. Does another skill still need it? Skill Engine brings source versions, dependencies and routing history into one console so you can decide what to keep, load on demand or disable.
 
-`1.1.0rc13` technical preview · macOS / Linux · [MIT](LICENSE) · [Try it offline](#try-it-offline) · [Use your own library](#use-your-own-library) · [Data and privacy](#data-and-privacy)
+[v1.1.0rc13 pre-release](https://github.com/iztou/skill-engine/releases/tag/v1.1.0rc13) · macOS / Linux · [MIT](LICENSE) · [Try it offline](#try-it-offline) · [Use your own library](#use-your-own-library) · [Data and privacy](#data-and-privacy)
+
+## Download and install
+
+**[Download the single-file app (skill-engine.pyz)](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill-engine.pyz)** · [Python wheel](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill_engine_local-1.1.0rc13-py3-none-any.whl) · [SHA-256 checksums](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/SHA256SUMS)
+
+On macOS or Linux with Python 3.11 or later, open a terminal in your download folder. For a fresh install, run these two commands. No Git clone required.
+
+```sh
+python3 skill-engine.pyz install --home "$HOME/.local/share/skill-engine"
+python3 "$HOME/.local/share/skill-engine/skill-engine.pyz" console --open
+```
+
+The console opens in your browser with an empty library. [Add your first skill](PORTABLE.md#why-does-a-new-installation-show-zero-skills) to get started. Press Ctrl+C to stop the server. Run just the second command to reopen it. Already installed? See [backup and upgrade instructions](PORTABLE.md#backup-restore-and-migration).
+
+<details>
+<summary>Install the wheel in a Python virtual environment</summary>
+
+If you prefer a virtual environment, use this method instead. Download the [Python wheel](https://github.com/iztou/skill-engine/releases/download/v1.1.0rc13/skill_engine_local-1.1.0rc13-py3-none-any.whl) and run these commands in your download folder.
+
+```sh
+python3 -m venv .engine-env
+.engine-env/bin/python -m pip install --no-index --no-deps ./skill_engine_local-1.1.0rc13-py3-none-any.whl
+.engine-env/bin/skill-engine install --home "$HOME/.local/share/skill-engine"
+python3 "$HOME/.local/share/skill-engine/skill-engine.pyz" console --open
+```
+
+</details>
 
 ## Feature tour
 
